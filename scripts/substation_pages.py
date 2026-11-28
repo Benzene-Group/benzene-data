@@ -46,7 +46,7 @@ if os.path.exists(_pf):
         PF[(r['site'], r['name'])] = r
     _lab = os.path.join(ROOT, 'data/planning_flags_label.txt')
     PF_LABEL = open(_lab).read().strip() if os.path.exists(_lab) else ''
-PF_TEXT = {'found': 'Found', 'refused': 'Refused or withdrawn', 'nearby': 'Possible match', 'none': 'None found'}
+PF_TEXT = {'found': 'Found', 'refused': 'Record says refused or withdrawn', 'nearby': 'Possible match', 'none': 'None found'}
 def pf(site, name):
     r = PF.get((site, name))
     return PF_TEXT.get(r['flag'], '') if r else ''

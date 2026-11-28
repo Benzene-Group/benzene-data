@@ -110,8 +110,8 @@ for r in csv.DictReader(open(LIST, encoding='utf-8-sig')):
             flags.append(('amber', f'High date risk: {o["risk_basis"]}. Realistic planning date {fd(pdate(dr["likely"]))}.'))
     pr = p.get('planning_record')
     o['planning_record'] = pr or 'not checked'
-    if pr in ('None found', 'Refused or withdrawn'):
-        flags.append(('red' if pr == 'Refused or withdrawn' else 'amber', f'Planning record: {pr.lower()} in the government\'s Renewable Energy Planning Database ({PFL}). Ask the seller for the planning reference.'))
+    if pr in ('None found', 'Record says refused or withdrawn'):
+        flags.append(('red' if pr.startswith('Record says') else 'amber', f'Planning record: {pr.lower()} in the government\'s Renewable Energy Planning Database ({PFL}). Ask the seller for the planning reference.'))
     fee = p.get('proposed_battery_fee_gbp')
     if fee:
         o['proposed_fee_gbp'] = f'{fee[0]:,} to {fee[1]:,}'

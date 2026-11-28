@@ -9,7 +9,8 @@ Rule (public wording is factual, never "zombie"):
               shares a word with the customer or project name
   nearby      no name match, but a same-technology record of similar size is within RADIUS_KM
               (could be this project under another name)
-  refused     the matched record says refused, withdrawn, abandoned or expired
+  refused     the record matched BY NAME says refused, withdrawn, abandoned or expired, and no live
+              record of the same name exists
   none        no planning record of that technology and a similar size within RADIUS_KM
 Only projects whose connection point has an accurate location (loc_q 'a') get 'none';
 others get 'unknown'. Offshore wind, nuclear, demand and network-only projects are skipped:
@@ -29,7 +30,9 @@ DEAD = {'Planning Permission Refused', 'Planning Application Withdrawn', 'Abando
         'Appeal Refused', 'Appeal Withdrawn', 'Secretary of State - Refusal'}
 GONE = {'Decommissioned', 'Operational'}
 STOP = {'limited', 'ltd', 'llp', 'plc', 'energy', 'solar', 'wind', 'farm', 'park', 'storage', 'battery', 'bess', 'power',
-        'renewables', 'renewable', 'project', 'the', 'and', 'uk', 'green', 'grid', 'developments', 'development', 'holdings', 'co'}
+        'renewables', 'renewable', 'project', 'the', 'and', 'uk', 'green', 'grid', 'developments', 'development', 'holdings', 'co',
+        'north', 'south', 'east', 'west', 'new', 'hill', 'road', 'lane', 'wood', 'moor', 'bryn', 'fen', 'house', 'hall', 'station', 'generation',
+        'connection', 'tertiary', 'system', 'systems', 'land', 'site', 'street', 'cross', 'bridge', 'upper', 'lower', 'great', 'little', 'turbine', 'turbines'}
 
 
 def num(s):
@@ -38,7 +41,7 @@ def num(s):
 
 
 def words(s):
-    return {w for w in re.findall(r'[a-z]{3,}', s.lower()) if w not in STOP}
+    return {w for w in re.findall(r'[a-z]{4,}', s.lower()) if w not in STOP}
 
 
 repd = []
@@ -62,6 +65,15 @@ for p in projects:
                first_date=p['first_date'], agreement=p['agreement'], flag='', planning_ref='', authority='', record='', basis='')
     if p['repd_ref']:
         dead = p['repd_status'] in DEAD
+        if dead:
+            # A dead record matched by name only counts if it sits near the connection point
+            if s.get('loc_q') != 'a' or not p['x']:
+                out.update(flag='unknown', basis=f'name matches a {p["repd_status"].lower()} record, location not checkable')
+                rows.append(out); continue
+            dd = math.hypot(num(p['x']) - num(s['x']), num(p['y']) - num(s['y'])) / 1000
+            if dd > 40:
+                out.update(flag='unknown', basis=f'name matches a {p["repd_status"].lower()} record {dd:.0f} km away, probably another site')
+                rows.append(out); continue
         out.update(flag='refused' if dead else 'found', planning_ref=p['repd_planning_ref'], authority=p['repd_authority'],
                    record=p['repd_site'], basis=f'name match, {p["repd_status"]}')
         rows.append(out); continue
@@ -75,13 +87,14 @@ for p in projects:
         d = math.hypot(r['x'] - sx, r['y'] - sy) / 1000
         if d > RADIUS_KM: continue
         if r['mw'] and not (CAP_LO * target <= r['mw'] <= CAP_HI * target): continue
-        near.append((bool(pw & r['words']), -d, r))
+        near.append((bool(pw & r['words']), r['status'] not in DEAD, -d, r))
     if not near:
         out.update(flag='none', basis=f'no {p["tech"].lower()} planning record of similar size within {RADIUS_KM} km')
     else:
-        near.sort(key=lambda t: (t[0], t[1]), reverse=True)
-        shared, negd, r = near[0]
-        flag = ('refused' if r['status'] in DEAD else 'found') if shared else 'nearby'
+        near.sort(key=lambda t: (t[0], t[1], t[2]), reverse=True)
+        shared, live, negd, r = near[0]
+        # A location match is never enough to say refused: only a name match (build.py) can.
+        flag = 'found' if shared and live else 'nearby'
         out.update(flag=flag, planning_ref=r['pref'], authority=r['authority'], record=r['site'],
                    basis=f'{"shared name word, " if shared else ""}{-negd:.0f} km from the connection point, {r["status"]}')
     rows.append(out)
