@@ -94,6 +94,11 @@ with open(f'inputs/{name}', 'w', encoding='utf-8-sig', newline='') as f:
 
 repd = sorted(glob.glob('inputs/REPD_Publication_*.csv'))[-1]
 run('scripts/build.py', f'inputs/{name}', repd, 'inputs/cfd_contract_portfolio_status.csv', 'out', 'reference/pypsa-gb')
+_rl = re.search(r'Q\d_\d{4}', repd)
+_rl = _rl.group(0).replace('_', ' ') if _rl else os.path.basename(repd)
+run('scripts/planning_flag.py', 'out', repd, _rl)
+shutil.copy('out/planning_flags.csv', 'data/planning_flags.csv')
+open('data/planning_flags_label.txt', 'w').write(_rl + '\n')
 shutil.copy('reference/ni.json', 'out/ni.json')
 run('scripts/make_page.py', 'out')
 upd = json.loads(run('scripts/update_home.py', 'out', 'site'))

@@ -38,6 +38,19 @@ for r in csv.DictReader(open(os.path.join(ROOT, 'history/events.csv'), encoding=
         moves[r['site']].append(r)
 EV_FIRST = min((r['week'] for v in moves.values() for r in v), default='')
 
+# Planning record check (scripts/planning_flag.py, against the government's Renewable Energy Planning Database)
+PF, PF_LABEL = {}, ''
+_pf = os.path.join(ROOT, 'data/planning_flags.csv')
+if os.path.exists(_pf):
+    for r in csv.DictReader(open(_pf, encoding='utf-8')):
+        PF[(r['site'], r['name'])] = r
+    _lab = os.path.join(ROOT, 'data/planning_flags_label.txt')
+    PF_LABEL = open(_lab).read().strip() if os.path.exists(_lab) else ''
+PF_TEXT = {'found': 'Found', 'refused': 'Refused or withdrawn', 'nearby': 'Possible match', 'none': 'None found'}
+def pf(site, name):
+    r = PF.get((site, name))
+    return PF_TEXT.get(r['flag'], '') if r else ''
+
 
 def slug(n):
     n = re.sub(r'\b(\d+(\.\d+)?(/\d+)*kv)\b', lambda m: m.group(1), n.lower())
@@ -165,12 +178,13 @@ for x in sites:
         if not a: return '<td>Date passed or not given</td><td class=n></td>'
         c = 'late' if a['risk'] == 'High' else ''
         return f"<td class='{c}'>{a['risk']}</td><td class=n>{fdate(a['likely']) if a['likely'] != '' else ''}</td>"
-    rows = ''.join(f"<tr><td>{E(r[0])}</td><td>{E(r[1])}</td><td>{E(r[2])}</td><td class=n>{fmw(r[3])}</td><td class=n>{fdate(r[4])}</td>{rcell(a)}<td>{E(r[5])}</td><td>{E(r[6] or 'Not stated')}</td></tr>" for r, a in zip(p, risks))
+    rows = ''.join(f"<tr><td>{E(r[0])}</td><td>{E(r[1])}</td><td>{E(r[2])}</td><td class=n>{fmw(r[3])}</td><td class=n>{fdate(r[4])}</td>{rcell(a)}<td>{E(r[5])}</td><td>{E(r[6] or 'Not stated')}</td><td>{E(pf(x['n'], r[0]))}</td></tr>" for r, a in zip(p, risks))
     hi_mw = sum(r[3] for r, a in zip(p, risks) if a and a['risk'] == 'High')
     x['_risks'] = risks
     qtab = (f'<h2>What sits in the queue</h2><p class="note">Sorted by contracted date. Register of {E(TEC_DATE)}. '
-            f'Date risk and likely date come from how similar projects\' dates actually moved over the last two years (<a href="{HOST}/method/">how we work it out</a>).</p>'
-            f'<div class="tw"><table><tr><th>Project</th><th>Customer</th><th>Type</th><th class=n>MW</th><th class=n>Contracted date</th><th>Date risk</th><th class=n>Likely date</th><th>Stage</th><th>Gate</th></tr>{rows}</table></div>') if p else ''
+            f'Date risk and likely date come from how similar projects\' dates actually moved over the last two years (<a href="{HOST}/method/">how we work it out</a>). '
+            f'Planning record: whether we found the project in the government\'s Renewable Energy Planning Database ({E(PF_LABEL)}). "None found" means no planning record of that technology and a similar size within 20 km of the connection point; the database can lag, so check with the council.</p>'
+            f'<div class="tw"><table><tr><th>Project</th><th>Customer</th><th>Type</th><th class=n>MW</th><th class=n>Contracted date</th><th>Date risk</th><th class=n>Likely date</th><th>Stage</th><th>Gate</th><th>Planning record</th></tr>{rows}</table></div>') if p else ''
 
     if mv:
         mrows = ''.join(
@@ -277,7 +291,7 @@ for x, short, q, m in built:
     lat, lon = _ll(x['x'], x['y']) if x.get('x') else (None, None)
     api_sites.append({'name': x['n'], 'short': short, 'slug': x['slug'], 'to': x.get('to', ''), 'lat': lat, 'lon': lon,
                       'queued_mw': round(q, 1), 'connected_mw': round(x.get('c', 0), 1), 'gate2_mw': round(x.get('g2', 0), 1),
-                      'projects': [dict(zip(['project', 'customer', 'type', 'mw', 'date', 'stage', 'gate'], r)) | {'date_risk': RD.assess(r[2], r[4])} for r in sorted(x.get('p', []), key=lambda r: r[4] or '9999')],
+                      'projects': [dict(zip(['project', 'customer', 'type', 'mw', 'date', 'stage', 'gate'], r)) | {'date_risk': RD.assess(r[2], r[4]), 'planning_record': pf(x['n'], r[0]) or None} for r in sorted(x.get('p', []), key=lambda r: r[4] or '9999')],
                       'url': f'{HOST}/substations/{x["slug"]}/'})
 api_moves = [{'week': r['week'], 'site': r['site'], 'project': r['name'], 'customer': r['cust'], 'type': r['type'], 'mw': r['mw'],
               'gate': r['gate'], 'old': r['old'], 'new': r['new'], 'months': float(r['months'])} for v in moves.values() for r in v]
