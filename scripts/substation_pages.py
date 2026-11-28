@@ -181,6 +181,21 @@ for x in sites:
     rows = ''.join(f"<tr><td>{E(r[0])}</td><td>{E(r[1])}</td><td>{E(r[2])}</td><td class=n>{fmw(r[3])}</td><td class=n>{fdate(r[4])}</td>{rcell(a)}<td>{E(r[5])}</td><td>{E(r[6] or 'Not stated')}</td><td>{E(pf(x['n'], r[0]))}</td></tr>" for r, a in zip(p, risks))
     hi_mw = sum(r[3] for r, a in zip(p, risks) if a and a['risk'] == 'High')
     x['_risks'] = risks
+    bat = [r for r in p if r[2] == 'Battery storage']
+    bat_g2 = sum(r[3] for r in bat if str(r[6]) == '2')
+    bat_other = sum(r[3] for r in bat if str(r[6]) != '2')
+    x['_fee'] = (bat_g2, bat_other)
+    if bat:
+        ftxt = (f'<h2>Proposed battery queue fee</h2><p>Ofgem has proposed a commitment fee for battery projects holding Gate 2 queue positions: '
+                f'£3,000 per MW to start, rising in steps every six months, while batteries stay oversubscribed, to a maximum of £25,000 per MW. It is returned when a project connects. '
+                f'This is a proposal, not a final decision (Ofgem minded-to consultation, 17 September 2026).</p><p>')
+        if bat_g2:
+            ftxt += f'Battery projects here holding Gate 2: <b>{fmw(bat_g2)} MW</b>, so about <b>£{bat_g2 * 3000 / 1e6:,.1f}m</b> at the starting rate and up to <b>£{bat_g2 * 25000 / 1e6:,.1f}m</b> at the cap. '
+        if bat_other:
+            ftxt += f'Another {fmw(bat_other)} MW of batteries here would face it on reaching Gate 2. '
+        ftxt += f'Sources: <a href="https://www.ofgem.gov.uk/press-release/ofgem-moves-free-grid-capacity-tackling-excess-battery-projects">Ofgem press release</a>, <a href="https://www.ofgem.gov.uk/sites/default/files/2026-09/CMP470-Minded-to-Consultation.pdf">CMP470 consultation</a>.</p>'
+    else:
+        ftxt = ''
     qtab = (f'<h2>What sits in the queue</h2><p class="note">Sorted by contracted date. Register of {E(TEC_DATE)}. '
             f'Date risk and likely date come from how similar projects\' dates actually moved over the last two years (<a href="{HOST}/method/">how we work it out</a>). '
             f'Planning record: whether we found the project in the government\'s Renewable Energy Planning Database ({E(PF_LABEL)}). "None found" means no planning record of that technology and a similar size within 20 km of the connection point; the database can lag, so check with the council.</p>'
@@ -222,7 +237,7 @@ for x in sites:
     body = (f'<h1>{E(short)}: grid connection queue</h1><p class="sub">{E(name)} · {E(to)} · register of {E(TEC_DATE)}</p>'
             f'<p>{n} project{"s" if n != 1 else ""} with {fmw(q)} MW {"are" if n != 1 else "is"} waiting to connect here'
             + (f' (largest by capacity: {E(top_tech)})' if top_tech else '') + (f'. Contracted dates run from {fdate(first)} to {fdate(last)}.' if first else '.') + '</p>'
-            + kp.replace('</div></div>', f'</div><div class="k"><b>{fmw(hi_mw) if p else 0} MW</b><span>at high date risk</span></div></div>', 1) + qtab + mtab + htab + cta + ntab)
+            + kp.replace('</div></div>', f'</div><div class="k"><b>{fmw(hi_mw) if p else 0} MW</b><span>at high date risk</span></div></div>', 1) + qtab + ftxt + mtab + htab + cta + ntab)
 
     jsonld = {'@context': 'https://schema.org', '@type': 'Dataset', 'name': f'{short} grid connection queue',
               'description': desc, 'url': f'{HOST}/substations/{x["slug"]}/', 'dateModified': TODAY,
@@ -291,7 +306,7 @@ for x, short, q, m in built:
     lat, lon = _ll(x['x'], x['y']) if x.get('x') else (None, None)
     api_sites.append({'name': x['n'], 'short': short, 'slug': x['slug'], 'to': x.get('to', ''), 'lat': lat, 'lon': lon,
                       'queued_mw': round(q, 1), 'connected_mw': round(x.get('c', 0), 1), 'gate2_mw': round(x.get('g2', 0), 1),
-                      'projects': [dict(zip(['project', 'customer', 'type', 'mw', 'date', 'stage', 'gate'], r)) | {'date_risk': RD.assess(r[2], r[4]), 'planning_record': pf(x['n'], r[0]) or None} for r in sorted(x.get('p', []), key=lambda r: r[4] or '9999')],
+                      'projects': [dict(zip(['project', 'customer', 'type', 'mw', 'date', 'stage', 'gate'], r)) | {'date_risk': RD.assess(r[2], r[4]), 'planning_record': pf(x['n'], r[0]) or None, 'proposed_battery_fee_gbp': ([round(r[3] * 3000), round(r[3] * 25000)] if r[2] == 'Battery storage' and str(r[6]) == '2' else None)} for r in sorted(x.get('p', []), key=lambda r: r[4] or '9999')],
                       'url': f'{HOST}/substations/{x["slug"]}/'})
 api_moves = [{'week': r['week'], 'site': r['site'], 'project': r['name'], 'customer': r['cust'], 'type': r['type'], 'mw': r['mw'],
               'gate': r['gate'], 'old': r['old'], 'new': r['new'], 'months': float(r['months'])} for v in moves.values() for r in v]
