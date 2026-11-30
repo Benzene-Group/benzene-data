@@ -98,7 +98,7 @@ h1{font-size:28px;line-height:1.2;margin:26px 0 6px}h2{font-size:20px;margin:30p
 .sub{color:var(--mute);margin:0 0 18px}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
 .k{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}.k b{display:block;font-size:22px}.k span{font-size:13px;color:var(--mute)}
 .tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:var(--bg);font-weight:600}td.n,th.n{text-align:right;white-space:nowrap}.late{color:#b42318}.early{color:#067647}
+th{background:var(--bg);font-weight:600}td.n,th.n{text-align:right;white-space:nowrap}.late{color:#b42318}.early{color:#067647}.sm{font-size:12px;color:var(--mute);font-weight:400}
 .cta{background:var(--ink);color:#fff;border-radius:12px;padding:20px;margin:30px 0}.cta a{color:#9be3f2}.cta h2{margin-top:0;color:#fff}
 .btn{display:inline-block;background:var(--teal);color:#fff!important;text-decoration:none;padding:9px 14px;border-radius:8px;font-weight:600;margin:6px 8px 0 0}
 .note{font-size:13px;color:var(--mute)}footer{border-top:1px solid var(--line);margin-top:40px;padding-top:14px;padding-bottom:30px;font-size:13px;color:var(--mute)}
@@ -177,7 +177,8 @@ for x in sites:
     def rcell(a):
         if not a: return '<td>Date passed or not given</td><td class=n></td>'
         c = 'late' if a['risk'] == 'High' else ''
-        return f"<td class='{c}'>{a['risk']}</td><td class=n>{fdate(a['likely']) if a['likely'] != '' else ''}</td>"
+        tip = E(f"{round(a['later_share'] * 100)}% of {a['sample']} similar projects ({a['basis']}) moved a month or more later")
+        return f"<td class='{c}' title='{tip}'>{a['risk']} <span class=sm>({a['sample']})</span></td><td class=n>{fdate(a['likely']) if a['likely'] != '' else ''}</td>"
     rows = ''.join(f"<tr><td>{E(r[0])}</td><td>{E(r[1])}</td><td>{E(r[2])}</td><td class=n>{fmw(r[3])}</td><td class=n>{fdate(r[4])}</td>{rcell(a)}<td>{E(r[5])}</td><td>{E(r[6] or 'Not stated')}</td><td>{E(pf(x['n'], r[0]))}</td></tr>" for r, a in zip(p, risks))
     hi_mw = sum(r[3] for r, a in zip(p, risks) if a and a['risk'] == 'High')
     x['_risks'] = risks
@@ -197,7 +198,7 @@ for x in sites:
     else:
         ftxt = ''
     qtab = (f'<h2>What sits in the queue</h2><p class="note">Sorted by contracted date. Register of {E(TEC_DATE)}. '
-            f'Date risk and likely date come from how similar projects\' dates actually moved over the last two years (<a href="{HOST}/method/">how we work it out</a>). '
+            f'Date risk and likely date come from how similar projects\' dates actually moved between our register copies of December 2024 and November 2026; the number in brackets is how many similar projects that rests on (<a href="{HOST}/method/">how we work it out</a>). '
             f'Planning record: whether we found the project in the government\'s Renewable Energy Planning Database ({E(PF_LABEL)}). "None found" means no planning record of that technology and a similar size within 20 km of the connection point; the database can lag, so check with the council.</p>'
             f'<div class="tw"><table><tr><th>Project</th><th>Customer</th><th>Type</th><th class=n>MW</th><th class=n>Contracted date</th><th>Date risk</th><th class=n>Likely date</th><th>Stage</th><th>Gate</th><th>Planning record</th></tr>{rows}</table></div>') if p else ''
 
