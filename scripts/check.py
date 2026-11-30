@@ -168,6 +168,6 @@ L += ['## Sources and limits', '',
       '- Fee figures are Ofgem\'s CMP470 proposal of 17 September 2026, not a final decision.',
       '- Information, not legal, engineering, planning or investment advice.',
       '', '## Keeping watch', '',
-      'Registers change twice a week. We can watch every project on this list and tell you within a day of each new register if a date, Gate status or queue position changes: £99 per project a month, or £1,300 a month for a whole portfolio.']
+      'Registers change twice a week. We can watch every project on this list and tell you within a day of each new register if a date, Gate status or queue position changes: £99 per project a month, or £1,300 a month for a whole portfolio. Founding clients who start by 18 December 2026 pay £950 a month, fixed for 12 months (first five only).']
 open(os.path.join(OUT, 'check.md'), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
 print(f'{len(rows)} projects checked: {dict(c)} -> {OUT}/check.md')
