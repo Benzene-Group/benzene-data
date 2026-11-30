@@ -166,6 +166,8 @@ L += ['## Sources and limits', '',
       '- Date history and realistic dates: Benzene\'s weekly copies of the register, method at https://grid.benzene-group.com/method/. A statistical view of similar projects, not a forecast for any one project.',
       f'- Planning: DESNZ Renewable Energy Planning Database ({PFL}), matched by name and by location. "None found" means none of that technology and a similar size within 20 km; the database lags, so confirm with the council.',
       '- Fee figures are Ofgem\'s CMP470 proposal of 17 September 2026, not a final decision.',
-      '- Information, not legal, engineering, planning or investment advice.']
+      '- Information, not legal, engineering, planning or investment advice.',
+      '', '## Keeping watch', '',
+      'Registers change twice a week. We can watch every project on this list and tell you within a day of each new register if a date, Gate status or queue position changes: £99 per project a month, or £1,300 a month for a whole portfolio.']
 open(os.path.join(OUT, 'check.md'), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
 print(f'{len(rows)} projects checked: {dict(c)} -> {OUT}/check.md')
