@@ -122,7 +122,7 @@ def page(title, desc, path, body, jsonld=None):
 <footer><p>Benzene: UK grid connection intelligence. <a href="{MAIN}/">benzene-group.com</a> · <a href="mailto:info@benzene-group.com">info@benzene-group.com</a></p>
 <p>Queue data: NESO Transmission Entry Capacity (TEC) register of {E(TEC_DATE)}, used under the NESO Open Data Licence. Date moves: our weekly copies of the register. Local capacity: {E('; '.join(o['credit'] + ' (' + o['date'] + ')' for o in OPS))}.
 This page is information, not engineering, legal or investment advice.</p>
-<p>Built and maintained by Benzene. Founder: Ben Kennedy. Benzene Company Ltd, registered in England and Wales, company number 17593082.</p></footer></body></html>"""
+<p>Built and maintained by Benzene. Benzene Company Ltd, registered in England and Wales, company number 17593082.</p></footer></body></html>"""
 
 
 def nearest_sites(x, k=5):
