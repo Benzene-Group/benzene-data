@@ -139,7 +139,7 @@ def main():
             f'<h2>{E(latest["old"])} to {E(latest["new"])}</h2>', block(latest)]
     for c in cs[1:8]:
         body.append(f'<details><summary>{E(c["old"])} to {E(c["new"])}</summary>{block(c)}</details>')
-    body.append('<div class="qwcta"><p><b>Want this for your own sites?</b> Queue watch emails you after every new register with what changed at the substations or projects you pick. £99 a month per site, five sites for the price of four.</p><a class="btn" href="/pricing.html#queue-watch">Start queue watch</a></div>')
+    body.append('<div class="qwcta"><p><b>Want this for your own sites?</b> Portfolio watch emails you after every new register with what changed at the projects you pick. £99 per project a month, or £1,300 a month for a whole portfolio.</p><a class="btn" href="/pricing.html#queue-watch">Start portfolio watch</a></div>')
     body.append('<p class="srcline"><span class="tag c">Confirmed</span> Every row comes from NESO\'s TEC Register files named above, compared line by line. Transmission connections only. A project can appear as leaving and joining if NESO renumbers it. Dates are the contracted dates in the register, not forecasts.</p>')
     body.append('</div></section>')
     inner = '<!--CHG-->\n' + '\n'.join(body) + '\n<!--/CHG-->'
