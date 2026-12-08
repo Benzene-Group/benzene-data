@@ -6,6 +6,7 @@ Usage: python3 -I scripts/calls_page.py NEWER_REGISTER "7 December 2026"
   datastore_search. The baseline is the register behind docs/api/queue.json (its ratings).
 Writes docs/calls/index.html and data/calls_score.json. Refuses em or en dashes.
 """
+import os
 import csv, collections, datetime as dt, html, json, re, sys
 
 E = html.escape
@@ -39,9 +40,13 @@ def fd(d):
 
 
 def score(new_path, new_label):
-    q = json.load(open('docs/api/queue.json'))
+    # Ratings are scored against a frozen snapshot (data/calls_baseline.json), because
+    # substation_pages.py rewrites docs/api/queue.json on every register.
+    qpath = 'data/calls_baseline.json' if os.path.exists('data/calls_baseline.json') else 'docs/api/queue.json'
+    q = json.load(open(qpath))
     base_label = q['register_date']
-    base_file = 'inputs/tec-register-' + base_label.lower().replace(' ', '-') + '.csv'
+    stem = 'tec-register-' + base_label.lower().replace(' ', '-') + '.csv'
+    base_file = next((d + stem for d in ('inputs/', 'archive/tec/') if os.path.exists(d + stem)), 'inputs/' + stem)
     old = load(base_file)
     new = load(new_path)
     N = {key(r): r for r in new}

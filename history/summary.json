@@ -26,25 +26,26 @@
   "2026-11-03",
   "2026-11-10",
   "2026-11-17",
-  "2026-11-26"
+  "2026-11-26",
+  "2026-12-07"
  ],
  "first": "2026-05-19",
- "last": "2026-11-26",
+ "last": "2026-12-07",
  "rows_first": 2229,
- "rows_last": 2185,
+ "rows_last": 2187,
  "kinds": {
-  "joined": 83,
-  "left": 127,
-  "gate": 583,
-  "site": 217,
-  "status": 206,
-  "date": 363,
-  "mw": 41
+  "joined": 87,
+  "left": 129,
+  "gate": 586,
+  "mw": 41,
+  "status": 210,
+  "date": 367,
+  "site": 369
  },
- "date_later": 224,
+ "date_later": 228,
  "date_earlier": 86,
- "net_rows_changed": 233,
- "net_later": 166,
- "net_earlier": 41,
- "developers_with_date_moves": 250
+ "net_rows_changed": 236,
+ "net_later": 170,
+ "net_earlier": 40,
+ "developers_with_date_moves": 253
 }
