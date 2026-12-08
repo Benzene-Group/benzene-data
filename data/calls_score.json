@@ -1,0 +1,34 @@
+{
+ "baseline": "26 November 2026",
+ "rated_on": "2026-11-30",
+ "compared_with": "7 December 2026",
+ "by_risk": {
+  "Medium": {
+   "same": 314
+  },
+  "Low": {
+   "same": 895,
+   "later": 1
+  },
+  "High": {
+   "same": 368,
+   "later": 1
+  }
+ },
+ "moved_later": [
+  [
+   "Low",
+   "Old Park Farm",
+   "Axminster 132kV",
+   "2038-06-23",
+   "2038-10-31"
+  ],
+  [
+   "High",
+   "Troston Wind Farm",
+   "Margree 132/33kV Collector",
+   "2029-10-31",
+   "2031-08-30"
+  ]
+ ]
+}

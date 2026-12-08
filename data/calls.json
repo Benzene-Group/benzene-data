@@ -1,0 +1,24 @@
+{
+  "rules": [
+    "Every call we publish goes on this page, with the date we made it and where.",
+    "We mark each one Right, Wrong, Partly right or Still open, against the primary source, and link that source.",
+    "We never delete or reword a call after the fact. Wrong calls stay up."
+  ],
+  "calls": [
+    {
+      "id": "nged-phase1-late",
+      "made": "2026-11-28",
+      "where": "Recent signals, benzene-group.com homepage",
+      "call": "National Grid's distribution Gate 2 Phase 1 offers are arriving later than planned (batch 10 due 20 November and batch 11 due 27 November both still showed no offers on 27 November), so connection dates built on them can slip again.",
+      "status": "Right",
+      "checked": "2026-12-06",
+      "outcome": "National Grid's schedule, updated 4 December 2026, no longer shows batches 10 and 11. Their substations moved to two new groups: offers for Cellarhead, Ratcliffe, Rugeley, Drakelow, Staythorpe and Willington are now anticipated by 8 January 2027, and for East Claydon, Grendon and Walpole by 29 January 2027. For the batch 10 and 11 substations that is six to nine weeks after the dates printed in November. Coventry, which was in batch 9, is also now anticipated by 8 January 2027.",
+      "sources": [
+        [
+          "National Grid Gate 2 Phase 1 offer schedule",
+          "https://connections.nationalgrid.co.uk/connections-reform/gate-2-phase-1-offer-schedule"
+        ]
+      ]
+    }
+  ]
+}

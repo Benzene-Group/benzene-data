@@ -117,7 +117,7 @@ def page(title, desc, path, body, jsonld=None):
 <meta property="og:type" content="website"><meta property="og:site_name" content="Benzene"><meta property="og:image" content="{MAIN}/brand/email-mark.png">
 <link rel="icon" href="{MAIN}/favicon.svg"><style>{CSS}</style>{ld}</head><body>
 <header><img src="{MAIN}/favicon.svg" alt=""><a class="b" href="{MAIN}/">Benzene</a>
-<nav><a href="{HOST}/">All substations</a><a href="{MAIN}/queue-map.html">Queue map</a><a href="{MAIN}/changes.html">Register changes</a><a href="{MAIN}/pricing.html">Services and pricing</a></nav></header>
+<nav><a href="{HOST}/">All substations</a><a href="{HOST}/calls/">Our calls</a><a href="{MAIN}/queue-map.html">Queue map</a><a href="{MAIN}/changes.html">Register changes</a><a href="{MAIN}/pricing.html">Services and pricing</a></nav></header>
 <main>{body}</main>
 <footer><p>Benzene: UK grid connection intelligence. <a href="{MAIN}/">benzene-group.com</a> · <a href="mailto:info@benzene-group.com">info@benzene-group.com</a></p>
 <p>Queue data: NESO Transmission Entry Capacity (TEC) register of {E(TEC_DATE)}, used under the NESO Open Data Licence. Date moves: our weekly copies of the register. Local capacity: {E('; '.join(o['credit'] + ' (' + o['date'] + ')' for o in OPS))}.
@@ -266,7 +266,7 @@ body = (f'<h1>Every grid connection point in Great Britain</h1><p class="sub">On
         '<input type="search" id="q" placeholder="Find a substation, e.g. Walpole" aria-label="Find a substation">'
         '<h2>Most date moves</h2><ul>' + ''.join(li(t) for t in top_moves) + '</ul>'
         '<h2>Biggest queues</h2><ul>' + ''.join(li(t) for t in top_q) + '</ul>' + lists +
-        """<script>document.getElementById('q').addEventListener('input',function(){var v=this.value.toLowerCase();document.querySelectorAll('li[data-n]').forEach(function(l){l.style.display=l.dataset.n.indexOf(v)>-1?'':'none'})})</script>""")
+        """<script>(function(){var q=document.getElementById('q');function f(){var v=q.value.toLowerCase().trim();document.querySelectorAll('li[data-n]').forEach(function(l){l.style.display=l.dataset.n.indexOf(v)>-1?'':'none'})}q.addEventListener('input',f);q.addEventListener('keydown',function(e){if(e.key==='Enter'){var m=[].filter.call(document.querySelectorAll('li[data-n]'),function(l){return l.style.display!=='none'});if(m.length){var a=m[0].querySelector('a');if(a)location.href=a.href}}});var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;f();var m=[].filter.call(document.querySelectorAll('li[data-n]'),function(l){return l.style.display!=='none'});if(m.length===1){var a=m[0].querySelector('a');if(a)location.replace(a.href)}}})()</script>""")
 desc = f'Grid connection queue for every connection point in Great Britain: {h["projects"]:,} projects in NESO\'s register of {TEC_DATE}, with date moves and local capacity.'
 open(OUT + '/index.html', 'w', encoding='utf-8').write(page('Grid connection queue by substation, Great Britain | Benzene', desc, '/', body,
      {'@context': 'https://schema.org', '@type': 'DataCatalog', 'name': 'Benzene grid connection queue by substation', 'url': HOST + '/', 'creator': {'@type': 'Organization', 'name': 'Benzene', 'url': MAIN}}))
