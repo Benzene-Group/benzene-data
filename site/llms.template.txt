@@ -6,7 +6,8 @@
 
 - A free interactive map of Britain's transmission connection queue: https://www.benzene-group.com/queue-map.html
 - A free list of every change between NESO register files (projects joining, leaving or moving their connection date): https://www.benzene-group.com/changes.html
-- A free weekly briefing on what changed in the underlying data, with sources
+- A free page for every substation in the queue, with each project, its Gate and the history of its connection date: https://grid.benzene-group.com/
+- A public record of our calls: every date risk rating we publish, scored against later registers: https://grid.benzene-group.com/calls/
 - The Grid Claims Cross-Check (deal check): every grid claim in a deal checked against the public record in one working day. First check free (up to 20 projects), then £1,450
 - Fixed-fee screening reports on a specific site or project (£1,950 fixed, one site, 5 working days), checking the connection queue, the wait, competing projects, and the planning and revenue-contract records
 
@@ -24,8 +25,6 @@ All figures below are confirmed. Register figures are Benzene's analysis of the 
 - Capacity-weighted average wait to the contracted connection date: {wait} years.
 - {pct2031}% of waiting capacity has a contracted date of 2031 or later.
 - Marked Gate 2: {n_g2} projects, {gw_g2} GW, average wait {wait_g2} years. Marked Gate 1: {n_g1} projects, {gw_g1} GW, average wait {wait_g1} years. Gate field blank: {n_gn} projects, {gw_gn} GW.
-- September 2026 balancing costs: £541m, of which about £390m was constraint costs. NESO's month-ahead forecast was £306m. Source: https://www.neso.energy/bsuos-outturn-september-2026
-- Gate 2 Phase 1 offer deadline: Ofgem agreed on 2 October 2026 to extend it from 30 September to 31 October 2026 (its second extension). Gate 2 Phase 2 offers stay due by 31 January 2027. We have not yet seen a NESO statement that every Phase 1 offer was issued. Source: https://www.ofgem.gov.uk/transparency-document/ofgem-agreement-alternative-gate-2-whole-queue-g2twq-timetable
 
 ## Status tags
 
@@ -35,7 +34,7 @@ All figures below are confirmed. Register figures are Benzene's analysis of the 
 
 ## Products and pricing
 
-- Queue map and weekly briefing: free
+- Queue map, register changes, substation pages and our record of calls: free
 - Deal check (Grid Claims Cross-Check): register check of up to 20 projects in 1 working day, £1,450; your first one is free. Full report with planning and fee exposure, £3,950, 10 working days
 - Free substation check: queued capacity, Gates and dates at any substation, reply within one business day
 - Screening report: £1,950 fixed, one site, 5 working days. If it does not answer the brief, the client does not pay

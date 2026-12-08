@@ -1,15 +1,17 @@
 # Benzene
 
-> UK grid connection intelligence from primary public sources. Benzene tells developers, land and planning advisers, lawyers and investors whether a site can connect to the grid and when, using NESO's connection register and the planning and contract records around it. Every figure is labelled confirmed, reported or inferred.
+> UK grid connection intelligence from primary public sources. Benzene checks the grid claims in a deal or on a site (connection dates, Gate status and queue position) against NESO's connection register and our weekly history of it, for funds, lenders, lawyers, developers, land and planning advisers. Every figure is labelled confirmed, reported or inferred.
 
 ## What Benzene does
 
 - A free interactive map of Britain's transmission connection queue: https://www.benzene-group.com/queue-map.html
 - A free list of every change between NESO register files (projects joining, leaving or moving their connection date): https://www.benzene-group.com/changes.html
-- A free weekly briefing on what changed in the underlying data, with sources
+- A free page for every substation in the queue, with each project, its Gate and the history of its connection date: https://grid.benzene-group.com/
+- A public record of our calls: every date risk rating we publish, scored against later registers: https://grid.benzene-group.com/calls/
+- The Grid Claims Cross-Check (deal check): every grid claim in a deal checked against the public record in one working day. First check free (up to 20 projects), then £1,450
 - Fixed-fee screening reports on a specific site or project (£1,950 fixed, one site, 5 working days), checking the connection queue, the wait, competing projects, and the planning and revenue-contract records
 
-Research is produced with AI systems that read primary sources directly, and every report is reviewed before it is sent. Benzene reports what public records say. It does not provide engineering, legal or investment advice.
+Every figure is checked against its primary source before a report is sent. Benzene reports what public records say. It does not provide engineering, legal or investment advice.
 
 ## Gate 1 and Gate 2
 
@@ -17,14 +19,12 @@ Under NESO's connections reform, Gate 2 projects receive a confirmed connection 
 
 ## Selected figures
 
-All figures below are confirmed. Register figures are Benzene's analysis of the NESO TEC Register file of 26 November 2026, transmission connections only.
+All figures below are confirmed. Register figures are Benzene's analysis of the NESO TEC Register file of 7 December 2026, transmission connections only.
 
-- Capacity waiting to connect: 591.4 GW in 1,674 unbuilt projects at 1,035 sites. 81.8 GW is connected.
+- Capacity waiting to connect: 592.1 GW in 1,676 unbuilt projects at 1,036 sites. 81.8 GW is connected.
 - Capacity-weighted average wait to the contracted connection date: 6.7 years.
 - 75% of waiting capacity has a contracted date of 2031 or later.
-- Marked Gate 2: 145 projects, 26.6 GW, average wait 1.5 years. Marked Gate 1: 929 projects, 334.2 GW, average wait 8.0 years. Gate field blank: 600 projects, 230.7 GW.
-- September 2026 balancing costs: £541m, of which about £390m was constraint costs. NESO's month-ahead forecast was £306m. Source: https://www.neso.energy/bsuos-outturn-september-2026
-- Gate 2 Phase 1 offer deadline: Ofgem agreed on 2 October 2026 to extend it from 30 September to 31 October 2026 (its second extension). Gate 2 Phase 2 offers stay due by 31 January 2027. We have not yet seen a NESO statement that every Phase 1 offer was issued. Source: https://www.ofgem.gov.uk/transparency-document/ofgem-agreement-alternative-gate-2-whole-queue-g2twq-timetable
+- Marked Gate 2: 147 projects, 26.7 GW, average wait 1.5 years. Marked Gate 1: 930 projects, 334.4 GW, average wait 8.0 years. Gate field blank: 599 projects, 231.0 GW.
 
 ## Status tags
 
@@ -34,14 +34,14 @@ All figures below are confirmed. Register figures are Benzene's analysis of the 
 
 ## Products and pricing
 
-- Queue map and weekly briefing: free
+- Queue map, register changes, substation pages and our record of calls: free
+- Deal check (Grid Claims Cross-Check): register check of up to 20 projects in 1 working day, £1,450; your first one is free. Full report with planning and fee exposure, £3,950, 10 working days
 - Free substation check: queued capacity, Gates and dates at any substation, reply within one business day
 - Screening report: £1,950 fixed, one site, 5 working days. If it does not answer the brief, the client does not pay
 - Data centre power brief: £2,950 fixed for up to three sites (£1,950 for one), 7 working days. Compares candidate sites for a large demand connection: transmission queue, local demand headroom, nearby generation and Ofgem's proposed data centre commitment fee at the requested size. Not an engineering study or legal advice. Sample: https://www.benzene-group.com/sample-data-centre-brief.html
 - Landowner grid note: £495 fixed, one site, 3 working days. A two-page note for land agents and landowners pricing an option on how crowded the grid is near the land. Not a valuation or advice on option terms. Sample: https://www.benzene-group.com/sample-landowner-note.html
-- Transaction Due Diligence: £3,950, 4 weeks. A desk-based review of public registers on named projects, not an engineering or legal review
 - Site Selection Sprint: £6,450, 8 weeks
-- Queue watch: £99 a month per watched site, five sites for the price of four. An email after each new NESO register on what changed at those sites
+- Portfolio watch: £99 per project a month, or £1,300 a month for a whole portfolio. An email after each new NESO register on what changed at those projects. Founding clients who start by 18 December 2026 pay £950 a month, fixed for 12 months
 - Annual Intelligence Subscription: £15,600 a year
 
 ## Contact
