@@ -19,6 +19,7 @@ except ImportError:
 
 API = 'https://api.neso.energy/api/3/action/package_show?id=transmission-entry-capacity-tec-register'
 HOLD_PCT = 10.0
+SHARE_FIGS = {'pct2031', 'g2share', 'g2by2029'}
 NUMERIC = ['queued_gw', 'projects', 'wait', 'pct2031', 'g2share', 'n_g2', 'gw_g2', 'wait_g2',
            'n_g1', 'gw_g1', 'wait_g1', 'n_gn', 'gw_gn', 'g2by2029']
 
@@ -109,7 +110,12 @@ for c in upd['changes']:
         was, now = float(c['was'].replace(',', '')), float(c['now'].replace(',', ''))
         pct = (now - was) / was * 100 if was else 100.0
         c['pct'] = round(pct, 1)
-        if abs(pct) > HOLD_PCT:
+        # Whole-number percentage shares (for example g2share 4 to 5) jump by a large relative
+        # amount on a rounding step; hold those only on a real move of more than 3 points.
+        if c['figure'] in SHARE_FIGS:
+            if abs(now - was) > 3:
+                hold.append(c)
+        elif abs(pct) > HOLD_PCT:
             hold.append(c)
     moves.append(c)
 
