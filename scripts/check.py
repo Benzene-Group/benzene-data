@@ -115,7 +115,7 @@ for r in csv.DictReader(open(LIST, encoding='utf-8-sig')):
     fee = p.get('proposed_battery_fee_gbp')
     if fee:
         o['proposed_fee_gbp'] = f'{fee[0]:,} to {fee[1]:,}'
-        flags.append(('amber', f'Ofgem\'s proposed battery commitment fee (not final): £{fee[0] / 1e6:,.2f}m at the starting rate, up to £{fee[1] / 1e6:,.2f}m at the cap.'))
+        flags.append(('amber', f'Ofgem\'s battery commitment fee (CMP470, approved 1 Dec 2026; due to switch on after 31 Mar 2027): £{fee[0] / 1e6:,.2f}m at the starting rate, up to £{fee[1] / 1e6:,.2f}m at the cap.'))
     ahead = [q for q in by_site[p['site']] if q is not p and q['date'] and rd and pdate(q['date']) and pdate(q['date']) <= rd]
     o['ahead_mw'] = round(sum(q['mw'] for q in ahead), 1)
     o['ahead_n'] = len(ahead)
@@ -165,7 +165,7 @@ L += ['## Sources and limits', '',
       f'- NESO Transmission Entry Capacity register, {REG} (NESO Open Data Licence). Embedded projects appear only if they hold a transmission agreement.',
       '- Date history and realistic dates: Benzene\'s weekly copies of the register, method at https://grid.benzene-group.com/method/. A statistical view of similar projects, not a forecast for any one project.',
       f'- Planning: DESNZ Renewable Energy Planning Database ({PFL}), matched by name and by location. "None found" means none of that technology and a similar size within 20 km; the database lags, so confirm with the council.',
-      '- Fee figures are Ofgem\'s CMP470 proposal of 17 September 2026, not a final decision.',
+      '- Fee figures follow Ofgem\'s CMP470 decision of 1 December 2026: £3,000/MW rising to a £25,000/MW cap, from Gate 2 acceptance to energisation, after the security freeze ends on 31 March 2027.',
       '- Information, not legal, engineering, planning or investment advice.',
       '', '## Keeping watch', '',
       'Registers change twice a week. We can watch every project on this list and tell you within a day of each new register if a date, Gate status or queue position changes: £99 per project a month, or £1,300 a month for a whole portfolio. Founding clients who start by 18 December 2026 pay £950 a month, fixed for 12 months (first five only).']

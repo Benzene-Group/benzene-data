@@ -187,14 +187,14 @@ for x in sites:
     bat_other = sum(r[3] for r in bat if str(r[6]) != '2')
     x['_fee'] = (bat_g2, bat_other)
     if bat:
-        ftxt = (f'<h2>Proposed battery queue fee</h2><p>Ofgem has proposed a commitment fee for battery projects holding Gate 2 queue positions: '
-                f'£3,000 per MW to start, rising in steps every six months, while batteries stay oversubscribed, to a maximum of £25,000 per MW. It is returned when a project connects. '
-                f'This is a proposal, not a final decision (Ofgem minded-to consultation, 17 September 2026).</p><p>')
+        ftxt = (f'<h2>Battery queue fee</h2><p>Ofgem has approved a commitment fee for battery projects holding Gate 2 queue positions (decision of 1 December 2026, CMP470): '
+                f'£3,000 per MW to start, £5,000 after six months, then £5,000 more every six months while batteries stay oversubscribed, to a maximum of £25,000 per MW. '
+                f'It runs from accepting a Gate 2 offer until the project connects, and is returned when it does. A security freeze runs to 31 March 2027, so the fee is due to switch on after that. Some co-located projects are exempt.</p><p>')
         if bat_g2:
             ftxt += f'Battery projects here holding Gate 2: <b>{fmw(bat_g2)} MW</b>, so about <b>£{bat_g2 * 3000 / 1e6:,.1f}m</b> at the starting rate and up to <b>£{bat_g2 * 25000 / 1e6:,.1f}m</b> at the cap. '
         if bat_other:
             ftxt += f'Another {fmw(bat_other)} MW of batteries here would face it on reaching Gate 2. '
-        ftxt += f'Sources: <a href="https://www.ofgem.gov.uk/press-release/ofgem-moves-free-grid-capacity-tackling-excess-battery-projects">Ofgem press release</a>, <a href="https://www.ofgem.gov.uk/sites/default/files/2026-09/CMP470-Minded-to-Consultation.pdf">CMP470 consultation</a>.</p>'
+        ftxt += f'Sources: <a href="https://www.ofgem.gov.uk/sites/default/files/2026-11/ofgem-decision-to-approve-cmp470.pdf">Ofgem decision to approve CMP470</a>.</p>'
     else:
         ftxt = ''
     qtab = (f'<h2>What sits in the queue</h2><p class="note">Sorted by contracted date. Register of {E(TEC_DATE)}. '
