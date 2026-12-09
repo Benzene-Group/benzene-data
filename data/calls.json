@@ -19,6 +19,55 @@
           "https://connections.nationalgrid.co.uk/connections-reform/gate-2-phase-1-offer-schedule"
         ]
       ]
+    },
+    {
+      "id": "nged-8-jan-miss",
+      "made": "2026-12-09",
+      "where": "Calls page, grid.benzene-group.com",
+      "call": "National Grid will miss its 8 January 2027 offer date for at least one of Coventry, Drakelow, Staythorpe, Willington, Cellarhead, Ratcliffe and Rugeley. Batches 9, 10 and 11 all missed their printed dates, and these dates have already been pushed back once. Our confidence: likely.",
+      "status": "Still open",
+      "checked": "",
+      "outcome": "To be checked against the schedule after 8 January 2027.",
+      "sources": [
+        [
+          "National Grid Gate 2 Phase 1 offer schedule",
+          "https://connections.nationalgrid.co.uk/connections-reform/gate-2-phase-1-offer-schedule"
+        ]
+      ]
+    },
+    {
+      "id": "nged-walpole-29-jan",
+      "made": "2026-12-09",
+      "where": "Calls page, grid.benzene-group.com",
+      "call": "Walpole will not have its Gate 2 Phase 1 offers by 29 January 2027. It sits in the group pushed back furthest, and the schedule already signalled it may need a further extension. Our confidence: likely.",
+      "status": "Still open",
+      "checked": "",
+      "outcome": "To be checked against the schedule after 29 January 2027.",
+      "sources": [
+        [
+          "National Grid Gate 2 Phase 1 offer schedule",
+          "https://connections.nationalgrid.co.uk/connections-reform/gate-2-phase-1-offer-schedule"
+        ]
+      ]
+    },
+    {
+      "id": "battery-exits-before-fee",
+      "made": "2026-12-09",
+      "where": "Calls page, grid.benzene-group.com",
+      "call": "More battery storage capacity will leave NESO's TEC register between 1 January and 31 March 2027 than left it between 1 September and 30 November 2026, as projects drop out before Ofgem's approved commitment fee switches on after 31 March 2027. Measured from our weekly copies of the register. Our confidence: fairly likely.",
+      "status": "Still open",
+      "checked": "",
+      "outcome": "To be checked against the first NESO register published after 31 March 2027.",
+      "sources": [
+        [
+          "Ofgem decision to approve the battery commitment fee (CMP470), 1 December 2026",
+          "https://www.ofgem.gov.uk/press-release/ofgem-moves-free-grid-capacity-tackling-excess-battery-projects"
+        ],
+        [
+          "NESO TEC Register",
+          "https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register"
+        ]
+      ]
     }
   ]
 }
