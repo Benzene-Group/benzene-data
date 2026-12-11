@@ -1,0 +1,1593 @@
+customer,projects,date_later,date_earlier,gate_changes,joined,left,mw_on_moved_rows,sites,latest_change,example_projects
+QAIR RENEWABLES UK LIMITED,15,3,4,14,30,15,2260.0,Capenhurst GSP; East Anglia Connection Node E 400kV Substation; North Anglia Connection Node A 132kV Substation; Red Moss Farm 132kV Substation,2026-11-03,Brae House Farm; Church Road Farm; Craig Moss Farm; Dalchork Farm; Fairmead and Yewtree Farm; Hill Farm; Manor Farm; Penrhiwdarren Farm; Red Moss Farm; Roger Hill Farm; South Powrie Farm; Strawberry Farm; Wacton Road Farm; Whiteleigh Farm; Wymondham Road Farm
+Downing Renewable Developments LLP,12,4,2,9,22,20,3099.8,Leeds North Connection Node B 400kV Substation; Leeds North Connection Node C 400kV Substation; Margam B 400kV Substation; WEST ANGLIA CONNECTION NODE B 400KV SUBSTATION,2026-11-03,Ashbrook Lane BESS; Caegarw Farm; Didcot BESS 1; Didcot BESS 2; FCC Thurcroft BESS; Holbeach Marsh Energy Park; Jackdaw BESS; Meridien Solar Farm; Monk Fryston; Rat Hall Mod App; Rat Hall Solar; Taigh an Uillt Energy Storage Park
+Lightsource Renewable UK Development Limited,36,1,4,35,69,34,1200.0,Derbyshire Connection Node B 400kV Substation; Marston Vale 400kV Substation; South Wales West Connection Node C 400kV,2026-11-17,Bargatton Farm BESS; Brentford (SSEN-FBT624) -120MW BESS; Lightsource Auchans; Lightsource Bagots Farm; Lightsource Bargatton Farm; Lightsource Berthlwyd; Lightsource Bodelwyddan; Lightsource Bramford PV & BESS; Lightsource Braybrooke; Lightsource Enderby PV+BESS; Lightsource Ferryside PV; Lightsour
+TELIS ENERGY UK LIMITED,19,3,2,17,37,28,5000.0,Derbyshire Connection Node A 400kV Substation; Enderby 400kV Substation; Trent Valley South Connection Node A 400kV,2026-11-17,Biggleswade High Impact Green Energy Hub; Brodsworth High Impact Green Energy Hub (Brodsworth HIGEH); Daventry High Impact Green Energy Hub (HIGEH) 1; Didcot High Impact Green Energy Hub (HIGEH) 1; East Claydon High Impact Green Energy Hub (HIGEH) 1; Eaton Socon High Impact Green Energy Hub (HIGEH) 
+RWE Renewables UK Onshore Wind Limited,14,3,2,10,14,2,554.3,Ceislien Wind Farm; DEUCHERAN HILL 2 132KV SUBSTATION; Enoch Hill 132/33kV Substation; Lorg Wind Farm 132/32kV,2026-10-27,Balinoe Wind Farm; Ceislein Wind Farm; Creachan Wind Farm; Daer Wind Farm; Deucheran Hill 2 Wind Farm; Enoch Hill; Enoch Hill 2 Wind Farm; Eredine Wind Farm; Gaerwen Wind Farm; Grimshader Wind Farm; Heastabhal Wind Farm; Lorg Extension Wind Farm; Lorg Wind Farm; Strathy Wood Wind Farm
+ENSO GREEN HOLDINGS LIMITED,26,3,1,9,13,44,1400.0,Stoke Bardolph 400kV Substation; Wymondley 400kV Substation,2026-10-20,Berkswell (Tertiary); Canterbury Tertiary; Capenhurst; Capenhurst Tertiary; Cellarhead; Cilfynydd; Exeter Main; Feckenham; High Marnham 400; Legacy 400; Monk Fryston; Norton; Pembroke (spare bay); Rassau; Ratcliffe-on-Soar II; Rayleigh 2 Tertiary; Rye House (Tertiary); Staythorpe; Stoke Bardolph 400
+ENSO GREEN HOLDINGS X LIMITED,12,2,2,15,19,9,1600.0,Cellarhead 400kV Substation; West Anglia Connection Node E 400kV Substation,2026-10-20,Cellarhead; Chickerell; Cilfynydd; Exeter Main; Feckenham; High Marnham 400; Langage 400; Long Stratton 400; Monk Fryston; Norton; Pelham 400; Staythorpe
+TAGENERGY DEVELOPMENT UK LIMITED,5,2,2,4,8,8,1000.0,Conland Substation; Letham 400/275kV substation,2026-11-26,Caldwell Road; Glenrothes Hybrid BESS & Solar PV; Grangemouth  Hybrid BESS & Solar PV; Greta III; Shaftesbury Energy Park
+PERIGUS ENERGY UK LIMITED,4,1,3,4,0,0,679.8,Dunan Hill 400kV substation; Seat Hill 132kV Substation,2026-11-17,Dunan Hill; Knockton Wind Farm; Scaw Law Wind Farm; Seat Hill Wind Farm
+S4 UK DEV LTD,3,2,2,2,0,0,750.0,L48 BESS GLEN APP 275/132KV SUBSTATION; New Deer 2 132kV Substation,2026-10-20,L48 BESS Dams of Craigie; L48 BESS Glen App; UPPER GREENFIELDS BESS
+IB VOGT UK LTD,16,1,2,7,20,24,1040.0,Feckenham 400kV Substation; High Marnham 400kV Substation; Trent Valley South Connection Node C 400kV Substation,2026-11-17,Bicker Fen; Burdiehouse BESS; Butlers Wood PV & BESS Station; Cellarhead PV & BESS Station; Drakelow PV & BESS Station; East Quantoxhead PV & BESS Station; Epworth PV & BESS Station; Feckenham PV & BESS Station; Keith BESS Station; Lackenby PV & BESS Station; Morton Manor PV & BESS Station; Siddingt
+ZENOBE ENERGY LIMITED,12,1,2,2,0,12,930.0,Butlers Wood 400kV Substation; Wearside Connection Node B 400kV Substation; Wearside Connection Node D 400kV Substation,2026-11-17,Zenobe Butler's Wood BESS; Zenobe Hartmoor BESS; Zenobe Hawthorn Pit BESS; Zenobe Landulph BESS; Zenobe Little Horsted BESS; Zenobe Necton BESS; Zenobe New Deer Battery Storage; Zenobe Norton; Zenobe Spennymoor BESS; Zenobe Stalybridge Project; Zenobe Thornton BESS; Zenobe Yaxley BESS
+ANESCO LIMITED,7,1,2,6,13,9,630.6,High Marnham 400kV Substation; Shrewsbury 400kV Substation,2026-10-20,BlackDyke BESS; Derwent Solar PV Array; High Marnham Solar Farm; Kenwick Solar; Overton Grange BESS; Redhall BESS; Stirling BESS
+BLUEFLOAT ENERGY UK HOLDINGS LIMITED,5,2,1,1,0,5,900.0,Alverdiscott 400kV Substation,2026-11-03,Bellrock Offshore Wind Farm; Broadshore Offshore Wind Farm; Petroc Extension Offshore Wind Farm; Petroc Offshore Wind Farm; Scaraben Offshore Wind Farm
+GF Norwich Energy Ltd,1,2,1,1,2,2,1200.0,NORTH ANGLIA CONNECTION NODE A 400kV SUBSTATION,2026-11-03,GF Norwich BESS
+BRUTON ONE BESS LIMITED,1,2,1,1,2,2,900.0,Grimsby West 400kV Substation,2026-11-03,Great Coates BESS
+SSE FIDDLERS FERRY BATTERY LIMITED,1,2,1,1,3,3,450.0,Fiddlers Ferry 275kV Substation,2026-09-22,SSE Fiddlers Ferry Battery Energy Storage
+GPC 2008 Ltd,1,0,3,1,2,2,300.0,Leeds North Connection Node C 132kV Substation,2026-11-03,Fryston Lane 100MW BESS
+EPL NEWCO9 LIMITED,1,2,1,1,2,2,1440.0,North Anglia Connection Node E 400kV Substation,2026-11-03,EPL Suffolk
+SSE GENERATION LIMITED,34,2,0,3,0,34,288.6,ACHANY EXTENSION WIND FARM 132/33KV Substation; Strathy South 132/33kV Substation,2026-11-26,Achany Extension Wind Farm; Aigas (part of the Beauly Cascade); Bhlaraidh Extension Wind Farm; Bhlaraidh Wind Farm; Burghfield; Cashlie (Part of Killin Cascade Hydro Scheme); Ceannacroc (part of the Moriston Cascade); Chickerell; Cloiche Wind Farm; Clunie (part of the Clunie Cascade); Culligran (par
+SCOTTISHPOWER RENEWABLES (UK) LIMITED,32,1,1,9,60,56,168.0,Sheirdrim 132kV Substation,2026-10-27,Ardkinglas; Arecleoch Windfarm Extension; Beinn Tharsuinn; Beinn Tharsuinn Repower; Beinn an Tuirc 1; Beinn an Tuirc 2; Beinn an Tuirc 3; Blacklaw Extension; Carrick Wind Farm; Clauchrie Windfarm; Dersalloch Wind Farm; Dersalloch Wind Farm Extension; Dunlaw Extension; Earraghail Renewable Energy Dev
+PIVOTED POWER LLP,32,2,0,16,47,50,106.9,Alverdiscott 400kV Substation; Braintree 400kV Substation,2026-11-03,Alverdiscott; Axminster; Bolney; Braintree; Bramford (Tertiary); Bredbury; Burwell (Tertiary); Bustleholme; Carrington; Coventry; Cowley; Exeter (Tertiary); Indian Queens; Kearsley; Kemsley; Kirkby (Tertiary); Laleham; Landulph; Mannington; Norwich; Oldbury (Tertiary); Pivot Power Harker Hybrid; Sea
+Bluestone Energy Ltd,31,2,0,18,45,44,98.7,Bonnybridge 132/33kV; Elderslie 132/33kV,2026-11-17,Beddington 1 BESS; Beddington 2 BESS; CRT Keadby 2; Chessington Estate; Dougliehill BESS; Drakelow Power Station 1 BESS; Drakelow Power Station 2 BESS; Drakelow Power Station 3 BESS; Drakelow Power Station 4; Grovers Farm BESS; High Bardrain Wood & Moor; Intwood Farm BESS; Lacey's Farm BESS; Lebanon
+Econergy International Limited,11,1,1,9,20,21,498.0,Kincardine North 400kV Substation; Wymondley 2 400kV Substation,2026-10-27,EcoGrainWest; EcoGrimsbyWest; EcoKilwinning; EcoKincardine; EcoLovedean; EcoMablethorpe; EcoMossmorran; EcoStocksbridge; EcoUskmouth; EcoWymondley; EcoYaxley1
+Invenergy Development UK Ltd,8,0,2,6,14,8,456.0,Mid Hill 132kV Substation,2026-10-20,Caorach; Cliffhope; Craiglarie Wind Farm; Creag Dhubh Windfarm; Knarie; Mid Hill; Narie; Tioram Wind Farm
+STARLIGHT ENERGY UK LIMITED,7,1,1,3,12,12,400.0,Axminster 132kV Substation,2026-12-07,Coddington; Grindon Grange; Jubilee Farm; Kennishead; Old Park Farm; Ratcliffe on Soar; Valley Farm
+BROCKWELL ENERGY LIMITED,6,2,0,5,12,12,155.0,CHALMERSTON WINDFARM 132kV SUBSTATION; New Cumnock North 132kV Substation,2026-10-13,Breezy Hill Wind Farm; Chalmerston Windfarm; Glenmuir Windfarm; Glentaggart 150MW BESS; Upper Beoch Windfarm; Westfield BESS
+BROCKWELL STORAGE & SOLAR LIMITED,6,2,0,2,12,11,560.0,Kilmarnock Town 275/33kV Substation; Willington 400kV Substation,2026-09-29,Didcot Energy Park; Dolphingstone Farm; Eaton Socon Solar; Inchbean  Energy Park; Longriggs Energy Park; Willington Energy Park
+Greta IV Limited,4,1,1,4,8,5,1000.0,North Anglia Connection Node B 400kV Substation,2026-10-20,Greta IV (b); Greta IV (c); Greta IV (d); Project Number 4
+SolarFour Ltd,4,1,1,4,8,4,1740.0,Cheshire Connection Node A 400kV Substation; Staffordshire Connection Node A 400kV Substation,2026-11-17,Bradford Solar Farm; Ludgershall - Bicester Solar Farm PVDP; New Marton Solar Farm - PVDP; PVDP Scarning
+GWYNT GLAS OFFSHORE WIND FARM LIMITED,3,1,1,3,6,5,600.0,Alverdiscott 400kV Substation,2026-11-17,Gwynt Glas Offshore Wind Farm; Gwynt Glas Offshore Wind Farm 2; Torridge Offshore Wind Farm
+SSE RENEWABLES SOLAR & BATTERY HOLDINGS LIMITED,3,1,1,3,6,6,900.0,Blyth 275kV Substation,2026-10-20,Blyth BESS; Brinsworth; Chesterfield
+OFFSHORE WIND LIMITED,3,1,1,2,4,5,600.0,Alverdiscott 400kV Substation,2026-11-03,Merlin 2 Offshore Windfarm; Merlin Offshore Wind Farm; Morecambe Offshore Wind Farm
+ENSO GREEN HOLDINGS Q LIMITED,2,0,2,1,2,1,457.0,Capenhurst 275kV Substation; Capenhurst 400kV Substation,2026-10-13,Capenhurst; Capenhurst Tertiary
+ALCEMI STORAGE DEVELOPMENTS 5 LIMITED,2,2,0,2,2,2,1000.0,ALCEMI SCORE BATTERY ENERGY STORAGE FACILITY 400KV SUBSTATION; Alcemi Score Battery 400kV Substation,2026-10-13,Alcemi Score 2 Battery Energy Storage Facility; Alcemi Score Battery Energy Storage Facility
+GLENDOE STORAGE LIMITED,2,1,1,1,2,2,1800.0,Loch Nan Eun 275/18kV,2026-10-20,Fort Augustus Storage; Loch nan Eun PSH
+ONPATH ENERGY LIMITED,2,0,2,2,0,0,160.0,Airds Hill WindFarm 132kV Substation,2026-10-20,Airds Hill Wind Farm; Tealing Energy Park
+SANQUHAR II COMMUNITY WIND CO LTD,1,2,0,2,2,1,387.0,Sanquhar II Wind Farm Substation,2026-11-10,Sanquhar II Wind Farm
+Geocore (Newarthill) Ltd,1,2,0,1,2,2,600.4,Newarthill Energy Park 275kV Substation,2026-07-14,Newarthill Energy Park
+FIELD KNOCKNAGAEL LTD,1,1,1,1,2,1,400.0,Knocknagael 132kV Substation,2026-10-20,Knocknagael BESS
+FIELD BEAULY LTD,1,1,1,1,2,1,200.0,BEAULY 02 BESS 132kV SUBSTATION,2026-10-20,Beauly 02 BESS
+BLACKHILLOCK FLEXPOWER LTD,1,2,0,1,2,2,698.0,Blackhillock 400kV Substation,2026-06-16,Blackhillock Battery
+COWLEY 7 RENEWABLES LTD,1,1,1,1,2,2,1400.0,Cowley 400kV Substation,2026-11-03,Cowley Farm 2
+ASTWOOD GREEN ENERGY LTD,1,1,1,1,2,1,1040.0,West Anglia Connection Node G 400kV Substation,2026-11-03,Astwood  Solar Farm GEC
+BROXBURN ENERGY STORAGE LIMITED,1,1,1,1,2,1,100.0,Broxburn 132/33kV,2026-06-23,Almondell Lodge BESS & Solar Development
+EPPING ENERGY PARK LIMITED,1,1,1,1,2,2,499.8,Waltham Cross B 400kV Substation,2026-11-03,Waltham Cross PV & BESS Sub
+CODDINGTON 10 RENEWABLES LTD,1,1,1,1,2,2,2000.0,Coddington 400kV Substation,2026-11-03,Navenby Farm
+Frodsham Devco Limited,1,1,1,1,2,1,480.0,Frodsham 400kV Substation,2026-11-03,Weaver BESS
+IRONBRIDGE GREEN NG LIMITED,1,1,1,1,2,1,800.0,Ironbridge 400kV Substation,2026-10-20,Ironbridge Green Energy Centre
+AW1 ENERGY STORAGE LIMITED,1,1,1,1,2,2,240.0,Uskmouth 132kV Substation,2026-10-20,Uskmouth - New Connection
+ARM Cedar Limited,1,0,2,1,2,1,960.0,Trent Valley South Connection Node B 400kV Substation,2026-11-03,Worksop BESS
+ALCEMI STORAGE DEVELOPMENTS 8 LTD,1,1,1,1,2,2,560.0,Whitburn 400kV substation,2026-10-20,Alcemi Armadale BESS
+Shama BESS Limited,1,1,1,1,2,2,1000.0,Grimsby West 400kV Substation,2026-10-20,Grimsby BESS
+Noventum Power Solar 8 Limited,1,1,1,1,2,2,920.0,North Anglia Connection Node A 400kV,2026-11-03,Noventum -Long Stratton
+GLEN ULLINISH WF 2 LTD,1,2,0,1,2,2,480.0,Glen Ullinish Extension 132/33kV Substation,2026-11-03,Glen Ullinish Extension
+IGP ENERGY STORAGE 6 LIMITED,1,1,1,1,2,2,1000.0,Kincardine North 400kV Substation,2026-10-20,Tulliallan BESS
+Bluestone Beddington 1 Ltd,1,0,2,1,2,1,480.0,London South Connection Node A 132kV Substation,2026-11-03,Beddington 1 BESS
+Mooir Vannin Offshore Wind Farm Limited,1,1,1,1,2,2,2640.0,IMW01 OFFSHORE 275/66KV OFFSHORE SUBSTATION,2026-10-20,Isle of Man Offshore Wind Farm
+KEITH SOLAR PV LIMITED,1,1,1,1,2,2,300.0,Keith Solar Farm 275kV Substation,2026-10-20,Keith Solar Farm
+Cilfynydd BESS Limited,1,1,1,1,2,2,699.8,Cilfynydd 400kV Substation,2026-11-03,Cilfynydd BESS
+GALILEO 02 LIMITED,1,1,1,1,2,1,154.0,CRAIGHEAD WIND FARM 132kV SUBSTATION,2026-10-20,Craighead Wind Farm
+GLEN ULLINISH WF LIMITED,1,2,0,1,2,2,99.8,Glen Ullinish 132/33kV Substation,2026-11-26,Glen Ullinish Wind Farm
+West Saval Battery Storage Ltd,1,1,1,1,2,2,400.0,West Saval Substation 132 kV,2026-10-20,West Saval Battery Storage
+Pittlesheugh Farm BESS Limited,1,0,2,1,2,1,680.0,Eccles 400/132kV,2026-10-20,Pittlesheugh Farm
+STATKRAFT HIGHLANDS PSH LIMITED,1,2,0,2,0,0,1000.0,Loch na Cathrach 275kV Switching Station,2026-11-10,Loch na Cathrach Pumped Storage Hydro
+Field Netherton Ltd,1,1,1,1,1,0,400.0,Longside 400kV Substation,2026-10-20,Netherton Hub Bess
+KINCRAIG ENERGY CENTRE LIMITED,1,1,1,1,1,0,41.2,Dyce 132/33kV GSP,2026-09-01,Kincraig Energy Centre
+Norfolk Vanguard East Ltd,1,1,1,2,0,0,800.0,Necton 400kV Substation,2026-10-27,Vanguard East
+HAMS HALL NG LIMITED,1,0,2,2,0,0,800.0,Hams Hall 400kV Substation,2026-10-20,Hams Hall Green Energy Centre
+LETHANS EAST WIND FARM LIMITED,1,1,1,1,0,0,170.0,Lethans Collector 132kV Substation,2026-07-14,Lethans Wind Farm Extension
+HALDANE ENERGY PROJECT 5 LIMITED,1,0,2,1,0,0,7200.0,Teeside Connection Node B,2026-10-20,Bute Hydrogen Project 5
+HALDANE ENERGY PROJECT 7 LIMITED,1,1,1,1,0,0,4800.0,Solent Connection Node C 400kV,2026-10-20,Bute Hydrogen Project 7.1
+HUNTERSTON GRID 3 LTD,1,1,1,1,0,0,0.0,Ayrshire Grid 400kV Collector Substation,2026-06-23,Ayrshire Grid Services Facility
+LONDON AND ESSEX ENERGY LIMITED,1,1,1,1,0,0,400.0,Warley 275kV Substation,2026-10-20,Warley Battery Energy Storage
+AGR SOLAR 2 LIMITED,1,1,1,4,0,0,107.1,Bicker Fen 400kV Substation,2026-11-03,Bicker Fen 1 Solar
+Lethans Wind Farm Limited,1,1,1,1,0,0,264.0,Lethans Collector Substation,2026-07-14,Lethans Wind Farm
+Asuk Holdco 2 Limited,1,1,1,2,0,0,100.0,Breakish 132kV Substation,2026-10-27,Breakish Windfarm
+Persley Croft BESS Ltd,1,0,2,1,0,0,100.0,Persley 132/33kV GSP Substation,2026-09-22,Persley Croft BESS
+Kirkton Wind Farm Limited,1,1,1,1,0,0,120.0,Connagill 275kV Substation,2026-10-20,Kirkton Wind Farm
+SSE Generation Limited,34,1,0,0,68,33,207.6,Strathy South 132/33kV Substation,2026-08-25,Achany Extension Wind Farm; Aigas (part of the Beauly Cascade); Bhlaraidh Extension Wind Farm; Bhlaraidh Wind Farm; Burghfield; Cashlie (Part of Killin Cascade Hydro Scheme); Ceannacroc (part of the Moriston Cascade); Chickerell; Cloiche Wind Farm; Clunie (part of the Clunie Cascade); Culligran (par
+Renewable Energy Systems Limited,29,1,0,13,22,36,600.0,Derbyshire Connection Node B 400kV Substation,2026-11-17,Aberarder Extension Wind Farm; Acha Energy Storage; Bishops Dal Energy Park; Blair Hill Wind Farm; Bloch Energy Park; Cairn Duhie Wind Farm; Cairnmore Hill Wind Farm; Cliff Hill Energy Farm; Clune Wind Farm; Contullich BESS; Corshellach Battery Energy Storage System; Craigend; Dunmill Energy Storage
+INNOVA RENEWABLES LIMITED,19,0,1,2,10,24,1025.0,Pentir 400kV Substation,2026-10-13,Bushbury Green Energy Centre; Butlers Wood Green Energy Centre; Cellarhead Green Energy Centre; Daines Green Energy Centre; East Claydon Green Energy Centre; Enderby Green Energy Centre; Feckenham Green Energy Centre; Harker Green Energy Centre; Hawthorn Pit Green Energy Centre; Heysham Green Energy
+BAYWA R.E. UK LIMITED,10,0,1,4,17,16,47.5,Mannington 400kV Substation,2026-08-11,Bernicia Energy Park; Caithness Energy Storage; Druim Leathann BEGA; Longside BESS; Mannington; Norton; Oaklands Farm Solar PV; Redshaw Energy Park; Thormanby Solar PV & BESS; Tinnisburn Wind Farm
+Statkraft UK Ltd,10,1,0,8,17,9,600.0,Neilston 400kV Substation,2026-08-18,Baillie Greener Grid Park; Cruach Bhreac Wind Farm; East Claydon Greener Grid Park; East Lincolnshire Solar; Feckenham Greener Grid Park; Lovedean Greener Grid Park; Neilston 400kV Greener Grid Park; Scatsta Greener Grid Park; Scatsta1 Greener Grid Park; Statkraft SEWF
+ELGIN ENERGY ES CO LIMITED,8,1,0,8,8,13,129.0,Navenby 132kV Substation,2026-11-17,Balrobert Farm BESS; Bellbroughton Energy Park; Denton Estate Solar PV and BESS; Lanehurst Farm BESS; Longmorn Energy Park; Saver & Pashley Farm Energy Park; Vale of Neath (Rhigos Road); West Grimsby Farm
+Cairn Duhie Energy Limited,7,1,0,1,13,8,67.2,Berryburn 275/33kV GSP Substation,2026-11-17,Cairn Duhie Wind Farm; Cliff Hill Energy Farm; Fauldielaw; Hill of Towie 2 Wind Farm; Lawfield and Branxton Energy Park; Letch Beck Energy Park; Lower Pool Energy Park
+IGP INTERNATIONAL PROSPECTING LIMITED,6,1,0,3,12,12,249.0,Whitehouse 275kV Substation,2026-10-13,Alyth BESS Station; Long Stratton PV & BESS Station; Spennymoor BESS Station; Stallingborough PV & BESS Station; The Droves (formerly Swaffham PV & BESS); Whitehouse BESS station
+E Power Limited,6,1,0,4,12,10,63.0,Tomchrasky Wind Farm 132/33kV Substation,2026-11-10,Abhainn Dubh Wind Farm; Callisterhall Wind Farm; Ditcher Law; Glasvaar; Kellas Wind Farm; Tomchrasky Wind Farm
+ESB ASSET DEVELOPMENT UK LIMITED,6,1,0,2,10,10,96.0,Chleansaid Wind Farm 132kV Substation,2026-08-04,CPG Power; Celtic Sea Offshore Wind Farm (ESB); Chleansaid Wind Farm; Craigneil Wind Farm; Millmoor Rig Wind Farm; West Torrisdale
+Renantis UK Limited,6,1,0,7,10,5,25.0,Dunvegan 132/33kV Grid Supply Point Substation,2026-11-26,Assel Valley Extension Wind Farm; Gleann Eoghainn; Llywelyn Extension Offshore Wind Farm; Llywelyn Floating Offshore Wind Farm; Millennium East; Peninsula Energy Park
+VPI Power Limited,5,1,0,0,11,6,1800.0,Kingsnorth 400kV Substation,2026-07-21,Damhead Creek; Damhead Creek 2; Immingham; Rye House; Shoreham
+WIND 2 LIMITED,5,1,0,1,7,5,15.0,Rothienorman 2 400/33kV GSP,2026-11-17,Brae WF; Gwynt Alwen WF; Lincolnshire Energy Park; Stoneyfield; Windburn Wind Farm
+FRED OLSEN RENEWABLES LIMITED,5,0,1,5,0,0,114.0,Lethen Wind Farm 132/33kV Substation,2026-11-17,Balgray Wind Farm; Balnespick Wind Farm; Culachy Wind Farm; Lethen Wind Farm; Scawd Law Wind Farm
+KXP ALPHA I LIMITED,4,1,0,4,8,8,150.0,Ayr 275/33kV Substation,2026-11-17,Ayr Energy Storage; KX Alpha 1 Iron Acton; KXP Alpha 1 Little Horsted; KXP Alpha One
+NORIKER POWER LTD,4,0,1,1,6,8,500.0,Kingsnorth 400kV Substation,2026-10-13,Daines NP BESS; Elstree BESS NP; Kingsnorth BESS NP; Whitson BESS NP
+MUIRDEN ENERGY LLP,4,1,0,2,8,7,27.0,Clachan 2 132/33kV GSP Substation,2026-11-17,Creag Dhubh; Meall Buidhe Wind Farm; Strichen North BESS; Talladh a Bheithe
+EQUINOR NEW ENERGY LIMITED,3,0,1,5,4,4,350.0,South Wales East Node A 275kV Substation,2026-11-10,Equinor Celtic Sea 1; Equinor Celtic Sea 2; Whitson BESS NP
+SHAW-ENERGI LTD,3,0,1,3,6,6,300.0,Trent Valley South Connection Node A 400kV,2026-10-13,CODDINGTON BESS; DRAGON GREEN BESS; Waltham Cross BESS
+EKU ENERGY FAUNE PROJECTS (UK) LIMITED,3,0,1,1,6,6,39.9,Helensburgh 132/33kV,2026-07-07,Ardoch Farm Battery Storage; Drumfad Battery Storage System; STOR Field 9 BESS
+HEADWIND DEVELOPMENT SERVICES LIMITED,3,0,1,3,6,4,35.0,Taynuilt 132/33kV GSP Substation,2026-11-10,Beinn Ghlas; Causeymire 2 Wind Farm; Novar 2 Wind Farm
+RE Projects Development Limited,3,1,0,2,6,6,100.0,Staffordshire Connection Node B 132kV Substation,2026-10-13,Orchard BESS; Persley Croft BESS; Womblehill BESS Farm
+EAST CLAYDON STORAGE LIMITED,3,1,0,2,3,1,1000.0,East Claydon 400kV Substation,2026-10-13,East Claydon High Impact Green Energy Hub (HIGEH) 1; East Claydon Solar PV; East Claydon Storage
+O&G Solar (SPV 36) Limited,2,0,1,0,4,4,249.0,Bradford West 275kV Substation,2026-11-03,Bradford West BESS Substation; Warley PV & BESS
+MEDWAY POWER LIMITED,2,1,0,1,4,4,500.0,Kingsnorth 400kV Substation,2026-10-13,Medway 3 Power Station; Medway Power Station
+POTENCIA ENERGY LIMITED,2,0,1,1,4,4,47.0,Mybster 3 132/33kV Substation,2026-11-26,Lisa's Battery Storage; Mybster 2 Battery Storage
+Koehler Renewable Energy UK Limited,2,1,0,1,4,3,40.0,ROWANCRAIG WIND FARM 33KV SUBSTATION,2026-10-13,Rowancraig Wind Farm; Tarvie Wind Farm
+REWE 8 LIMITED,2,1,0,2,4,4,200.0,Wearside Connection Node B 400kV Substation,2026-11-17,Cilfynydd 2; Hawthorn BESS
+FLEET SOLAR LIMITED,2,1,0,1,4,4,47.5,Fleet 400kV Substation,2026-10-13,Fleet Solar PV; Fleet Tertiary
+P3P PARTNERS LLP,2,1,0,0,2,3,49.9,Braehead Park 132/33kV,2026-07-28,Oakview Farm BESS; Wright Street BESS
+Balbougie Energy Centre II Limited,2,1,0,1,2,2,42.0,Inverkeithing 132/33kV,2026-06-23,Balbougie Energy Centre; Balbougie Energy Centre BEGA
+WINDBURN WIND FARM LIMITED,2,1,0,2,3,1,75.0,Devonside 132kV Substation,2026-10-13,Windburn; Windburn Wind Farm
+SAGE NORTH SEA LIMITED,2,1,0,1,2,2,20.0,St Fergus Mobil 132/11kV Substation,2026-10-13,SAGE; SAGE Solar
+EL (WEST WEYBRIDGE) LIMITED,2,1,0,1,2,4,57.0,West Weybridge 275kV Substation,2026-11-03,West Weybridge; West Weybridge (Tertiary)
+ALCEMI STORAGE DEVELOPMENTS 4 LIMITED,2,1,0,1,2,2,500.0,Coalburn 400kV Substation,2026-06-23,Alcemi Coalburn Battery Energy Storage Facility; Coalburn Battery Energy Storage Facility
+NEILSTON ENERGY LIMITED,2,1,0,1,1,2,150.0,Neilston 132kV Substation,2026-12-07,Neilston 132; Neilston 132kV Greener Grid Park
+Windyhill Grid 1 LTD,2,1,0,1,2,0,200.0,Windyhill 132kV,2026-06-30,WindyHill BESS2 Facility; WindyHill Energy Storage Facility
+Net Zero One Ltd,2,0,1,2,0,0,249.9,Staythorpe 400kv,2026-10-13,Field Farm; Penketh Hall Farm
+ScottishPower Renewables (UK) Limited,2,0,1,1,0,0,108.0,Clauchrie 132/33KV Substation,2026-11-17,Clauchrie Windfarm; Earraghail Renewable Energy Development (formerly Skipness & Corranbuie)
+Eccles Energy Centre Limited,1,0,1,1,2,1,500.0,Eccles 400kV Substation,2026-09-15,Eccles BESS
+WKN SALLACHY LIMITED,1,1,0,0,2,2,49.5,Cassley GSP,2026-08-18,Sallachy Wind Farm
+IBV WILLINGTON ENERGY PARK LIMITED,1,1,0,1,2,1,240.0,Derbyshire Connection Node D 400kV Substation,2026-10-13,Willington BESS Station
+Leoda Solar Farm Limited,1,1,0,1,2,1,500.0,Navenby 400kV Substation,2026-10-13,Ewerby
+Stranoch Windfarm Limited,1,1,0,1,2,2,102.0,Stranoch Wind 132/33kV Substation,2026-09-01,Stranoch Wind Farm
+Field Holmston Ltd,1,1,0,1,2,1,49.9,Ayr 275/33kV,2026-07-07,Holmston Farm Battery Energy Storage System
+SETT WIND DEVELOPMENT LIMITED,1,1,0,1,2,2,84.6,Shepards Rig 132/33kV,2026-06-30,Shepherds Rig Wind Farm
+CUMBERHEAD WEST WIND FARM LTD.,1,1,0,2,2,2,114.0,Cumberhead 33kV,2026-07-14,Cumberhead West Wind Farm
+Milligansbush Battery Storage Ltd,1,0,1,1,2,2,200.0,Milligansbush Battery Storage 132kV Substation,2026-10-13,Milligansbush Battery Storage
+ENSO GREEN HOLDINGS K LIMITED,1,1,0,1,2,2,57.0,High Marnham 400kV Substation,2026-10-20,High Marnham (Tertiary)
+PENWORTHAM (BES) LTD,1,1,0,1,3,2,57.0,Penwortham 400kV Substation,2026-07-28,Penwortham BESS
+Intwood BESS Ltd,1,1,0,1,2,1,240.0,North Anglia Connection Node A 132kV Substation,2026-10-13,Intwood Farm BESS
+COYLTON ENERGY LIMITED,1,1,0,1,3,1,50.0,Coylton 275kV substation,2026-08-04,Coylton 275kV Greener Grid Park
+ELSTREE BATTERY STORAGE LIMITED,1,1,0,1,2,1,170.0,Letchmore Heath 132kV Substation,2026-10-13,Elstree Energy Storage
+Berkswell Battery Storage Limited,1,1,0,1,2,1,200.0,Berkswell 275kV Substation,2026-07-28,Berkswell Energy Storage
+TARENNI ENERGY PARK LIMITED,1,0,1,1,2,2,188.0,Rhigos 400kV Substation,2026-10-13,Tarenni
+THURROCK FLEXIBLE GENERATION LIMITED,1,1,0,1,2,1,750.0,Tilbury 275kV Substation,2026-10-06,Thurrock Power Station
+Central Bedfordshire Council,1,0,1,1,2,2,57.0,Biggleswade 400kV Substation,2026-10-13,Biggleswade BESS
+Glen Lednock Wind Farm Limited,1,1,0,1,2,2,165.0,Glen Lednock 132kV Substation,2026-10-13,Glen Lednock
+KILMARNOCK FLEXPOWER LTD,1,1,0,1,2,2,350.0,Boydston 400kV substation,2026-06-30,Kilmarnock BESS
+IBV KELFIELD SOLAR LTD,1,0,1,1,2,1,150.0,Trent Valley North Connection Node B 400kV Substation,2026-10-13,Epworth PV & BESS Station
+LISTER BATTERY LTD,1,1,0,1,2,2,57.0,Lister Drive 275kV Substation,2026-09-22,Lister Battery (formerly Lister Drive)
+LEITH ENERGY LIMITED,1,0,1,1,2,1,1000.0,Lancashire Connection Node B 400kV Substation,2026-10-13,NatPower Penrith Green Energy Park
+SELLINDGE GRID SERVICES LIMITED,1,1,0,1,2,2,0.0,Sellindge 400kV Substation,2026-11-26,Sellindge Grid Stability Services
+AGR SOLAR 4 LIMITED,1,1,0,1,2,2,50.0,Wymondley 400/33kV Substation,2026-10-20,Wymondley Solar Farm
+DALBY ENERGY LIMITED,1,0,1,1,2,1,1330.0,West Anglia Connection Node C 400kV Substation,2026-10-13,NatPower Kinoulton Green Energy Park
+LIGHTSOURCE SPV 191 LIMITED,1,1,0,1,2,2,57.0,Pentir 400kV Substation,2026-07-21,Fferm Solar Pentir
+RHIWLAS ENERGY PARK LIMITED,1,0,1,0,2,2,106.0,Chirk GSP,2026-09-29,Bryn Tilti
+BRAMFORD GREEN ENERGY CENTRE LTD,1,0,1,1,2,2,650.0,Bramford B 400kV Substation,2026-10-13,Bramford GEC (Ethos Green)
+MOSEDALE ENERGY LIMITED,1,1,0,1,2,2,249.0,High Marnham 400kV Substation,2026-10-13,Mosedale Energy
+PERWINNES SOLAR AND BATTERY STORAGE LIMITED,1,1,0,1,2,1,45.0,Dyce 132/33kV Substation,2026-08-18,Perwinnes
+COCKENZIE STORAGE LIMITED,1,1,0,1,2,2,240.0,Meadowmill 400/132kV Substation,2026-06-23,Gresham House Cockenzie BESS
+Rochdale (BES) Ltd,1,1,0,1,2,2,57.0,Rochdale 275kV Substation,2026-07-28,Rochdale BESS
+AGILE ENERGY RECOVERY (INVERURIE) LIMITED,1,0,1,0,4,4,40.0,Kintore GSP,2026-10-13,Thainstone Energy Park
+DALMARNOCK BESS LTD,1,1,0,1,2,2,40.0,DALMARNOCK 132/33KV SUBSTATION,2026-07-07,Dalmarnock Road BESS
+IQ ENERGY CENTRE LIMITED,1,1,0,1,2,2,47.5,Indian Queens 400kV Substation,2026-09-22,Indian Queens Energy Centre
+WARLEY BATTERY STORAGE LIMITED,1,1,0,1,2,1,57.0,Warley 275kV Substation,2026-10-20,Warley
+ASUK HOLDCO 1 LIMITED,1,1,0,0,2,2,70.0,Mybster 3 132/33kV Substation,2026-08-18,Tormsdale Windfarm
+MOSSY HILL SHETLAND LIMITED,1,1,0,1,2,2,40.0,Mossy Hill 132kV Substation,2026-11-03,Mossy Hill Wind Farm
+MELKSHAM CALNE GREEN LIMITED,1,1,0,1,2,3,57.0,Melksham 400kV Substation,2026-11-26,Melksham  (Tertiary)
+HIGH CONSTELLATION WINDFARM LIMITED,1,1,0,1,2,2,50.0,High Constellation 132/33kV Substation,2026-08-04,High Constellation Windfarm
+ABBOTSHAUGH ENERGY STORAGE LIMITED,1,1,0,1,2,1,500.0,New Deer 2 400kV Substation,2026-10-13,New Deer BESS Station
+SOLAR SECURITIES LIMITED,1,0,1,1,2,2,500.0,South Wales West Connection Node A 400kV Substation,2026-10-13,Nant Helen
+DOUGLAS WEST EXTENSION LTD,1,1,0,2,2,2,60.0,Douglas West Extension Windfarm,2026-07-14,Douglas West Extension
+ALCEMI STORAGE DEVELOPMENTS 6 LIMITED,1,1,0,1,2,2,500.0,Coalburn 400kV GIS Substation,2026-06-23,Rawhills Battery Energy Storage Facility
+FIELD HARTMOOR LTD,1,1,0,1,2,2,200.0,Hartmoor 275kV Substation,2026-07-28,WORSET LANE BESS
+BRAMLEY SOLAR  LIMITED,1,1,0,1,2,2,57.0,Bramley 400kV Substation,2026-08-11,Bramley (tertiary)
+Middleton Energy Storage Limited,1,1,0,1,2,2,200.0,Middleton 400KV Substation,2026-10-06,Middleton BESS
+Stoke Bardolph 10 Renewables Limited,1,0,1,1,2,2,1000.0,Trent Valley South Connection Node D 400kV Substation,2026-11-17,Stoke Bardolph
+MONETS GARDEN BATTERY LTD,1,1,0,1,2,2,57.0,Osbaldwick 400kV Substation,2026-07-21,Monets Garden
+LEITHENWATER WIND ENERGY HUB LIMITED,1,1,0,1,2,1,72.6,Galashiels 132/33kV,2026-11-26,Leithenwater Wind Farm
+WEST BURTON SOLAR PROJECT LIMITED,1,0,1,1,2,2,480.0,West Burton 400kV Substation,2026-10-27,West Burton Solar Project
+Gas Generation Property Limited,1,1,0,1,2,2,49.9,Elderslie 132/33kV,2026-06-23,Well Street Paisley
+Ocker Hill Storage Limited,1,1,0,1,2,1,240.0,Ocker Hill 275kV Substation,2026-10-27,Ocker Hill - Gresham House
+RAMPION EXTENSION DEVELOPMENT LIMITED,1,1,0,0,2,2,1200.0,Bolney 400kV Substation,2026-09-08,Rampion Extension Offshore Wind Farm
+SIRIUS ECODEV (STIRLING) LTD,1,1,0,1,2,2,50.0,Coupar Angus 132/33kV GSP,2026-09-01,Keithick Estate
+IBV WEST MELTON SOLAR PARK LIMITED,1,1,0,1,2,1,200.0,Leeds North Connection Node C 400kV Substation,2026-10-13,West Melton PV & BESS Station
+CLUMP FARM SOLAR LIMITED,1,1,0,1,2,2,57.0,Enderby 400kV Substation,2026-10-20,Enderby Tertiary
+GPC 1154 Ltd,1,0,1,1,2,2,700.0,Walham 400kV Substation,2026-10-13,Walham 700MW BESS
+TROSTON WINDFARM LIMITED,1,1,0,1,2,2,68.0,Margree 132/33kV Collector Substation,2026-12-07,Troston Wind Farm
+COCKENZIE STORAGE B LTD,1,1,0,1,2,1,102.0,Meadowmill 400/132kV Substation,2026-07-07,Cockenzie BESS
+KONA ASSET 3 LIMITED,1,1,0,1,2,2,228.0,Smeaton 400kV,2026-10-06,Smeaton BESS
+BB2 WIND FARM LIMITED,1,1,0,1,2,2,43.2,Berryburn 275/33kV GSP Substation,2026-08-11,Berryburn Extension Wind Farm
+Solomons BESS Ltd,1,1,0,1,2,1,240.0,North Kent Connection Node B 132kV Substation,2026-10-13,Solomons Farm BESS
+Field Drum Farm Ltd,1,0,1,1,2,2,49.9,Keith 2 132/33kV GSP Substation,2026-09-22,Drum Farm Energy Storage Facility
+GALILEO 19 LIMITED,1,1,0,1,2,1,290.0,NEW TAYNUILT 132 KV SUBSTATION,2026-10-13,Beinn Dearg
+SIRIUS ECODEV (KEITHICK) LTD,1,1,0,1,2,2,16.0,Coupar Angus 132/33kV GSP,2026-09-22,Keithick 16 Solar & BESS
+C & S ENERGY LIMITED,1,1,0,1,2,2,300.0,Cellarhead 400kV Substation,2026-10-27,Cellarhead 400kV Energy Storage
+SUNDON BATTERY STORAGE LIMITED,1,1,0,1,2,2,50.0,Sundon 400kV Substation,2026-10-27,Sundon
+DIDCOT BATTERY LIMITED,1,0,1,1,2,2,100.0,DIDCOT 400/132KV SUBSTATION,2026-09-22,Didcot Battery
+BLACKFORD RENEWABLES LTD,1,0,1,1,2,1,500.0,Rothienorman 400kV Substation,2026-10-13,Rothienorman Battery
+CULHAM STORAGE LIMITED,1,1,0,1,2,2,500.0,Culham Jet 400kV Substation,2026-09-22,Culham Storage
+ROTHIENORMAN FLEXPOWER LTD,1,1,0,1,2,1,50.0,Rothienorman 400/33kV Substation,2026-07-21,Rothienorman 50MW BESS
+REG GREENBURN LIMITED,1,1,0,1,2,2,90.0,Greenburn Mixed Technology 132kV Substation,2026-07-07,Greenburn Mixed Technology
+Ninfield 10 Renewables Limited,1,1,0,1,2,2,1000.0,Sussex and Romney Connection Node A 400kV Substation,2026-10-13,Ninfield
+MOELFRE ENERGY PARK LIMITED,1,0,1,1,2,2,158.4,Bodelwyddan 400kV Substation,2026-10-13,Moelfre Energy Park
+Corshellach Energy Storage Limited,1,1,0,1,2,1,49.9,Berryburn 275/33kV GSP Substation,2026-09-01,Corshellach Battery Energy Storage System
+Priory Generation Limited,1,1,0,1,2,1,57.0,Wymondley 400kV Substation,2026-10-20,Wymondley
+Whitehill Battery Storage Ltd,1,1,0,1,2,2,200.0,Easterhouse 275kV,2026-05-05,Whitehill Battery Storage
+REWE 2 LIMITED,1,1,0,1,2,2,200.0,Cilfynydd 400kV Substation,2026-11-26,BESS Cilfynydd
+SOLARFIVE LTD,1,1,0,1,2,2,840.0,Farmoor 400kV Substation,2026-10-20,Botley West - Cote Solar Power Station
+HIGHLAND WIND LIMITED,1,1,0,1,2,2,100.0,Pentland Floating Offshore Wind Farm 132/66kV substation,2026-09-22,Pentland Floating Offshore Wind Farm
+CILFYNYDD GRID SERVICES LIMITED,1,1,0,1,2,2,0.0,Cilfynydd 400kV Substation,2026-08-11,Cilfynydd Grid Stability Services
+CAPELLA BESS LTD,1,1,0,1,2,1,78.0,Stella South GSP,2026-10-13,Stella Battery Energy Storage
+Conrad (Walpole) Limited,1,1,0,0,2,2,0.0,Walpole 400kV Substation,2026-07-21,Walpole Grid Services Facility
+OURACK WIND FARM LLP,1,1,0,1,2,2,105.0,Ourack 132/33kV Substation,2026-11-10,Ourack Wind Farm
+Worcestershire Solar 1 Limited,1,1,0,1,2,2,37.5,Hartmoor 275kV Substation,2026-07-28,Worset PV & BESS Park
+CSE23 LIMITED,1,1,0,1,2,2,47.5,Fleet 400kV Substation,2026-10-20,Fleet (Tertiary)
+Montreathmont Energy Centre Limited,1,0,1,1,2,2,34.4,Lunanhead GSP,2026-10-20,Montreathmont Moor Forest
+GRUPOTEC SOLAR UK 5 LIMITED,1,1,0,1,2,2,36.0,Tongland 132/33kV Substation,2026-08-18,St Marys Isle Solar Farm
+ALUDRA BESS LTD,1,1,0,1,2,1,90.0,Drakelow 132kV Substation,2026-08-18,Royle Farm BESS
+Connectid 9 Limited,1,0,1,1,2,2,600.0,West Anglia Connection Node A 400kV Substation,2026-11-17,Dunstable
+VPI IMMINGHAM LLP,1,1,0,0,4,4,1318.0,Humber Refinery 400kV Substation,2026-10-20,Immingham
+DRUIM LEATHANN WINDFARM LIMITED,1,1,0,1,1,1,49.7,Stornoway GSP,2026-11-10,Druim Leathann BEGA
+HALDANE ENERGY PROJECT 4 LIMITED,1,0,1,1,1,0,2400.0,Teeside Connection Node 2 C 132/400kV Substation,2026-10-13,Bute Hydrogen Project 4
+ASHGREEN ENERGYFARM LIMITED,1,1,0,1,1,0,49.5,Norwich Main 400kV Substation,2026-11-26,Norwich Yare
+Daines Flexpower Limited,1,0,1,1,1,0,500.0,Manchester South connection node A 400kv,2026-10-13,Daines NP BESS
+BIOSOUTH ENERGY LIMITED,1,1,0,1,1,0,43.2,Chickerell-Mannington 400kV Substation,2026-10-13,Frome Valley Energy Park
+Carrington Storage Limited,1,1,0,0,1,2,680.0,Carrington 400KV Substation,2026-06-02,Carrington
+Geocore (Kellwood) Ltd,1,1,0,1,1,0,40.0,Dumfries 132/33kV,2026-10-20,Kellwood Road BESS
+ECODEV (SOUTH) LTD,1,1,0,1,1,0,300.0,Littlebrook 132kV Substation,2026-11-26,Littlebrook BESS
+HALDANE ENERGY PROJECT 2 LIMITED,1,0,1,1,1,0,3600.0,Creyke Beck 400kV Substation,2026-10-13,Bute Hydrogen Project 2
+Aitkenhead Storage Facility Limited,1,1,0,1,1,0,300.0,Clydesmill 275/33kV,2026-10-13,Aitkenhead Farm BESS
+IBV BIRTLES HILL ENERGY PARK LTD,1,0,1,1,1,0,240.0,Manchester South connection node A 400kv,2026-10-13,Siddington BESS Station
+HAVBREDEY LIMITED,1,0,1,1,1,0,1500.0,New Dounreay 400kV substation,2026-10-13,Havbredey
+HALDANE ENERGY PROJECT 1 LIMITED,1,0,1,1,1,0,4800.0,Trent Valley South Connection Node D 400kV Substation,2026-10-13,Bute Hydrogen Project 1
+HALDANE ENERGY PROJECT 3 LIMITED,1,0,1,1,1,0,3600.0,Grimsby West 400kV Substation,2026-10-13,Bute Hydrogen Project 3
+THORNTON ENERGY LTD,1,1,0,1,0,0,400.0,North Humber Connection Node A 400kV Substation,2026-10-13,GF Thornton Energy BESS
+CILFYNYDD NG LIMITED,1,1,0,2,0,0,400.0,Cilfynydd 400kV Substation,2026-10-06,Cilfynydd Green Energy Centre
+CHICKERELL STORAGE LIMITED,1,1,0,1,0,0,400.0,Chickerell 400kV Substation,2026-05-05,Chickerell Solar PV & BESS
+Flemyland Battery Storage Limited,1,1,0,1,0,0,100.0,Kilwinning 132/33kV,2026-05-12,Flemyland Battery Storage
+HUNTERSTON GRID 2 LTD,1,1,0,1,0,0,200.0,Ayrshire Grid 400kV Substation,2026-06-09,Hunterston Energy Storage Facility
+KINCARDINE GRID 1 LTD,1,1,0,1,0,0,200.0,Fife Grid Services Facility 275kV Substation,2026-06-09,Kincardine Battery Storage Facility
+Starlight Energy SPV 4 Limited,1,1,0,1,0,0,200.0,Derbyshire Connection Node F 132KV,2026-10-13,Ratcliffe on Soar
+CRH RENEWABLES LIMITED,1,0,1,1,0,0,400.0,Trent Valley South Connection Node B 400kV Substation,2026-10-13,Cottam-Ryhall Solar & BESS
+KINCARDINE GRID 2 LTD,1,1,0,1,0,0,200.0,Fife Grid Services Facility 275kV Substation,2026-06-09,Kincardine Energy Storage Facility
+HUNTERSTON GRID 1 LTD,1,1,0,1,0,0,200.0,Hunterston East 400kV substation,2026-06-09,Hunterston Battery Storage Facility
+Kingsway Solar Farm Limited,1,0,1,2,0,0,200.0,South Anglia Connection Node C 400kV Substation,2026-10-13,Rat Hall Mod App
+Windy Standard III Limited,1,1,0,2,0,1,87.6,Dun Hill 132/33kV,2026-06-30,Windy Standard III Wind Farm
+BRAMLEY BESS LIMITED,1,1,0,3,0,0,50.0,Bramley 400kV Substation,2026-10-20,Bramley BESS
+AGR SOLAR 3 LIMITED,1,1,0,1,0,0,50.0,Bicker Fen 400kV Substation,2026-12-07,Bicker Fen 2 Solar
+Recell Energy Bloom Developments Limited,1,1,0,2,0,0,210.0,Penrhos GSP,2026-11-17,Recell at Penrhos (BEGA)
+LAIRG II LLP,1,1,0,1,0,0,50.0,Lairg II 132kV Substation,2026-07-07,Lairg II Wind Farm
+DRAX BESS EK LIMITED,1,1,0,1,0,0,55.0,East Kilbride 275/33kV GSP,2026-07-21,Rogerton Cottage BESS
+Drax BESS Neilston Limited,1,1,0,1,0,0,150.0,Glennifer Road BESS 132kV substation,2026-07-21,Glennifer Road BESS
+KIRKBY BATTERY STORAGE LTD,1,1,0,3,0,0,49.9,Kirkby 275kV Substation,2026-10-20,Kirkby
+KEITH STORAGE SOLUTIONS LIMITED,1,1,0,1,0,0,48.0,Keith 132kV Substation,2026-08-04,Keith 132 Greener Grid Park
+LEL BILBO SOLAR LIMITED,1,0,1,4,0,0,25.0,Strichen 132/33kV GSP Substation,2026-10-27,Bilbo Farm
+PENCLOE WIND ENERGY LIMITED,1,1,0,2,0,0,85.0,Pencloe 132/33kV Substation,2026-09-01,Pencloe Windfarm
+DRAX PUMPED STORAGE LIMITED,1,1,0,1,0,0,480.0,Cruachan 275kV Substation,2026-09-22,Cruachan U3&4 Replacement
+Sunshine Project 03 Limited,1,0,1,1,0,0,400.0,Devol Moor 400/132kV,2026-09-29,Devol Moor Battery & Solar Project
+REWE 12 Limited,1,1,0,1,0,0,200.0,Aberthaw 275kV Substation,2026-10-13,Aberthaw PV & BESS Generation
+Haldane Energy Project 6 Limited,1,0,1,0,0,0,3600.0,Cheshire Connection Node A 400kV Substation,2026-10-13,Bute Hydrogen Project 6
+NP SPV 30 LIMITED,1,1,0,0,0,0,47.5,South Wales West Connection Node C 400kV,2026-10-13,NatPower Llanteg Green Energy Park
+SIRIUS ECODEV (TEALING) LTD,1,1,0,1,0,0,80.0,Tealing IDNO 132/33kV GSP,2026-10-27,Tealing Solar & Storage
+Meygrid Limited,1,1,0,0,0,2,287.0,Gills Bay GSP,2026-11-03,MeyGen Tidal
+DIDCOT BESS LIMITED,1,1,0,1,0,0,300.0,Didcot 400kV Substation,2026-11-03,Didcot Road
+GARVARY WIND FARM LIMITED,1,1,0,1,0,0,144.0,Garvary 132kV Substation,2026-11-10,Garvary Wind Farm
+Spennymoor Grid Solutions Limited,1,1,0,2,0,0,0.0,Spennymoor 400kV Substation,2026-11-26,Spennymoor Greener Grid Park
+LIGHTSOURCE RENEWABLE UK DEVELOPMENT LIMITED,31,0,0,0,0,31,0.0,,2025-08-12,Lightsource Auchans; Lightsource Bagots Farm; Lightsource Berthlwyd; Lightsource Bodelwyddan; Lightsource Bramford PV & BESS; Lightsource Braybrooke; Lightsource Chirk; Lightsource Enderby PV+BESS; Lightsource Ferryside PV; Lightsource Folly Farm; Lightsource Grendon PV+BESS; Lightsource Hawthorne P
+EDF ENERGY RENEWABLES LIMITED,22,0,0,11,39,36,0.0,,2026-11-17,Borders Wind Farm; Boreham; Clash Gour; Cloich Forest Wind Farm; Correen Hills Wind Farm; Dunside Wind Farm; Fallago Rig 2; Garn Fach Wind Farm; Heathland Wind Farm; Hirfynydd and Mynydd Drumaur; Huntington Solar PV; Kilbraur North Wind Farm; Littlewoods Wind Farm; Mynydd Y Gwynt; Nant Y Maen Wind F
+Apatura Battery Ltd,21,0,0,12,25,31,0.0,,2026-11-17,Andrew BESS; Bankhead BESS; Bendsmoor BESS; Bewley BESS; Bridge BESS; Carrington Lane BESS; Castlehill BESS; Farm 100MW BESS; Greenside BESS; Hawkhill BESS; Highland BESS; Kirkcaldy BESS; Kirklands Farm BESS; Lambloch BESS; Leslie 200MW BESS; Murroch BESS; Nicolton Road BESS; Partridge Farm BESS; Te
+VIRIDIS 178 LIMITED,17,0,0,0,34,34,0.0,,2025-12-02,Barton Hill; Dowlais; Green Frog @ Alcoa; Green Frog @ Down Barn Farm; Green Frog @ Goose House Lane; Green Frog @ Letchworth; Green Frog @ Moorfield Drive; Green Frog @ Rake Lane; Green Frog at Lester Way; Green frog @ The Drove; Plymouth Main; Plymouth Rock; Redfield Road A; Redfield Road B; Sudme
+RWE RENEWABLES UK ONSHORE WIND LIMITED,14,0,0,0,13,26,0.0,,2025-12-02,Balinoe Wind Farm; Ceislein Wind Farm; Creachan Wind Farm; Daer Wind Farm; Deucheran Hill 2 Wind Farm; Enoch Hill; Enoch Hill 2 Wind Farm; Eredine Wind Farm; Gaerwen Wind Farm; Grimshader Wind Farm; Heastabhal Wind Farm; Lorg Extension Wind Farm; Lorg Wind Farm; Monquhill Wind Farm
+RWE Generation UK Plc,14,0,0,3,16,1,0.0,,2026-12-07,Cheshire; Cowes; Cwm Dyli; Didcot A GTs; Didcot B; Dolgarrog; Great Yarmouth; Grimsby; Kings Lynn A; Little Barford; Pembroke BESS; Pembroke Power Station; STALLINGBOROUGH CARBON CAPTURE CCGT; Staythorpe C
+FIELD DEVCO LTD,13,0,0,5,17,23,0.0,,2026-04-28,Broadford BESS; Dounreay BESS; Field Glenniston BESS; Fort Augustus BESS; Fyrish Battery Storage; Long Stratton BESS; Netherton Hub Bess; New Deer 2 BESS; Rigifa BESS; Shurton BESS; Spittal BESS; Whitson BESS; Yaxley BESS
+RWE GENERATION UK PLC,13,0,0,0,15,26,0.0,,2026-09-08,Cheshire; Cowes; Cwm Dyli; Didcot A GTs; Didcot B; Dolgarrog; Great Yarmouth; Kings Lynn A; Little Barford; Pembroke BESS; Pembroke Power Station; STALLINGBOROUGH CARBON CAPTURE CCGT; Staythorpe C
+548 UK INVESTMENT HOLDINGS LIMITED,12,0,0,5,36,48,0.0,,2026-11-26,Bulls Lodge Farm; Bulls Lodge Farm 2; Enderby Farm; Enderby Farm 2; Marston Farm 2; Patford Bridge Farm; Patford Bridge Farm 2; Pelham Farm 2; Ryhall Farm; Sundon Farm; Sundon Farm 2; Yaxley Farm
+FRV Powertek Limited,11,0,0,7,22,11,0.0,,2026-11-17,TH Bridge Farm; TH Didcot; TH Knaresborough; TH Maes Melin; TH Ninfield; TH Renfrewshire; TH Stocking Pelham; TH Stow Manor; TH West Weybridge; Tyler Hill Bicker Fen; Tyler Hill Iver
+HARMONY ENERGY LIMITED,11,0,0,5,10,11,0.0,,2026-10-27,Biggleswade BESS; Carberry BESS  (was Smeaton BESS); Drakelow BESS; Jamesfield 3; Monk Fryston BESS; Mount Pleasant; Netherton BESS; Pitkevy BESS; Saltholme BESS; Scotton; Thurcroft BESS
+RWE RENEWABLES UK SOLAR AND STORAGE LIMITED,11,0,0,0,21,15,0.0,,2025-12-02,Chapel Rush Solar; Claydon Solar B (A033); Dove Solar; Great Oak Solar; J102A Oldbury BESS; J212 High Grove Solar; JBM Solar 12 - Shrewsbury Solar; Norton Solar Farm; Oak Holt Solar; Stack Hill Solar and Storage; Tween Bridge Solar Park
+Greenswitch Capital Limited,11,0,0,0,0,11,0.0,,2025-08-12,Brae House Farm; Craig Moss Farm; Dalchork Farm; Fairmead and Yewtree Farm; Hill Farm; Manor Farm; Penrhiwdarren Farm; Red Moss Farm; Roger Hill Farm; South Powrie Farm; Whiteleigh Farm
+STATKRAFT UK LTD,11,0,0,0,0,11,0.0,,2025-08-12,Baillie Greener Grid Park; Carn Fearna Wind Farm; Cruach Bhreac Wind Farm; East Claydon Greener Grid Park; East Lincolnshire Solar; Giants Burn Wind Farm; Lovedean Greener Grid Park; Neilston 400kV Greener Grid Park; Oykel Wind Farm; Scatsta Greener Grid Park; Scatsta1 Greener Grid Park
+FRV TH Powertek Limited,11,0,0,0,0,11,0.0,,2025-08-12,TH Bridge Farm; TH Didcot; TH Knaresborough; TH Maes Melin; TH Ninfield; TH Renfrewshire; TH Stocking Pelham; TH Stow Manor; TH West Weybridge; Tyler Hill Bicker Fen; Tyler Hill Iver
+ER PROJECT DEVELOPMENT CO LIMITED,10,0,0,8,20,20,0.0,,2026-10-27,ER BBR Energy; ER BR Energy; ER BRF 2 Energy; ER BUR Energy; ER HTP Energy; ER LBR Energy; ER LIL Energy; ER MKH Energy; ER MSM Energy; ER TWD Energy
+SSE DE SOLAR HOLDCO LIMITED,9,0,0,9,18,18,0.0,,2026-11-10,Braybrooke; Harlaston; Newark BESS; Oakley; Ranby; SANDFORD; SSE Spittal Energy Park; St Asaph SSE; West Haddon
+Zenobe Energy Limited,9,0,0,7,18,9,0.0,,2026-06-02,Zenobe Butler's Wood BESS; Zenobe Hartmoor BESS; Zenobe Hawthorn Pit BESS; Zenobe Little Horsted BESS; Zenobe Necton BESS; Zenobe New Deer Battery Storage; Zenobe Norton; Zenobe Spennymoor BESS; Zenobe Yaxley BESS
+Uniper UK Limited,9,0,0,1,18,9,0.0,,2026-11-03,CDCL; Connah's Quay; EMERGE Centre; Enfield; Grain; Killingholme; North Killingholme Power Project; Ratcliffe on Soar; Taylors Lane
+Newton Energi Limited,9,0,0,1,18,17,0.0,,2026-06-09,Ferrybridge B - NEL Hunter; NEL Bluebell; NEL Conway2; NEL Lackenby; NEL Limes; NEL Nicholson; NEL Springfield; NEL Suggit; NEL Tiger
+BSR APPLICATIONS LIMITED,9,0,0,7,18,11,0.0,,2026-11-17,Barry Road Storage; Cold Norton; Crawcroft Lane Solar and Storage; Hill House Farm Solar and Storage; Martindale Farm; Stockhills Farm; Stretchford Farm Solar and Storage; Thurcroft Storage; Wick Moor Drove
+GREENTECH PROJECTS HOLDING UK LIMITED,9,0,0,5,18,13,0.0,,2026-11-17,Enderby Solar & BESS; Graeme Road Solar & BESS; Kellhead; Kingsfold; Kinoulton Solar & BESS; Long Buckby Solar/BESS; Nethercourt Solar & BESS Farm; Prestwold BESS; Rattray BESS and Solar Plant
+KEADBY GENERATION LIMITED,8,0,0,0,11,12,0.0,,2025-12-02,Ferrybridge D; Keadby; Keadby 3; Keadby Hydrogen; Keadby II; Keadby North Power Station; Keadby South Power Station; Protos Power Station
+VOLTALIA UK LTD,8,0,0,5,16,13,0.0,,2026-11-17,Bowsheil Solar and Battery; Craigdarroch Hybrid Wind and BESS; Larks Green Farm BESS; Park Farm Hybrid Solar and BESS; Peat Law Renewable Energy Park; Quintfall Forest Hybrid Wind and BESS 1; Springfield Solar and Battery; Whiteminhill Renewable Energy Park
+GARLOGIE ENERGY CENTRE LIMITED,8,0,0,6,12,6,0.0,,2026-10-27,Garlogie A-1; Garlogie A-2; Garlogie B-1; Garlogie B-2; Garlogie C-1; Garlogie C-2; Garlogie PV and BESS A-1; Garlogie PV and BESS A-2
+UNIPER UK LIMITED,8,0,0,0,0,8,0.0,,2025-08-12,CDCL; Connahs Quay; Enfield; Grain; Killingholme; Ratcliffe EMERGE; Ratcliffe on Soar; Taylors Lane
+Elgin Energy Holdings Limited,8,0,0,0,8,0,0.0,,2025-12-02,Balrobert Farm BESS; Bellbroughton Energy Park; Denton Estate Solar PV and BESS; Lanehurst Farm BESS; Longmorn Energy Park; Saver & Pashley Farm Energy Park; Vale of Neath (Rhigos Road); West Grimsby Farm
+EDF ENERGY NUCLEAR GENERATION LIMITED,7,0,0,0,7,14,0.0,,2025-12-02,Dungeness B; Hartlepool; Heysham Power Station; Hinkley Point B; Hunterston; Sizewell B; Torness
+FRED. OLSEN RENEWABLES LIMITED,7,0,0,0,13,7,0.0,,2025-12-02,Balgray Wind Farm; Balnespick Wind Farm; Culachy Wind Farm; Lees Hill Renewable Energy Park; Lethen Wind Farm; Scawd Law Wind Farm; Windy Standard 1 Repower
+EDF Energy Nuclear Generation Limited,7,0,0,0,7,0,0.0,,2025-12-02,Dungeness B; Hartlepool; Heysham Power Station; Hinkley Point B; Hunterston; Sizewell B; Torness
+RWE Renewables UK Solar and Storage Limited,7,0,0,6,0,1,0.0,,2026-11-17,Chapel Rush Solar; Claydon Solar B (A033); Dove Solar; Great Oak Solar; J102A Oldbury BESS; Oak Holt Solar; Stack Hill Solar and Storage
+NEW ENERGY PARTNERSHIP LIMITED,6,0,0,0,9,12,0.0,,2026-11-26,012 NEP Coventry West; 014 NEP Bransholme; Ayr Farm; Barrow; Coylton Farm; Saltcoats NEP BESS Facility
+ORSTED ONSHORE UK LIMITED,6,0,0,1,12,11,0.0,,2026-04-28,Dunan Hill; Kennoxhead Wind Farm; Knockton Wind Farm; Scaw Law Wind Farm; Seat Hill Wind Farm; Woodcock Hill Wind Farm
+VATTENFALL WIND POWER LTD,6,0,0,5,12,12,0.0,,2026-10-27,Aultmore Wind Farm (2023); Clashindarroch 2; Edinbane Windfarm; Quantans Hill Wind Farm; Rochester Renewable Project; South Kyle 2 Wind farm
+Advance Grid Solutions Limited,6,0,0,6,10,6,0.0,,2026-10-13,AGS Calderside Battery Energy Storage System; AGS Calderside PV Solar; AGS Coatbridge; AGS Nerston 2 BESS; AGS Nerston 3 BESS; AGS Nerston BESS
+OPDE UK LIMITED,6,0,0,3,11,10,0.0,,2026-07-07,AULTCRAGGIE BESS; NAVAS BESS; Nether Pitforthie BESS; Newton of Park BESS 2; Stracathro BESS; YAMAL BESS
+Gresham House Devco Pipeline Limited,6,0,0,0,7,11,0.0,,2025-12-02,GH DEVCO Gretna Green BESS; GH DEVCO Kincardine BESS; Gresham House Connagill BESS; Gresham House Dalmarnock BESS; Gresham House Mossmoran BESS; Murphy Distribution Centre Ocker Hill
+Queequeg Renewables Ltd,5,0,0,0,10,10,0.0,,2025-12-02,Apley Head Farm; Castlemilk 1; Chesters; Melkshem (Cartridge Farm); Pamber Farm
+Vital Energi Solutions Limited,5,0,0,2,10,9,0.0,,2026-09-15,Carseview Road BESS; Cleveden Road BESS; Helen Street BESS; Pitkerro Road; Provan Gas Works BESS
+Pulse Clean Energy Limited,5,0,0,1,8,9,0.0,,2026-04-14,Codham Hall BESS; Conexus North BESS Facility; Elland BESS; Greenock Road BESS; Hunterston PARC BESS
+Virmati Energy Ltd,5,0,0,1,4,4,0.0,,2026-05-05,BTGBBIK01 - BICKER FEN 400MW BESS; Coachford 400MW BESS; Field Kinardochy BESS; GIFFORDLAND 200MW FIELD BESS; High Marnham 400MW Field BESS
+RENEWCO POWER LIMITED,5,0,0,2,10,8,0.0,,2026-10-27,Clyde South Energy Park; Lessnessock Energy Park; M74 West Wind Farm; Ravengill Renewable Energy Park; Watchman Energy Park
+CBS ENERGY STORAGE ASSETS UK LIMITED,5,0,0,0,8,7,0.0,,2026-11-17,Brigg; Devonhill; Dyce Energy Storage Facility; Roosecote; White Cairns BESS
+SSE RENEWABLES OFFSHORE WINDFARM HOLDINGS LIMITED,5,0,0,0,2,6,0.0,,2025-12-02,SSE Celtic Sea 1; SSE Offshore 1; SSE Offshore 2; SSE Offshore 3; SSE Offshore 4
+CUBICO UK DEVELOPMENT LIMITED,5,0,0,3,8,5,0.0,,2026-07-07,Daviot Windfarm; Daviot Windfarm BEGA; Melton Mowbray Solar; Old Stoke Rd BESS; Woodland Ridge
+CARLTON POWER LIMITED,5,0,0,4,10,11,0.0,,2026-11-26,Devonside BESS; Fife 2 BESS; Fife Battery Storage; Lanarkshire BESS; Ochill BESS
+Lower 48 Energy BESS Limited,5,0,0,2,8,8,0.0,,2026-04-07,L48 BESS Burnside; L48 BESS Dams of Craigie; L48 BESS Glen App; UPPER GREENFIELDS BESS; [23-0225] UPPER GREENFIELDS - 175MW BESS
+PD688IRO LTD,5,0,0,0,10,7,0.0,,2025-12-02,Pond Hill Farm 1; Pond Hill Farm 2 BESS; Somerford; Southfields; Southfields Farm
+BOOM DEVELOPMENTS LTD,5,0,0,0,5,8,0.0,,2025-12-02,Aitkenhead Farm BESS; Boom Power Seaton Hill Generation HUB; Drax Solar; Gartclash Farm BESS; KENLEY HOUSE SOLAR PARK
+RPC ELMYA CARNATION DEVCO LIMITED,5,0,0,0,2,6,0.0,,2025-12-02,Elmya Bathgate BESS; Elmya Foxdale BESS; Elmya Gissing BESS & PV; Elmya Kilworth BESS & PV; Elmya Towcester BESS
+SEMBCORP UTILITIES (UK) LIMITED,5,0,0,2,5,8,0.0,,2026-03-17,Tees CCPP; Wilton; Wilton CCGT Project 1; Wilton CCGT Project 2; Wilton Lion BESS
+SSE UTILITY SOLUTIONS LIMITED,5,0,0,1,2,6,0.0,,2025-12-13,Cottered; Daines BESS; Fancott; Newchurch; Willington
+Penso Power Limited,5,0,0,0,0,5,0.0,,2025-08-12,Berkswell Energy Storage; Cowley Energy Storage; Elstree Energy Storage; MARCHWOOD ENERGY STORAGE; Mickleham Energy Storage
+FPC ELECTRIC LAND LIMITED,4,0,0,1,8,4,0.0,,2026-06-09,Barge Way 120MW BESS; Lincomb Farm 120MW BESS Scheme; Ratcliffe on Soar BESS; Severn Road Avonmouth
+Geocore Ltd,4,0,0,2,6,7,0.0,,2026-10-20,Halbeath; Kellwood Road BESS; Kynachan; Lyndhurst Camperdown BESS
+SSE Renewables Services (UK) Limited,4,0,0,3,8,4,0.0,,2026-05-19,Brown Rig Wind Farm; Fairburn Extension Wind Farm; Glentarken Wind Farm; Tangy IV WF
+ECODEV GROUP LTD,4,0,0,1,7,10,0.0,,2026-11-17,Cellarhead Home Farm; Lambeeth 240MW; Littlebrook BESS; Tealing Solar & Storage
+ABEI ENERGY LIMITED,4,0,0,3,8,4,0.0,,2026-10-27,Barns of Wedderburn (ABEI ENERGY GREEN VI); Craigdow Hill Wind Farm; Killeal; Pitcox BESS
+UK POWER RESERVE LIMITED,4,0,0,0,8,8,0.0,,2025-12-02,Abedare; Huntworth; Sevington; Solutia
+KXP ALPHA III LIMITED,4,0,0,4,8,8,0.0,,2026-06-23,KX Alpha 3 Iron Acton; KXP ALPHA 3 AYR BESS; KXP Alpha 3 Little Horsted; KXP Alpha Three
+Firma Vogt Solar Ltd,4,0,0,2,6,8,0.0,,2026-04-28,Dunclent Battery Storage; Hope Battery Storage; MALTBY DEV.; RIGG HOUSE PV FARM
+NATPOWER MARINE UK LIMITED,4,0,0,1,6,5,0.0,,2026-03-17,NatPower Immingham Green Energy Park; NatPower Medway Green Energy Park; NatPower Tilbury Green Energy Park; NatPower-Medway Energy Park
+SMS ENERGY SERVICES LIMITED,4,0,0,0,4,8,0.0,,2025-12-02,KELL440MW BESS; KINKHALL266MW BESS BEGA; MCKRAW99MW BESS BEGA; OVERTON440MW BESS
+Ossian Offshore Wind Farm Limited,4,0,0,0,8,4,0.0,,2025-12-02,Ossian 1 Offshore Wind Farm; Ossian 2 Offshore Wind Farm; Ossian 3 Offshore Wind Farm; Ossian 4 Offshore Wind Farm
+KARI ENERGY LIMITED,4,0,0,4,8,8,0.0,,2026-05-05,Icewind Blyth; Icewind Connah's Quay; Icewind Hawthorn Pit; Icewind Hinkley Point
+Voltwise Power Holdings Limited,4,0,0,4,8,4,0.0,,2026-11-17,Ebstree Road BESS; Pigeon House BESS; Water Orton; Witney BESS
+RWE RENEWABLES UK LIMITED,4,0,0,0,2,6,0.0,,2025-12-02,Celtic 2 Offshore Wind Farm; Celtic Offshore Wind Farm; Dogger Bank South West (was Irish Sea); North Sea
+STATERA ENERGY LIMITED,4,0,0,0,2,5,0.0,,2025-12-02,East Claydon Solar PV; Loch Kemp PSH Phase 2; Mablethorpe Storage; Sundon Storage
+SSE RENEWABLES SERVICES (UK) LIMITED,4,0,0,0,0,4,0.0,,2025-08-12,Brown Rig Wind Farm; Fairburn Extension Wind Farm; Glentarken Wind Farm; Tangy IV WF
+VPI POWER LIMITED,4,0,0,0,0,7,0.0,,2025-08-12,Damhead Creek; Damhead Creek 2; Rye House; Shoreham
+FPC Electric Land Limited,4,0,0,0,0,4,0.0,,2025-08-12,Barge Way 120MW BESS; Lincomb Farm 120MW BESS Scheme; Ratcliffe on Soar BESS; Severn Road Avonmouth
+RENANTIS UK LIMITED,4,0,0,0,0,4,0.0,,2025-08-12,Cygnus Offshore Windfarm; Gleann Eoghainn; Llywelyn Extension Offshore Wind Farm; Llywelyn Floating Offshore Wind Farm
+CWP Energy Limited,3,0,0,1,4,4,0.0,,2025-12-30,Caple Rig [formerly Faw Side Community Wind Farm]; Faw Side Community Wind Farm; Scoop Hill Wind Farm
+KXP ALPHA II LIMITED,3,0,0,3,6,6,0.0,,2026-11-17,KX Alpha 2 Iron Acton; KXP Alpha 2 Little Horsted; KXP Alpha Two
+Net Zero One Limited,3,0,0,0,6,5,0.0,,2025-12-02,Field Farm; Old Flatts Farm; Penketh Hall Farm
+HORNSEA 1 LIMITED,3,0,0,0,6,6,0.0,,2025-12-02,Hornsea Power Station 1A; Hornsea Power Station 1B; Hornsea Power Station 1C
+Enviromena Project Management UK Limited,3,0,0,3,6,4,0.0,,2026-09-29,Crookedstone PV; Rhigos BESS; Stoneygroves PV
+WIND ESTATE (UK) LIMITED,3,0,0,2,6,3,0.0,,2026-05-05,Gladsmuir Wind Farm; Kyllachy Wind Farm; The Drum Wind Farm
+BUCCLEUCH ESTATES LTD. (THE),3,0,0,0,6,3,0.0,,2025-12-02,Borders Solar; Drinkstone Hybrid; Salters Battery Storage
+BORALEX LIMITED,3,0,0,3,6,3,0.0,,2026-11-17,Cott's Farm; Glenfiddich West; Limekiln Extension 2
+O&G Solar (SPV 47) Limited,3,0,0,0,4,4,0.0,,2025-12-02,Eggborough PV & BESS Sub; Killingholme BESS; Killingholme PV & BESS
+ELVANFOOT ENERGY STORAGE LIMITED,3,0,0,2,6,6,0.0,,2026-06-23,Elvanfoot (25MW) Energy Storage; Elvanfoot (50MW) Energy Storage; Elvanfoot (9.8 MW) Energy Storage
+LIGHTSOURCE SPV 204 LIMITED,3,0,0,2,6,5,0.0,,2026-10-27,Lightsource Mon Solar 2; Mon Solar Farm; Mountain Fen
+FUTURE ENERGY LLANWERN LIMITED,3,0,0,0,6,5,0.0,,2025-12-02,Llanwern 3; Llanwern Phase 1; Llanwern Phase 2
+FIRSTWAY SOLAR LTD,3,0,0,2,6,4,0.0,,2026-06-09,Hurst BESS; Manor Farm_Sidcup; Mill Hey_Capenhurst BESS
+FEARNA PSH LIMITED,3,0,0,0,4,4,0.0,,2025-12-02,Fearna PSH; Fearna PSH 2; Loch Fearna Pumped Storage
+BW ESS Development UK Limited,3,0,0,0,6,2,0.0,,2025-12-02,Cowley Energy Storage; MARCHWOOD ENERGY STORAGE; Mickleham Energy Storage
+MERCIA POWER RESPONSE LIMITED,3,0,0,0,6,6,0.0,,2025-12-02,Carlisle Road; Darnall Road; Petre Street
+SCARABEN OFFSHORE WIND FARM LIMITED,3,0,0,0,6,3,0.0,,2025-12-02,Petroc Extension Offshore Wind Farm; Petroc Offshore Wind Farm; Scaraben Offshore Wind Farm
+WIND DEVELOPMENT HOLDINGS LIMITED,3,0,0,0,3,6,0.0,,2025-12-13,Armadale Wind Farm; Braelangwell Wind Farm; Waternish Wind Farm Substaion
+RWE RENEWABLES UK SWINDON LIMITED,3,0,0,1,6,6,0.0,,2026-04-14,Bad a Cheo Wind Farm; Goole Fields Wind Farm; Inveroykel Wind Farm
+HB411MIN Limited,3,0,0,0,6,5,0.0,,2025-12-02,Dog Trap Lane; Fairholme BESS; Minety
+BUCCLEUCH ESTATES LTD (THE),3,0,0,0,0,3,0.0,,2025-08-12,Borders Solar; Drinkstone Hybrid; Salters Battery Storage
+WEAVER POWER LIMITED,3,0,0,0,0,3,0.0,,2025-08-12,Eccles BESS; Kilmarnock South Battery Storage; New Deer Battery Storage
+SOLARFOUR LTD,3,0,0,0,0,3,0.0,,2025-08-12,Bradford Solar Farm; New Marton Solar Farm - PVDP; PVDP Scarning
+VIRMATI ENERGY LTD,3,0,0,0,0,3,0.0,,2025-08-12,Beauly 02 BESS; Corriemoillie BESS; Knocknagael BESS
+BW ESS DEVELOPMENT UK LIMITED,3,0,0,2,1,2,0.0,,2026-11-03,Cowley Energy Storage; MARCHWOOD ENERGY STORAGE; Mickleham Energy Storage
+PULSE CLEAN ENERGY LIMITED,3,0,0,3,0,0,0.0,,2026-11-10,Elland BESS; Greenock Road BESS; Hunterston PARC BESS
+RENEWABLES NORTH WEST LTD,2,0,0,0,2,2,0.0,,2025-12-02,Clifton Lane 150MW BSS; Clifton Lane BESS
+Grenergy Renewables UK Limited,2,0,0,2,4,3,0.0,,2026-05-19,Beanacre 2 BESS; Beanacre BESS
+Kona Energy Limited,2,0,0,2,4,2,0.0,,2026-10-27,Ninfield BESS; Patford Bridge BESS
+JBM SOLAR PROJECTS 14 LTD,2,0,0,0,2,2,0.0,,2025-12-02,JBM Solar -Minety; Minety Tertiary (2)
+PRIVATE ENERGY PARTNERS (UK) LTD,2,0,0,2,4,2,0.0,,2026-05-05,ALYTH ENERGY STORAGE AND SOLAR; New Little Horsted 200MW Solar and BESS
+CALDERDALE WIND FARM LTD,2,0,0,0,4,3,0.0,,2025-12-02,Calderdale Wind Farm 240 MW; Calderdale Wind Farm 312MW
+HESTA HEAD WIND FARM LIMITED,2,0,0,0,2,2,0.0,,2025-12-02,Hesta Head; Hesta Head Wind Farm
+EGGBOROUGH POWER LIMITED,2,0,0,0,2,1,0.0,,2025-08-12,Eggborough CCGT - OCGT - BESS; Eggborough CCGT and BESS
+TURBINE MARKETING SPV LIMITED,2,0,0,1,3,4,0.0,,2026-06-23,Airtnoch BESS; Lochgoin Solar Farm
+JG PEARS GRID CONNECTION LIMITED,2,0,0,0,6,6,0.0,,2026-12-07,High Marnham BESS; JG Pears
+BRIDGWATER GREEN LIMITED,2,0,0,1,2,3,0.0,,2025-12-13,Bridgwater (tertiary); Bridgwater 2 (tertiary) - New Conn
+CHINT SOLAR UK MANAGEMENT LTD,2,0,0,2,4,2,0.0,,2026-11-17,Blackbraes PV+BESS; Camp Farm
+QAIR SCOTLAND LIMITED,2,0,0,0,4,2,0.0,,2025-12-02,Lythmore; Shire End Solar Farm
+ENERGYGRIDPOWER LTD,2,0,0,0,2,4,0.0,,2025-12-02,WindyHill BESS2 Facility; WindyHill Energy Storage Facility
+KONA ASSET 4 LIMITED,2,0,0,2,4,4,0.0,,2026-11-17,Imperial Park BESS; Rhigos BESS
+KONA ASSET 2 LIMITED,2,0,0,0,4,3,0.0,,2025-12-02,Fancott; Hipsey BESS
+EXAGEN GROUP LIMITED,2,0,0,2,4,2,0.0,,2026-11-17,Bridgwater Energy Park; Killingholme Energy Park
+DORENELL WINDFARM EXTENSION LIMITED,2,0,0,1,4,4,0.0,,2026-05-05,Dorenell Battery; Dorenell Windfarm Extension
+DALSWINTON WINDFARM (SCOTLAND) LIMITED,2,0,0,0,2,3,0.0,,2025-12-02,Dalswinton; Dalswinton WindFarm Extension
+Exeter Storage Limited,2,0,0,1,2,1,0.0,,2026-10-06,Exeter BESS; Exeter Solar PV & BESS
+HARMONY JF LIMITED,2,0,0,0,4,4,0.0,,2025-12-02,Jamesfield Farm Battery Storage; Jamesfield Farm Phase 2 Battery Storage
+CERULEAN WINDS LIMITED,2,0,0,0,4,3,0.0,,2025-12-02,Cerulean Winds INTOG 1; INTOG 2
+RIDGE CLEAN ENERGY LTD,2,0,0,1,4,3,0.0,,2025-12-13,Hoolan Hills Renewable Energy Park; Temple Oaks Renewable Energy Park
+LIGHTSOURCE SPV 214 LIMITED,2,0,0,0,3,3,0.0,,2025-12-02,Afon Ddaw; Morgannwg Solar Farm
+GREEN ENERGY MAB LTD,2,0,0,1,4,4,0.0,,2026-11-17,Cornwall Energy Park; Feckenham Energy Park
+CLYDE WINDFARM (SCOTLAND) LIMITED,2,0,0,0,4,4,0.0,,2025-12-02,Clyde North; Clyde South
+Harmony BF Ltd,2,0,0,0,4,4,0.0,,2025-12-02,Bumpers Farm BESS phase 1; Bumpers Farm BESS phase 2
+RUGELEY POWER GENERATION LIMITED,2,0,0,0,4,5,0.0,,2026-09-15,Rugeley; Rugeley Battery Storage
+Melvich Wind Energy Hub Limited,2,0,0,2,4,3,0.0,,2026-10-20,Melvich Wind Energy Hub; Melvich Wind Energy Hub (BEGA)
+SSE THERMAL GENERATION (SCOTLAND) LIMITED,2,0,0,0,4,4,0.0,,2025-12-02,Peterhead; Peterhead Carbon Capture
+Naturalis Energy Developments Ltd,2,0,0,0,2,3,0.0,,2025-12-02,Knockkippen Energy Park; Touch Energy Park
+FARR WINDFARM LIMITED,2,0,0,1,4,4,0.0,,2026-04-14,Farr Wind Farm - Tomatin; Farr WindFarm
+WALNEY (UK) OFFSHORE WINDFARMS LIMITED,2,0,0,0,4,4,0.0,,2025-12-02,Walney I Offshore Wind Farm; Walney II Offshore Wind Farm
+ENSO GREEN HOLDINGS J LIMITED,2,0,0,0,4,2,0.0,,2025-12-02,Rayleigh 2 Tertiary; Rayleigh GP3
+GPC 1134 Ltd,2,0,0,0,2,2,0.0,,2025-12-02,Cockenzie Farm 100MW BESS; Sand Quarry Old Glasgow Road BESS
+ZENOBE KILMARNOCK SOUTH LIMITED,2,0,0,0,2,1,0.0,,2025-12-02,Zenobe Energy Kilmarnock South; Zenobe Kilmarnock South
+Conrad Energy (Developments) II Limited,2,0,0,2,4,3,0.0,,2026-09-15,Coldstream Solar PV Plant; Moffat BESS
+LOCH KEMP STORAGE LIMITED,2,0,0,0,2,2,0.0,,2025-12-02,Loch Kemp PSH; Loch Kemp Pumped Storage
+LONGFIELD SOLAR ENERGY FARM LIMITED,2,0,0,0,3,2,0.0,,2025-12-02,Boreham; Longfield Solar
+VOLTIS PEOPLE LIMITED,2,0,0,0,4,4,0.0,,2025-12-02,Patch Elm Solar Substation; Ratcliffe Kegworth Road BEGA
+INCH CAPE OFFSHORE LIMITED,2,0,0,2,4,4,0.0,,2026-08-18,Inch Cape Offshore Wind Farm Platform 1; Inch Cape Offshore Wind Farm Platform 2
+ELEMENTS GREEN LIMITED,2,0,0,1,4,4,0.0,,2026-11-17,Melksham BESS & PV; Overton Solar & Storage Farm
+RICHBOROUGH ENERGY PARK LIMITED,2,0,0,0,4,4,0.0,,2025-12-02,Richborough 1; Richborough 2
+FLOTATION ENERGY LIMITED,2,0,0,0,6,5,0.0,,2025-12-02,CENOS; Green Volt Offshore Windfarm
+BENBRACK WIND FARM LIMITED,2,0,0,2,4,1,0.0,,2025-12-30,Benbrack Wind Farm; Lamford Hill
+O&G Solar (SPV 44) Limited,2,0,0,0,2,2,0.0,,2025-12-02,Cottam PV & BESS; Cottam PV & BESS Sub
+ALCEMI STORAGE DEVELOPMENTS 2 LIMITED,2,0,0,0,2,2,0.0,,2025-12-02,Alcemi Midmill BESF; Alcemi Midmill BESS
+HAGSHAW HILL REPOWERING LTD,2,0,0,0,4,4,0.0,,2025-12-02,Hagshaw Hill Phase 1; Hagshaw Hill Phase 2
+ELEMENTS GREEN DEVELOPMENT LTD,2,0,0,0,4,4,0.0,,2025-12-02,Little Horsted Energy Park; Monk Fryston Energy Park
+Morven Offshore Wind Limited,2,0,0,0,4,3,0.0,,2025-12-02,Morven A Offshore Wind Farm (Prev Phoenix 1A); Morven North Offshore Wind Farm
+High Brenfield Wind Farm Limited,2,0,0,2,4,2,0.0,,2026-07-07,High Brenfield 1; High Brenfield 2
+ALCEMI STORAGE DEVELOPMENTS 1 LIMITED,2,0,0,2,4,4,0.0,,2026-04-14,Alcemi Bramford Battery Energy Storage Facility; Alcemi Bramford Battery Energy Storage Facility Phase 2
+Onpath Energy Limited,2,0,0,0,4,3,0.0,,2025-12-02,Airds Hill Wind Farm; Tealing Energy Park
+Fig Power Limited,2,0,0,1,2,2,0.0,,2026-09-15,Drumore Farm; Eggborough BESS
+CLASHINDARROCH WINDFARM EXTENSION LIMITED,2,0,0,2,2,1,0.0,,2026-04-21,Clashindarroch Windfarm Extension; Dorenell Battery
+LEUCHLAND ENERGY CENTRE LIMITED,2,0,0,2,4,2,0.0,,2026-10-27,Leuchland Energy Centre A; Leuchland Energy Centre B
+South West Wind Holdco Limited,2,0,0,1,4,4,0.0,,2026-11-17,Cormoran Offshore Wind Farm; Mererid Offshore Wind Farm
+Blue Gem Wind Limited,2,0,0,0,4,2,0.0,,2025-12-02,Erebus; Valorous Offshore Wind Farm
+Hydrostor UK Ltd,2,0,0,2,4,2,0.0,,2026-05-05,Cambridgeshire Energy Storage Centre; Longhaven Energy Storage Centre
+CSE27 LIMITED,2,0,0,0,2,2,0.0,,2025-12-02,Spennymoor BESS; Spennymoor PV & BESS
+YORK ENERGY PARK LIMITED,2,0,0,2,4,4,0.0,,2026-05-19,Osbaldwick PV & BESS Sub; Poppleton PV & BESS Sub
+First Hydro Company,2,0,0,0,4,2,0.0,,2025-12-02,Dinorwig; Ffestiniog
+TYLER HILL CONSULTING LIMITED,2,0,0,1,4,2,0.0,,2026-03-24,Cottam-Ryhall Solar & BESS; Swansea North-Rhigos Solar& BESS & Wind
+CENIN RENEWABLES LIMITED,2,0,0,1,4,2,0.0,,2026-06-30,Mwyndy Storage; Wern Tarw Storage
+O&G Solar (SPV 40) Limited,2,0,0,0,2,2,0.0,,2025-12-02,Bicker Fen BESS; Bicker Fen PV & BESS Sub
+DALRIADA RENEWABLES LIMITED,2,0,0,1,4,4,0.0,,2026-04-14,Ballygroggan Wind Farm; Halfway Energy Park
+Decerna Limited,2,0,0,1,3,3,0.0,,2026-04-28,Heysham 200MW BESS; Offerton 200MW BESS
+Juniper Energy Limited,2,0,0,3,4,2,0.0,,2026-10-20,Iver; Laleham
+Welsh Government,2,0,0,0,2,2,0.0,,2025-12-02,Afan Wind Farm and BESS; Brechfa Dau Wind Farm
+CAMBRIDGE POWER LIMITED,2,0,0,1,4,4,0.0,,2026-05-12,Fife Energy Centre; Red House Farm - Friston 400kV 249MW connection
+ENERGIEKONTOR UK LTD,2,0,0,1,4,4,0.0,,2026-11-17,Mid Moile Wind Farm; Tarbuckle Hill Wind Farm
+YAXLEY ENERGY LIMITED,2,0,0,2,4,2,0.0,,2026-04-14,NatPower Harburn Green Energy Park; NatPower Yaxley Green Energy Park
+CS UK HOLDINGS III LIMITED,2,0,0,2,4,4,0.0,,2026-05-12,East Pit; Gammidge PV & BESS Park
+WALNEY EXTENSION LIMITED,2,0,0,0,4,4,0.0,,2025-12-02,Walney 3 Offshore Wind Farm; Walney 4 Offshore Wind Farm
+SOUTH KENT ENERGY PARK LIMITED,2,0,0,1,4,2,0.0,,2026-04-28,Dungeness Energy Park; Dungeness Energy Park (Dungeness 400kV)
+Exagen Development Limited,2,0,0,1,2,2,0.0,,2025-12-18,Crathorne Estate BESS and Solar Farm; Earl Shilton BESS
+IGP ENERGY STORAGE 5 LIMITED,2,0,0,2,4,3,0.0,,2026-03-31,Achies BESS; Spittal BESS Station
+GPC 1039 Ltd,2,0,0,0,3,3,0.0,,2025-12-02,Myreton BESS; Tealing BESS (100MW)
+ARTFIELD FOREST WIND FARM LTD,2,0,0,0,2,3,0.0,,2025-12-02,Artfield Forest Wind Farm; Artfield Forest Windfarm
+EAST ANGLIA ONE LIMITED,2,0,0,0,2,3,0.0,,2025-12-02,East Anglia One; East Anglia One North
+NUCLEAR DECOMMISSIONING AUTHORITY,2,0,0,0,4,4,0.0,,2025-12-02,Maentwrog; Sellafield
+EP SHB LIMITED,2,0,0,0,4,4,0.0,,2025-12-02,SHBEC; South Humber Bank
+Balance Power Projects Limited,2,0,0,1,4,4,0.0,,2026-05-05,Bendle Farm; Bendle Farm 2.0
+XLINKS 1 LTD,2,0,0,0,4,6,0.0,,2026-09-15,Alverdiscott; Alverdiscott 2
+Galileo Empower UK Limited,2,0,0,0,2,3,0.0,,2025-12-02,GALILEO 06; Galileo 05
+O&G Solar (SPV 19) Limited,2,0,0,0,4,4,0.0,,2025-12-02,Ferrybridge B BESS & Solar Substation; Ferrybridge C PV & BESS Substation
+AIK2A SUSTAINABLE ENERGY LTD,2,0,0,0,2,2,0.0,,2025-12-02,AIKENGALL II WIND FARM; Aikengall IIA Wind Farm
+CSE25 LIMITED,2,0,0,1,2,2,0.0,,2026-04-14,Axminster; Axminster BESS
+COSTA HEAD WIND FARM LIMITED,2,0,0,0,2,2,0.0,,2025-12-02,Costa Head; Costa Head Wind Farm
+Benbrack Wind Farm Limited,2,0,0,0,0,2,0.0,,2025-08-12,Benbrack Wind Farm; Lamford Hill
+VOLTWISE POWER HOLDINGS LIMITED,2,0,0,0,0,2,0.0,,2025-08-12,Ebstree Road BESS; Water Orton
+NATPOWER MARINE LIMITED,2,0,0,0,0,2,0.0,,2025-08-12,NatPower Nursling Energy Park; NatPower Teesside Green Energy Park
+FIRST HYDRO COMPANY,2,0,0,0,0,2,0.0,,2025-08-12,Dinorwig; Ffestiniog
+LOW CARBON SOLAR PARK 14 LIMITED,2,0,0,0,0,2,0.0,,2025-08-12,Dungeness Energy Park; Dungeness Energy Park (Dungeness 400kV)
+Rothienorman Flexpower A Ltd,2,0,0,0,0,2,0.0,,2025-08-12,Rothienorman 50MW BESS; Rothienorman Battery
+TI PROJECTCO 2 LIMITED,2,0,0,0,0,2,0.0,,2025-08-12,TINZ Nene 4 (Richborough); Tamar-Richborough
+BLUE GEM WIND LIMITED,2,0,0,0,0,2,0.0,,2025-08-12,Erebus; Valorous Offshore Wind Farm
+TRYDAN GWYRDD CYMRU (Welsh Government) Ltd,2,0,0,0,2,0,0.0,,2025-12-02,Afan Wind Farm and BESS; Brechfa Dau Wind Farm
+RWE Renewables UK Limited,2,0,0,2,2,0,0.0,,2026-05-05,Celtic 2 Offshore Wind Farm; Celtic Offshore Wind Farm
+Keadby Generation Limited,2,0,0,1,0,1,0.0,,2026-11-03,Keadby; Protos Power Station
+"BUCCLEUCH ESTATES, LTD. (THE)",2,0,0,2,0,0,0.0,,2026-09-01,Borders Solar; Drinkstone Hybrid
+ENERGYHUBDEVELOPMENTS LIMITED,2,0,0,2,0,0,0.0,,2026-10-20,Gresham House Connagill BESS; Gresham House Dalmarnock BESS
+PEAK GEN TOP CO LIMITED,2,0,0,0,2,0,0.0,,2026-10-13,PeakGen BEGA - Coventry; PeakGen BEGA - Hatfield
+PEAK GEN POWER LIMITED,2,0,0,0,2,0,0.0,,2026-10-13,PeakGen BEGA - Didcot; PeakGen BEGA - Haydock
+FIDDLERS FERRY LTD,1,0,0,3,3,1,0.0,,2026-10-27,Fiddlers Ferry BESS
+MOSTYN SEAPOWER LIMITED,1,0,0,3,3,1,0.0,,2026-06-23,Port of Mostyn
+CONRAD (SWINDON) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Conrad (Swindon) Limited
+BREESEA LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Hornsea Power Station 2A
+FREASDAIL ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Freasdail
+RWE RENEWABLES UK ROBIN RIGG EAST LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Robin Rigg East Offshore Wind Farm
+Copper Nose Energy Ltd,1,0,0,1,2,2,0.0,,2026-04-21,Copper Nose BESS
+COUPAR TWO LIMITED,1,0,0,1,2,2,0.0,,2026-11-10,Coupar Solar Farm
+HARMONY CBR LTD,1,0,0,1,2,1,0.0,,2025-12-30,Carberry BESS  (was Smeaton BESS)
+EAST CLAYDON GREEN NG LIMITED,1,0,0,0,3,2,0.0,,2026-11-03,East Claydon Green Energy Centre
+Llyn Lort II Energy Park Limited,1,0,0,1,2,2,0.0,,2026-11-17,Llyn Lort II Energy Park
+LAIRDMANNOCH ENERGY PARK LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Lairdmannoch Energy Park
+HB825AXM LTD,1,0,0,1,2,2,0.0,,2026-06-09,Axminster
+KINCORTH ENERGY STORAGE SYSTEM LTD,1,0,0,0,2,1,0.0,,2025-12-02,Kincorth BESS
+BEECHGREEN ENERGYFARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Beechgreen Energyfarm
+DE 001 LIMITED,1,0,0,1,2,1,0.0,,2026-01-13,Crossgatehall BESS
+SUNNICA LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Sunnica
+SKY UK DEVELOPMENT LIMITED,1,0,0,1,2,1,0.0,,2026-06-09,Woodlands Farm BESS
+CLEVE HILL SOLAR PARK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Cleve Hill Solar Park
+Rosside Energy Limited,1,0,0,0,2,2,0.0,,2025-12-02,Kedrum Solar Farm
+ENERGYGRIDPOWER3 LTD,1,0,0,0,2,2,0.0,,2025-12-02,Kincardine Energy Storage Facility
+BLARY HILL ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Blary Hill Wind Farm
+GLENBURNIE ENERGY LIMITED,1,0,0,1,2,1,0.0,,2026-04-07,Longcroft Energy Park
+PEAK GEN POWER 14 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Peak Gen Makro Exeter
+D&G 2 Limited,1,0,0,0,2,1,0.0,,2025-12-02,D&G 2
+Apatura Project 22 Ltd,1,0,0,0,2,1,0.0,,2025-12-02,Westerton Lane BESS
+Norwich NG Limited,1,0,0,0,2,1,0.0,,2025-12-02,Norwich Green Energy Centre
+RWE RENEWABLES UK ROBIN RIGG WEST LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Robin Rigg West Offshore Wind Farm
+CRYOBATTERY ONE LIMITED,1,0,0,0,2,1,0.0,,2025-08-12,Cryogenic Battery System (Synchronous)
+KYPE EXTENSION WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Harting Rig Wind Farm
+ENSO GREEN HOLDINGS G LIMITED,1,0,0,1,2,2,0.0,,2025-12-13,Kingsnorth
+COIRE NA CLOICHE WINDFARM LLP,1,0,0,0,2,2,0.0,,2025-12-02,Coire Na Cloiche
+NORTH KYLE WIND FARM LIMITED,1,0,0,2,6,6,0.0,,2026-09-15,North Kyle New Cumnock
+ENERGY ISLES SHETLAND LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Energy Isles
+NEW CUMNOCK BESS LTD,1,0,0,0,2,2,0.0,,2025-12-02,New Cumnock BESS
+BEFERLEAH ENERGY PARK LIMITED,1,0,0,1,2,2,0.0,,2026-11-17,Creyke Beck PV & BESS Sub
+SSE DAINES BESS LIMITED,1,0,0,0,3,2,0.0,,2025-12-02,Daines BESS
+GALLOPER WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Galloper Wind Farm
+Northumberland Estates Limited,1,0,0,1,2,2,0.0,,2026-06-09,Dewley Hill PV and BESS
+Limekiln Extension Limited,1,0,0,1,3,2,0.0,,2026-10-27,Limekiln
+TRIO POWER LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Cranwell Solar & BESS Farm
+ENERGYFARM UK OVERHILL LLP,1,0,0,0,2,2,0.0,,2025-12-02,Overhill Wind Farm
+LAGRAE BATTERY STORAGE LIMITED,1,0,0,1,2,2,0.0,,2026-03-31,Lagrae Battery Storage
+TILLBRIDGE SOLAR LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Tillbridge Solar
+AL BOUM PHOTO LTD,1,0,0,0,2,2,0.0,,2025-12-02,Al Boum Photo (Norton)
+AGS Harestonhill Ltd,1,0,0,1,2,2,0.0,,2026-05-12,AGS Harestonhill BESS
+LOW CARBON SOLAR PARK 43 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,West Oxfordshire Energy Park
+IGP ENERGY STORAGE 3 LIMITED,1,0,0,1,2,2,0.0,,2025-12-13,Denny BESS
+ENSO GREEN HOLDINGS R LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Walpole 2 (tertiary)
+REWE 3 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,BESS Swan
+WINDEL GRID 1 LIMITED,1,0,0,1,2,2,0.0,,2026-05-05,Lynefield BESS
+CLASHINDARROCH WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Clashindarroch
+MAS 001 Limited,1,0,0,0,2,1,0.0,,2025-12-02,Catsfield
+WP Grid Services 16 Limited,1,0,0,0,2,2,0.0,,2025-12-02,Rassau Stability Services Limited
+IGP SOLAR 14 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Feckenham
+WALPOLE GREEN LIMITED,1,0,0,0,2,3,0.0,,2025-12-02,Walpole 1 (Tertiary)
+ENIF BESS LIMITED,1,0,0,0,3,2,0.0,,2025-12-02,UK057-B	Whatton Estate
+HD143OCK LTD,1,0,0,0,2,2,0.0,,2025-12-02,Ocker Hill Tertiary Connection
+ARL Energy Development Limited,1,0,0,1,2,2,0.0,,2026-11-17,Thorney Edge
+HEYSHAM GREEN NG LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Heysham Green Energy Centre
+MAGNORA OFFSHORE WIND AS,1,0,0,0,1,2,0.0,,2025-12-02,Magwind
+EEB74 LIMITED,1,0,0,1,2,2,0.0,,2026-07-21,Saltend North BESS & PV
+ROWAN ONSHORE WINDFARMS LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Corriemoillie Wind Farm
+Llŷr Floating Wind Limited,1,0,0,0,2,2,0.0,,2025-12-02,Llŷr Floating Wind
+AW2 ENERGY STORAGE LIMITED,1,0,0,1,2,1,0.0,,2026-04-21,EcoUskmouth
+Pond Flexible Energy Park Limited,1,0,0,0,2,2,0.0,,2025-12-02,Pond Flexible Energy Park
+GREATER GABBARD OFFSHORE WINDS LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Greater Gabbard Offshore Wind Farm
+DUDGEON OFFSHORE WIND LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Dudgeon Offshore Wind Farm
+MINSCA WINDFARM (SCOTLAND) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Minsca
+Slickly Wind Farm Limited,1,0,0,0,2,2,0.0,,2025-12-02,Slickly Wind Farm
+Brunt Hill Limited,1,0,0,0,2,1,0.0,,2025-12-02,Brunt Hill Wind Farm
+ARRESGILL ENERGY LIMITED,1,0,0,1,2,2,0.0,,2025-12-22,Arresgill Wind Farm
+GLENTAGGART WIND LIMITED,1,0,0,1,2,2,0.0,,2026-06-23,Glentaggart 42MW BESS
+W4B RENEWABLE ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Peak Gen Southampton
+Bellrock Offshore Wind Farm Limited,1,0,0,0,2,0,0.0,,2025-08-12,Bellrock Offshore Wind Farm
+FIELD RIGIFA LIMITED,1,0,0,1,2,1,0.0,,2026-04-21,Rigifa BESS
+REWE 1 LIMITED,1,0,0,1,2,2,0.0,,2026-04-14,Bicker Drove
+GALILEO 10 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Galileo 10
+WILLINGTON ENERGY PARK LIMITED,1,0,0,1,2,2,0.0,,2026-04-14,Willington PV & BESS
+SSE ENTERPRISE LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Hylton Bridge - Sunderland
+ASHGREEN ENERGY FARM LIMITED,1,0,0,0,1,2,0.0,,2025-12-02,Norwich Yare
+Zenobe Coalburn Limited,1,0,0,1,2,2,0.0,,2026-06-16,Zenobe Coalburn Battery Storage
+Appin Wind Farm Limited,1,0,0,1,2,1,0.0,,2026-04-28,Appin Wind Farm
+WESTERMOST ROUGH LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Westermost Rough Offshore Wind Farm
+COTTAM SOLAR PROJECT LIMITED,1,0,0,1,2,2,0.0,,2026-10-20,Cottam Solar PV + BESS
+GLENDYE WIND FARM LIMITED,1,0,0,0,2,1,0.0,,2025-08-12,Glendye Wind Farm
+KIRKAN WIND FARM LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Kirkan Wind Farm
+NORTH FALLS OFFSHORE WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,North Falls Offshore Wind Farm
+Chessington BESS Ltd,1,0,0,1,2,1,0.0,,2026-06-16,Chessington Estate
+GALILEO 01 LIMITED,1,0,0,1,2,2,0.0,,2026-06-02,Hunterston Wind Farm
+BRAMLEY 2 RENEWABLES LTD,1,0,0,1,2,2,0.0,,2026-04-14,Bramley Farm
+Dunmill Energy Storage Limited,1,0,0,0,2,1,0.0,,2025-12-02,Dunmill Energy Storage
+Isenau Energy Storage Resources Two Limited,1,0,0,0,1,2,0.0,,2025-12-02,Isenau Two
+NOVENTUM POWER SOLAR 15 LIMITED,1,0,0,1,2,2,0.0,,2026-04-28,Noventum - Budby
+Grupotec Solar UK 4 Ltd,1,0,0,0,2,1,0.0,,2025-12-02,Outh Muir Energy Park
+IGP ENERGY STORAGE 2 LIMITED,1,0,0,1,2,2,0.0,,2026-03-31,Strathaven BESS
+MAS 002 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Holdsworth Road
+GREENPOWER (CARRAIG GHEAL) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Carraig Gheal Wind Farm
+CSE42 LIMITED,1,0,0,1,2,2,0.0,,2025-12-22,Manor Farm Solar Park
+CSE37 Limited,1,0,0,0,2,2,0.0,,2025-12-02,Eaton Socon PV Storage
+Clean Planet Solar Farm Limited,1,0,0,1,2,2,0.0,,2026-04-14,Clean Planet Solar
+SPRINGWELL ENERGYFARM LIMITED,1,0,0,0,1,0,0.0,,2025-08-12,Springwell
+NORTH RAY SOLAR FARM 2 LTD,1,0,0,1,2,1,0.0,,2026-06-16,North Ray Solar Farm 2
+P-FREQUENCY LTD,1,0,0,1,2,1,0.0,,2025-12-13,Hurlet Battery
+UK Transition Power Holdings Limited,1,0,0,1,2,1,0.0,,2026-05-05,Vicarage Drove BESS
+IGP SOLAR 19 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Thornton
+Alverdiscott 10 Renewables Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Alverdiscott Farm
+BWLCH GWYN WIND FARM LIMITED,1,0,0,0,2,0,0.0,,2025-08-12,Gwynt Alwen WF
+South Street BESS Limited,1,0,0,1,2,1,0.0,,2026-09-15,South Street BESS
+GPC 612 Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Elgin BESS
+KS SPV 75 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Barnby Solar Farm
+SOUTH ENG FLEXIBLE GENERATION LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Nursling Flexible Generation
+ENERGY POWER RESOURCES LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Burwell
+ENERGYFARM UK LAIRG LLP,1,0,0,0,2,2,0.0,,2025-12-02,Lairg II Wind Farm
+ENSO GREEN HOLDINGS V LIMITED,1,0,0,1,2,1,0.0,,2026-06-02,Drakelow
+MITCHELL ENERGY LTD,1,0,0,0,2,1,0.0,,2025-12-02,Hagshaw LDES
+VPI IMMINGHAM B LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,VPI Immingham B OCGT
+HARMONY TC LIMITED,1,0,0,1,2,1,0.0,,2026-10-27,Thurcroft BESS
+Acorn Power Limited,1,0,0,1,2,2,0.0,,2026-06-16,Laleham BESS
+FIELD CORRIEMOILLIE LTD,1,0,0,1,2,1,0.0,,2026-06-30,Corriemoillie BESS
+Rabbit Marketing Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Innerwick BESS
+BERWICK BANK C LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Berwick Bank Offshore Wind Farm C
+WEST ANDERSHAW WIND FARM LIMITED,1,0,0,1,2,2,0.0,,2025-12-13,West Andershaw Wind Farm
+MORRIS LESLIE LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Brigton of Ruthven BESS
+CORYTON ENERGY COMPANY LTD.,1,0,0,0,2,1,0.0,,2025-12-02,Coryton
+GARVARY WIND FARM LTD,1,0,0,0,2,2,0.0,,2025-12-02,Garvary Wind Farm
+NP SPV23 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Natpower Basingstoke Green Energy Park
+HEIT LR LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Little Raith BES
+NOVENTUM POWER SOLAR 5 LIMITED,1,0,0,1,2,2,0.0,,2026-03-31,Noventum Cottered
+LOCHORE BESS LTD,1,0,0,1,2,2,0.0,,2025-12-13,Lochore BESS
+Canterbury North 10 Renewables Limited,1,0,0,1,2,2,0.0,,2026-05-12,Canterbury North
+Frodsham Solar Limited,1,0,0,0,2,1,0.0,,2025-08-12,Frodsham Solar Park
+Aberthaw Green Limited,1,0,0,1,2,2,0.0,,2026-06-23,Aberthaw (Tertiary)
+Woodcock Faulds Battery Storage Limited,1,0,0,1,2,2,0.0,,2026-11-17,Woodcock Faulds Battery Storage
+TULLYMURDOCH LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Tullymurdoch Wind Farm
+Thorpe Marsh Green Energy Hub Limited,1,0,0,1,1,2,0.0,,2026-04-28,Thorpe Marsh Energy Park
+Bute Hydrogen Project 7 Limited,1,0,0,0,2,1,0.0,,2025-12-02,Bute Hydrogen Project 7.1
+ENERGYFARM UK MARGREE LLP,1,0,0,0,2,2,0.0,,2025-12-02,Margree Wind Farm
+RPC ELMYA CARNATION GISSING LIMITED,1,0,0,1,3,3,0.0,,2026-11-17,Elmya Gissing BESS & PV
+SUNLAWS DEVELOPMENT COMPANY LIMITED,1,0,0,1,2,1,0.0,,2026-05-12,Shielburn Energy Park
+WILSON RENEWABLES IV LLP,1,0,0,1,2,2,0.0,,2026-06-23,Hawkwood Wind Farm
+JBM SOLAR PROJECTS 33 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Creyke Beck Solar Farm
+Drumore Battery Storage Limited,1,0,0,0,2,1,0.0,,2025-12-02,Drumore Farm
+THE CLEAN FUTURE RENEWABLES LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,THE CLEAN FUTURE
+ALCEMI STORAGE DEVELOPMENTS 3 LIMITED,1,0,0,1,2,2,0.0,,2026-06-30,Alcemi Devilla Battery Energy Storage Facility
+CONNAHS QUAY ENERGY LIMITED,1,0,0,1,2,1,0.0,,2026-05-05,NatPower Connah Quay Green Energy Park
+Exagen Normanton Energy Reserve Limited,1,0,0,0,2,1,0.0,,2025-12-02,Earl Shilton BESS
+KNOCKKIPPEN WIND ENERGY LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Knockkippen Energy Park
+SWANSEA NORTH GREEN NG LIMITED,1,0,0,0,4,2,0.0,,2026-09-01,Swansea North Green Energy Centre
+NP SPV 45 Limited,1,0,0,1,2,1,0.0,,2025-12-30,Edrom Green Energy Park
+POGBIE WIND FARM (GRID) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Pogbie Wind Farm
+NATPOWER MARINE GLOBAL LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,NatPower Nursling Energy Park
+SCIRA OFFSHORE ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Sheringham Shoal Offshore Wind Farm
+CARNEDD WEN WIND FARM LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Carnedd Wen Wind Farm
+DELL WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Dell Wind Farm
+RAYLEIGH GREEN LIMITED,1,0,0,0,2,3,0.0,,2025-12-02,Rayleigh 1 Tertiary
+BRAXBESS LTD,1,0,0,0,2,2,0.0,,2025-12-02,Braxbess Branxton BESS
+EPL NEWCO1 LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Norfolk001
+ARVEN SOUTH LIMITED,1,0,0,0,2,3,0.0,,2026-11-17,Arven South Offshore Wind Farm
+PELHAM ENERGY PARK LIMITED,1,0,0,1,2,2,0.0,,2026-10-13,Pelham BESS
+Sellindge West 10 Renewables Limited,1,0,0,1,2,2,0.0,,2026-06-30,Sellindge West
+PEAK GEN POWER 5 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Peak Gen Llandarcy
+ETP UK 1 LTD,1,0,0,0,2,2,0.0,,2025-12-02,Spalding PV and BESS Station
+PEAK GEN POWER 2 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Peak Gen BEGA
+NANT AMAN ENERGY PARK LIMITED,1,0,0,1,2,2,0.0,,2026-05-05,Nant Aman
+HP Trotter t/a Printonan Farm,1,0,0,1,2,2,0.0,,2026-09-01,Kaimes Energy Park
+GPC Project 16 Ltd,1,0,0,0,2,1,0.0,,2025-12-02,Bishopbriggs 500MW BESS
+GROVEHURST ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Kemsley
+CONNECTID 1 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Market Harborough
+REWE 9 LIMITED,1,0,0,1,2,2,0.0,,2026-04-21,Thornton BESS
+CAR DUIBH WIND FARM LIMITED,1,0,0,1,2,2,0.0,,2026-06-09,Car Duibh Wind Farm
+KINCARDINE OFFSHORE WINDFARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Kincardine Offshore Wind Farm
+ENERGYFARM UK COILLE LINNE LTD,1,0,0,0,2,1,0.0,,2025-12-02,Coille Linne
+GPC 1127 Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Meiklelaught Farm BESS
+CSE41 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,NorthFleet 2 BESS
+Shell New Energies UK Ltd,1,0,0,0,1,2,0.0,,2025-12-02,EOLFI Offshore
+HOPSRIG WIND FARM LIMITED,1,0,0,1,2,2,0.0,,2026-07-07,Hopsrig Wind Farm
+ROCKSAVAGE POWER COMPANY LTD.,1,0,0,0,2,1,0.0,,2025-12-02,Rocksavage
+BEXLEY GREEN ENERGY CENTRE LTD,1,0,0,1,2,1,0.0,,2025-12-18,Bexley GEC - Hurst Grid Park  2
+Shetland Offshore Wind Limited,1,0,0,0,2,2,0.0,,2025-12-02,Sealtainn Offshore Wind Farm
+RWE RENEWABLES UK HUMBER WIND LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Humber Gateway Offshore Wind Farm
+DRUMLITHIE BATTERY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Drumlithie Battery Storage
+FUTURE POWER ENTERPRISES LTD,1,0,0,0,2,1,0.0,,2025-12-02,FPE Ayr BESS
+FLEXIBLE GENERATION 1 LTD,1,0,0,0,2,2,0.0,,2025-12-02,Walpole Flexible Generation
+Drax Power Limited,1,0,0,0,2,1,0.0,,2025-12-02,Drax BECCS
+EAST ANGLIA ONE NORTH LIMITED,1,0,0,0,2,0,0.0,,2025-08-12,East Anglia One North
+HARMONY MF LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Monk Fryston BESS
+BRAMFORD GREEN LIMITED,1,0,0,0,2,1,0.0,,2025-08-12,Bramford Tertiary
+BERWICK BANK A LIMITED,1,0,0,0,2,1,0.0,,2025-08-12,Berwick Bank Offshore Wind Farm A
+NOVENTUM POWER SOLAR 11 LIMITED,1,0,0,1,2,2,0.0,,2026-11-17,Noventum -New Marton
+Craig Nab Wind Energy Hub Limited,1,0,0,1,2,2,0.0,,2026-09-01,Craig Nab Wind Energy Hub
+NOVENTUM POWER SOLAR 2 LIMITED,1,0,0,1,2,2,0.0,,2026-10-27,Noventum Hawthorn Pit
+Strath Tirry Wind Energy 2021 Ltd,1,0,0,1,2,3,0.0,,2026-11-03,Strath Tirry
+Perry Barr Limited,1,0,0,1,2,1,0.0,,2026-05-05,Perry Barr BESS
+BROWNIELEYS RENEWABLES LLP,1,0,0,0,2,2,0.0,,2025-12-02,Brownieleys
+Skelmersdale Energy Storage Limited,1,0,0,0,2,2,0.0,,2025-12-02,Steel Point (aka Project Lithium)
+Craig Watch Wind Farm Limited,1,0,0,1,2,2,0.0,,2026-10-27,Craig Watch Wind Farm
+DEALANACH LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Dealanach WLC WF
+ENERGYFARM UK NARACHAN LLP,1,0,0,0,2,2,0.0,,2025-12-02,Narachan Wind Farm
+FOSSE GREEN ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Housham PV & BESS
+IBV DANETHORPE LANE SOLAR LIMITED,1,0,0,1,2,1,0.0,,2026-11-17,Kinder PV & BESS Station
+DALQUHANDY WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Dalquhandy Wind Farm
+CONRAD (REDSCAR) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Penwortham (Redscar)
+Rayleigh Storage Limited,1,0,0,0,2,1,0.0,,2025-12-02,Gresham House Rayleigh BESS
+SSE TODDLEBURN LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Toddleburn Wind Farm
+CALEDONIA OFFSHORE WIND FARM LIMITED,1,0,0,0,3,2,0.0,,2025-12-02,North East Offshore Wind Farm
+MABLETHORPE GREEN ENERGY CENTRE LIMITED,1,0,0,1,3,3,0.0,,2025-12-22,Mablethorpe Green Energy Centre
+LG-B-50a Limited,1,0,0,0,2,2,0.0,,2026-08-04,Lovat Estate BESS
+JBM SOLAR PROJECTS 13 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,JBM Solar 13 - Melksham
+AIRIES WINDFARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Airies Wind Farm
+LH NGET GRID SERVICES LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,STABLE GREEN ENERGY
+Dollymans Storage Limited,1,0,0,0,2,2,0.0,,2025-12-02,Dollymans Storage
+MILLBROOK POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Millbrook Power
+GPC 1119 Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Glennifer Road BESS
+GLEN KYLLACHY WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Glen Kyllachy Wind Farm
+GARSCADDEN PARK LIMITED,1,0,0,1,2,1,0.0,,2026-05-05,Garscadden Park
+Waltham Cross 7 Renewables Limited,1,0,0,0,5,5,0.0,,2026-06-02,Waltham Cross Farm 2
+GPC 013 LTD,1,0,0,0,2,2,0.0,,2025-12-02,Whitehill Estate BESS 60MW
+RACE BANK WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Race Bank Wind Farm
+Contullich Energy Storage Limited,1,0,0,0,2,1,0.0,,2025-12-02,Contullich BESS
+Sheilhill Battery Storage Limited,1,0,0,1,2,2,0.0,,2026-06-16,Sheilhill Battery Storage
+ENSO GREEN HOLDINGS U LIMITED,1,0,0,3,2,1,0.0,,2026-06-23,Willington East 1 (Tertiary)
+PROGRESS POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Progress Power Station
+IPC GRID CONNECTION TWO LIMITED,1,0,0,1,2,2,0.0,,2026-03-24,Baglan BESS IPC
+MALLARD PASS SOLAR FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Essendine
+HAWTHORN PIT NG LIMITED,1,0,0,0,3,2,0.0,,2025-12-02,Hawthorn Pit Green Energy Centre
+ELMYA RPC UK GRANGE ROAD LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Elmya Grange Road
+NLEI LTD,1,0,0,0,2,2,0.0,,2025-12-02,North Lowther Energy Initiative
+RELAY HOLDCO LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Devol Moor Battery & Solar Project
+BLUEBELL WIND FARM LIMITED,1,0,0,1,2,2,0.0,,2026-09-22,Loch Luichart Extension II
+CARRAVINDOON LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Meetlaw BESS
+GARREG FAWR ENERGY PARK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Eppynt Common
+CSE22 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Braintree (Tertiary)
+ENSO GREEN HOLDINGS H LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Bridgwater (tertiary)
+BERWICK RENEWABLES TX LIMITED,1,0,0,1,2,2,0.0,,2026-09-22,Berwick Solar Wind and Battery Storage
+Cuxton Energy Storage Limited,1,0,0,0,2,2,0.0,,2025-12-02,Cuxton 49.5MW BESS
+O&G Solar (SPV 30) Limited,1,0,0,0,2,2,0.0,,2025-12-02,Penn Renewable BESS & Substation
+CRYSTAL RIG III LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Crystal Rig III Wind Farm
+Kearsley North Green NG Limited,1,0,0,0,3,2,0.0,,2025-12-02,Kearsley North Green Energy Centre
+ENERGYFARM UK BALLACH LTD,1,0,0,0,2,1,0.0,,2025-12-02,Ballach
+AEUK BATTERY PROJECT III LTD,1,0,0,0,2,2,0.0,,2025-12-02,Braegrundie Farm
+FLEXION ENERGY SPV 2 LTD,1,0,0,0,2,2,0.0,,2025-12-02,Norwich 100MW BESS
+CSE43 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Shipley Road BESS
+Apatura Project 21 Ltd,1,0,0,0,2,1,0.0,,2025-12-02,Bankhead BESS
+BERRY BURN WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Berry Burn Wind Farm
+Aukera Energy Limited,1,0,0,1,2,2,0.0,,2026-04-21,Grantham Generation
+Maesnant Energy Park Limited,1,0,0,1,2,2,0.0,,2026-09-22,Maesnant Energy Park
+HEIT PW2 LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Pillswood BESS Phase 2
+GUNFLEET SANDS LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Gunfleet Sands Offshore Wind Farm
+GALAWHISTLE WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Galawhistle Wind Farm
+SEAGREEN 1A LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Seagreen 1A Offshore Wind Farm
+ENSO GREEN HOLDINGS L LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Canterbury Tertiary
+CARE POWER (BROOK FARM) LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Brook Farm BESS
+Renesola Hercules Energy 1 Limited,1,0,0,0,2,1,0.0,,2025-12-02,Pembroke BESS and Solar Station
+Blackdyke BESS Limited,1,0,0,0,5,4,0.0,,2026-11-03,Harker Green Energy Centre
+GARBET WIND FARM LLP,1,0,0,0,4,3,0.0,,2026-08-04,Garbet Wind Farm
+HARKER ENERGY PARK LIMITED,1,0,0,1,2,2,0.0,,2026-09-01,Harker PV & BESS Sub
+STRATHRORY WIND FARM LLP,1,0,0,0,2,1,0.0,,2025-12-02,Strathrory Wind Farm
+KIRKBY GREEN NG LIMITED,1,0,0,1,4,3,0.0,,2025-12-18,Kirkby Green Energy Centre
+FLEXIBLEGRIDPOWER LTD,1,0,0,0,2,2,0.0,,2025-12-02,Ayrshire Grid Services Facility
+CRYSTAL RIG II LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Crystal Rig II Wind Farm
+LOGANHEAD WF LIMITED,1,0,0,1,2,2,0.0,,2026-07-07,Loganhead Windfarm
+Trent BESS II Limited,1,0,0,1,2,1,0.0,,2026-03-24,Project Number 6
+BUK23 Limited,1,0,0,0,2,2,0.0,,2025-12-02,Whitelaw Brae BESS
+GT R4 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,GT R4 Wind Farm
+LISTER DRIVE SOLUTIONS LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Lister Drive 275kV
+BOOM POWER LTD,1,0,0,0,1,2,0.0,,2025-12-02,Boom Power Feckenham Generation Hub
+ETP UK 2 LTD,1,0,0,1,2,2,0.0,,2026-11-17,Peterhead PV and BESS Station
+CINERGY GLOBAL POWER (UK) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Redditch
+Kirkton Wind Farm Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Kirkton Wind Farm
+ALBUSIA LTD,1,0,0,0,2,2,0.0,,2025-12-02,Gresham House Gretna BESS
+BOTLEY GREEN ENERGY CENTRE LTD,1,0,0,1,2,2,0.0,,2026-09-01,Botley GEC (Ethos Green)
+NEW DEER ENERGY CENTRE LIMITED,1,0,0,1,2,2,0.0,,2026-11-17,New Deer Battery Storage
+LOVEDEAN GREEN LIMITED,1,0,0,0,2,3,0.0,,2025-12-02,Lovedean (Tertiary)
+Langage 10 Renewables Limited,1,0,0,1,2,2,0.0,,2026-05-12,Langage Farm
+THANET OFFSHORE WIND LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Thanet Offshore Wind Farm
+WILSON RENEWABLES III LLP,1,0,0,0,2,2,0.0,,2025-12-02,Bankend Rig III Wind Farm
+UPM-KYMMENE (UK) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Caledonian Paper Mill (Meadowhead)
+HD144WHI LTD,1,0,0,0,2,2,0.0,,2025-12-02,Whitegate Tertiary Connection
+Cairnmore Hill Energy Limited,1,0,0,0,2,1,0.0,,2025-12-02,Cairnmore Hill Wind Farm
+GPC Project 12 Ltd,1,0,0,1,2,1,0.0,,2025-12-13,Hawkhill BESS
+SUNBURY BESS LTD,1,0,0,0,2,2,0.0,,2025-12-02,Sunbury BESS
+NP SPV 29 LIMITED,1,0,0,1,2,1,0.0,,2026-11-17,NatPower Hawthorn Pit Green Energy Park
+ROARING HILL ENERGY STORAGE LTD,1,0,0,0,2,2,0.0,,2025-12-02,Roaring Hill Energy Storage Facility
+STORNOWAY WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Stornoway Wind Farm
+GB WIND FARM LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Giants Burn Wind Farm
+IBV Elford Park Solar Limited,1,0,0,1,2,1,0.0,,2026-04-14,Drakelow PV & BESS Station
+BRYNGWYN ENERGY PARK LIMITED,1,0,0,1,2,2,0.0,,2026-06-23,BrynGwyn Energy Park
+AURORA FLOATING OFFSHORE WIND LIMITED,1,0,0,0,2,3,0.0,,2026-07-28,Aurora Offshore Windfarm
+Starlight Energy SPV 2,1,0,0,1,2,1,0.0,,2026-04-14,Jubilee Farm
+SolarThree Ltd,1,0,0,1,2,2,0.0,,2025-12-13,Woburn Solar Farm
+Morwind Ltd,1,0,0,1,2,2,0.0,,2026-11-17,Morwind 300
+Ladyfield Renewable Energy Park Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Ladyfield Renewable Energy Park
+GPC 1211 Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Glenside Farm BESS
+BLUEGRIDPOWER LTD,1,0,0,0,2,2,0.0,,2025-12-02,Fife Grid Services
+Knockcronal Wind Farm Limited,1,0,0,0,2,2,0.0,,2025-12-02,Knockcronal Wind Farm
+SPALDING ENERGY COMPANY LTD,1,0,0,0,2,2,0.0,,2025-12-02,Spalding
+NEW MARTON GREEN ENERGY CENTRE LIMITED,1,0,0,1,2,1,0.0,,2025-12-18,New Marton GEC
+Green Hill Solar Farm Limited,1,0,0,0,2,2,0.0,,2025-12-02,Grendon Solar & BESS
+SCLENTEUCH ENERGY LIMITED,1,0,0,1,2,1,0.0,,2026-11-17,Sclenteuch Energy Park
+FALKIRK POWER LTD,1,0,0,1,2,2,0.0,,2026-06-23,Bankside BESS
+ENERGYFARM STRATH OYKEL LLP,1,0,0,0,2,1,0.0,,2025-12-02,Strath Oykel Wind Farm
+TILBURY GREEN POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Tilbury
+PELHAM GREEN ENERGY CENTRE LTD,1,0,0,1,2,2,0.0,,2026-10-27,Pelham GEC (Ethos Green)
+NEWLANDS HILL WIND ENERGY HUB LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Newlands Hill Wind Energy Hub
+SPIORAD NA MARA LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Spiorad Na Mara Offshore Wind Farm
+BPUWL 29 LIMITED,1,0,0,1,2,2,0.0,,2026-07-07,Cairnborrow Wind Energy Hub
+TULLO WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Tullo Wind Farm
+CYP SOLAR LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Aberthaw PV & BESS Generation
+BNRG ALBION LIMITED,1,0,0,1,2,2,0.0,,2026-03-31,Alderton PV & BESS Station
+KIRK HILL WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Kirk Hill
+ABERTHAW ENERGY LIMITED,1,0,0,1,2,2,0.0,,2026-06-02,Aberthaw Energy
+Basingstoke East 7 Renewables Ltd,1,0,0,1,2,2,0.0,,2026-04-14,Fleet Farm 2
+BRYN GILWERN ENERGY PARK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Little Hill
+GPC 680 Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Rogerton Cottage BESS
+HAMS HALL GREEN ENERGY LIMITED,1,0,0,0,1,1,0.0,,2025-12-02,Hams Hall Green Energy Centre
+LG-B-300,1,0,0,1,2,2,0.0,,2026-11-17,LGB300
+MANNINGTON ENERGY CENTRE LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Mannington Tertiary
+ENERGYFARM UK MANQUHILL LTD,1,0,0,0,2,2,0.0,,2025-12-02,Manquhill Wind Farm
+Low Carbon Solar Park 40 Limited,1,0,0,1,2,2,0.0,,2025-12-30,Oxfordshire Energy Park
+ELMYA ENERGY UK 17 LIMITED,1,0,0,0,3,4,0.0,,2026-11-17,Elmya Dalry BESS & PV
+DOGGERBANK OFFSHORE WIND FARM PROJECT 2 PROJCO LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Dogger Bank Project 4 (Dogger Bank B)
+Isenau Energy Storage Resources Four Limited,1,0,0,0,2,2,0.0,,2025-12-02,Isenau Four
+GALILEO 07 LIMITED,1,0,0,1,2,1,0.0,,2026-04-21,Galileo 07 Limited
+HARMONY DL LTD,1,0,0,0,2,1,0.0,,2025-12-02,Drakelow BESS
+SONNINGMAY WIND LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Hornsea Power Station 2C
+SHAW LANE BESS LIMITED,1,0,0,1,2,1,0.0,,2026-06-16,Shaw Lane BESS
+CSE39 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Jersey Farm BESS
+UK UTILITY RESERVE LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Derwent
+HILL OF GLASCHYLE RENEWABLES LLP,1,0,0,0,2,2,0.0,,2025-12-02,Hill of Glaschyle
+Nembus BESS Limited,1,0,0,1,2,2,0.0,,2026-11-17,Ardleigh Solar & BESS
+JBM SOLAR PROJECTS 2 LTD,1,0,0,0,2,3,0.0,,2026-11-17,Tale Lane Solar / A008 Langford
+Coryton 10 Renewables Limited,1,0,0,1,2,2,0.0,,2026-04-14,Coryton
+Point and Sandwick Power Limited,1,0,0,0,2,2,0.0,,2025-12-02,Battery Point BESS
+GALILEO 04 LIMITED,1,0,0,1,2,2,0.0,,2026-06-02,Dunach Wind Farm
+LINCS WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Lincs Offshore Wind Farm
+HOLLYGREEN ENERGYFARM LIMITED,1,0,0,0,2,0,0.0,,2025-08-12,Walpole
+Kilmarnock Energy Centre Limited,1,0,0,1,2,1,0.0,,2026-06-02,Kilmarnock South Battery Storage
+ANAM NA MARA LIMITED,1,0,0,0,1,1,0.0,,2025-12-02,Havbredey
+Mona Offshore Wind Limited,1,0,0,0,2,2,0.0,,2025-12-02,Mona Offshore Wind Farm
+SHEAF ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Sheaf Energy
+ZENOBE ECCLES LIMITED,1,0,0,1,2,1,0.0,,2026-06-09,Zenobe Eccles Battery Storage
+RPC ELMYA CARNATION KILWORTH LIMITED,1,0,0,1,3,3,0.0,,2026-11-17,Elmya Kilworth BESS & PV
+Bryn Glas Energy Park Limited,1,0,0,0,2,2,0.0,,2025-12-02,Bryn Glas Energy Park
+TWENTYSHILLING LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Twentyshilling Wind Farm
+HM GB (WIND) LTD,1,0,0,0,2,1,0.0,,2025-12-02,Greenburn Wind & BESS
+HIGHLAND WIND FARM LIMITED,1,0,0,1,2,2,0.0,,2026-06-23,Highland Wind Farm
+CSE29 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,NorthFleet Tertiary
+ENSO GREEN HOLDINGS C LIMITED,1,0,0,1,2,3,0.0,,2026-08-11,Ratcliffe-on-Soar
+BROADHAVEN DISTRIBUTION LIMITED,1,0,0,1,2,2,0.0,,2026-06-16,Drum of Clunas Wind and Solar Park
+RWE RENEWABLES UK DOGGER BANK SOUTH (WEST) LIMITED,1,0,0,0,2,0,0.0,,2025-08-12,Dogger Bank South West
+CARBON FREE 2030 ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Carbon Free 2030
+WYMONDLEY GREEN ENERGY CENTRE LTD,1,0,0,1,2,2,0.0,,2026-10-20,Wymondley GEC (Ethos Green)
+JEPIPHANY LIMITED,1,0,0,0,2,3,0.0,,2026-09-29,Melksham Grid Park ESS & PV
+GWYNT Y MOR OFFSHORE WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Gwynt Y Mor Offshore Wind Farm
+NOVENTUM POWER SOLAR 6 LIMITED,1,0,0,1,2,2,0.0,,2026-04-28,Land at Leitholm
+RAMPION OFFSHORE WIND LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Rampion Offshore Wind Farm
+GREYSTONE KNOWE WINDFARM LIMITED,1,0,0,1,2,1,0.0,,2026-05-05,Greystone Knowe Windfarm
+LONG STRATTON ENERGY PARK LIMITED,1,0,0,0,2,1,0.0,,2025-08-12,Norwich Main BESS
+FENWICK SOLAR PROJECT LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Fenwick Solar Project
+BELLMOOR ENERGY PARK LIMITED,1,0,0,1,2,1,0.0,,2026-04-14,Natpower Upsall Green Energy Park
+AEUK BATTERY PROJECT II LTD,1,0,0,1,2,2,0.0,,2026-04-28,17 Acres and BESS
+Amersham 10 Renewables Limited,1,0,0,1,2,2,0.0,,2026-10-27,Amersham Main
+CONSTANTINE WIND ENERGY LIMITED,1,0,0,1,2,1,0.0,,2025-12-22,Derwydd Bach Energy Park
+ALLT AN TUIR RENEWABLE ENERGY PARK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Allt an Tuir Renewable Energy Park
+GRETNA GRID SERVICES LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Gretna Synchronous Compensation
+EXETER MAIN BATTERY LIMITED,1,0,0,1,2,2,0.0,,2026-11-10,Exeter Main Tertiary
+SSE RENEWABLES WIND FARMS (UK) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Hadyard Hill
+NORTHAMPTON ENERGY PARK LIMITED,1,0,0,1,2,2,0.0,,2026-04-07,Patford Bridge PV & BESS
+Kincraig Energy Centre Limited,1,0,0,0,1,2,0.0,,2025-12-02,Kincraig Energy Centre
+PEAK GEN POWER 13 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Peak Gen Fareham
+SALTEND COGENERATION COMPANY LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Saltend
+ESB (SCOTLAND) LTD,1,0,0,1,2,1,0.0,,2026-11-10,High Netherfauld Farm BESS
+Bluestone Butt Lane 1 LTD,1,0,0,1,2,1,0.0,,2026-06-09,Butt Lane - Grimsby BESS
+CONRAD (EYE) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Eye Grid Services Facility
+ILI (Borders PSH) Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Balliemeanoch PSH
+Gunfleet Sands II Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Gunfleet Sands II Offshore Wind Farm
+ENERGYGRIDPOWER2 LTD,1,0,0,0,2,1,0.0,,2025-12-02,Hunterston Energy Storage Facility
+LZN LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Lochluichart
+Energi Generation 14 Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Low Harker BESS
+GALILEO 05 LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Galileo 05
+GREAT CASTERTON ENERGY PARK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Ryhall PV & BESS
+ENSO GREEN HOLDINGS D LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Drax
+ZENOBE BLACKHILLOCK LIMITED,1,0,0,0,1,1,0.0,,2025-12-02,Zenobe Blackhillock 300 MW
+ESGAIR GALED ENERGY PARK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Llwynygog
+ZENOBE WISHAW LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Wishaw Energy Storage Facility
+WRE Broomhill Limited,1,0,0,0,2,3,0.0,,2025-12-13,SPITTAL MAINS BATTERY ENERGY STORAGE
+COWLEY BALDON GREEN LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Cowley (Tertiary)
+Burwell 11 Solar Limited,1,0,0,0,2,2,0.0,,2025-12-02,Breach Solar Farm
+DRAGON GREEN 7 RENEWABLES LTD,1,0,0,1,2,2,0.0,,2026-04-14,Bolney Farm 2
+GALILEO 09 LIMITED,1,0,0,1,2,1,0.0,,2026-09-01,Galileo 09
+RWE Renewables UK Dogger Bank South (East) Limited,1,0,0,0,2,0,0.0,,2025-08-12,Dogger Bank South East
+BURBO EXTENSION LTD,1,0,0,0,2,2,0.0,,2025-12-02,Burbo Bank Extension Offshore Wind Farm
+URUK BESS LIMITED,1,0,0,1,2,1,0.0,,2026-06-09,UK105-B Upland Arms
+Torfichen Energy Limited,1,0,0,1,2,1,0.0,,2026-11-17,Torfichen Energy Park
+BASINGSTOKE EAST 2 RENEWABLES LTD,1,0,0,1,2,2,0.0,,2026-04-14,Fleet Farm
+ARLINGTON (GROUP SERVICES) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Arkwright
+LYNEMOUTH POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Lynemouth Power Station
+ENSO GREEN HOLDINGS A LIMITED,1,0,0,1,2,2,0.0,,2026-07-14,West Burton
+Apatura Project 35 Ltd,1,0,0,1,2,1,0.0,,2026-11-17,Bewley BESS
+COWLEY 2 RENEWABLES LTD,1,0,0,1,2,2,0.0,,2026-05-05,Cowley Farm
+YAXLEY GREEN ENERGY CENTRE LTD,1,0,0,0,2,2,0.0,,2025-12-02,Yaxley GEC (Ethos Green)
+CSE28 LIMITED,1,0,0,1,2,2,0.0,,2025-12-18,Penwortham BESS
+ANDERSHAW WIND POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Andershaw Wind Farm
+ALTNABREAC WIND FARM LIMITED,1,0,0,1,2,1,0.0,,2026-11-17,Altnabreac Windfarm
+RIVOX WIND ENERGY HUB LIMITED,1,0,0,1,2,2,0.0,,2026-04-21,Rivox Wind Farm
+Drongan Battery Storage Ltd,1,0,0,1,2,2,0.0,,2026-03-24,Drongan Battery Storage
+Spirebush Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Hagshaw Energy Cluster Western Expansion
+ECOCEL ENERGY (STORAGE) LTD,1,0,0,0,2,2,0.0,,2025-12-02,Rutherend Farm
+ABO ENERGY UNITED KINGDOM LTD,1,0,0,0,2,1,0.0,,2025-12-02,Woodheads Energy Park
+Benthead Solar Limited,1,0,0,0,2,2,0.0,,2025-12-02,Benthead Solar
+HARMONY CTF LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Clay Tye Farm Phase 1
+Wind 2 Project 6 Limited,1,0,0,1,2,2,0.0,,2026-04-28,Minnygryle Burn Energy Park
+BANKS RENEWABLES (LETHANS WIND FARM) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Lethans Wind Farm
+AN SUIDHE WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,An Suidhe Wind Farm - Argyll (SRO)
+Appleford 7 Renewables Limited,1,0,0,1,2,2,0.0,,2026-03-31,Didcot Farm 2
+Source Galileo	Limited,1,0,0,1,2,2,0.0,,2025-12-30,Stoke Bardolph
+CORRIEGARTH WIND ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Corriegarth
+TBC 002 LIMITED,1,0,0,1,2,2,0.0,,2026-03-24,Scotsburn Road
+COUR WIND FARM (SCOTLAND ) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Cour Wind Farm
+HVS SITECO LTD,1,0,0,0,2,1,0.0,,2025-12-02,Highview Hunterston East Cryobattery
+SUTTON BRIDGE POWER GENERATION,1,0,0,0,2,2,0.0,,2025-12-02,Sutton Bridge
+BLAIRGOWRIE BESS LTD,1,0,0,0,1,2,0.0,,2025-12-02,Blairgowrie BESS
+SSE EGGBOROUGH LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Eggborough
+BP NORTH EAST OFFSHORE WIND LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Project Flora Peterhead
+ENECO BURN OF WHILK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Burn of Whilk Wind Farm
+Bute Hydrogen Project 1 Limited,1,0,0,0,1,2,0.0,,2025-12-02,Bute Hydrogen Project 1
+NEILSTON GRID SERVICES LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Neilston Synchronous Compensation
+DAMSONGREEN ENERGYFARM LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Bramford (Tertiary)
+Wymondley 10 Renewables Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Wymondley Farm
+MORECAMBE OFFSHORE WINDFARM LTD,1,0,0,0,2,1,0.0,,2025-12-02,Morecambe Offshore Wind Farm
+NOVENTUM POWER SOLAR 12 LIMITED,1,0,0,1,2,2,0.0,,2026-03-31,Noventum - Astwood
+Onpath Energy Limited (KYPE MUIR WIND FARM) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Kype Muir
+O&G Solar (SPV 52) Limited,1,0,0,0,2,2,0.0,,2025-12-02,Barking BESS
+CSE33 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Bramford BESS
+LANGAGE ENERGY PARK LIMITED,1,0,0,1,2,2,0.0,,2026-11-17,Langage Battery Storage
+HD639LEG LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Legacy Tertiary Connection
+ENERGYFARM UK BREACKERIE LTD,1,0,0,0,2,1,0.0,,2025-12-02,Breackerie  wind farm
+ENDERBY ENERGY LIMITED,1,0,0,1,2,1,0.0,,2026-03-17,NatPower Enderby - Patford Bridge Green Energy Park
+ENDERBY GREEN NG LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Enderby Green Energy Centre
+AYRE OFFSHORE WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Ayre (ex Cluaran Ear - Thuath) Offshore Wind Farm
+NP SPV 41 LIMITED,1,0,0,1,2,2,0.0,,2026-10-27,NatPower Kintore2 Green Energy Park
+POLLIE HILL WIND FARM LIMITED,1,0,0,1,2,1,0.0,,2026-10-27,Pollie Hill Wind Farm
+Cloud Hill Windfarm Limited,1,0,0,0,2,1,0.0,,2025-08-12,Cloud Hill Windfarm
+Pembroke Green Limited,1,0,0,0,2,1,0.0,,2025-12-02,Pembroke (spare bay)
+THEDDLETHORPE FLEXIBLE GENERATION LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Mablethorpe Storage
+Arresgill Energy Storage 1 Limited,1,0,0,1,2,2,0.0,,2025-12-22,Arresgill Energy Storage 1
+PEAK GEN POWER 11 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Peak Gen Bracknell
+Arise Renewable Energy UK Limited,1,0,0,0,2,2,0.0,,2025-12-02,Buckland Marsh Solar Park
+NINFIELD GREEN ENERGY CENTRE LIMITED,1,0,0,1,2,2,0.0,,2026-01-13,Ninfield Green Energy Centre
+REWE 7 LIMITED,1,0,0,1,2,2,0.0,,2026-05-05,Aberthaw BESS
+OFFSHORE WIND POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,OWPL Windfarm
+SOUNDMARK WIND LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Hornsea Power Station 2B
+O&G Solar (SPV 31) Limited,1,0,0,0,2,2,0.0,,2025-12-02,Amersham BESS & Substation
+NORFOLK VANGUARD WEST LIMITED,1,0,0,0,4,3,0.0,,2026-10-20,Vanguard
+FOREPOWER LINCOLN (250) LIMITED,1,0,0,1,2,1,0.0,,2026-06-09,Forepower Lincoln (250) Ltd
+SSE FERRYBRIDGE BATTERY LIMITED,1,0,0,0,4,4,0.0,,2025-12-02,SSE Ferrybridge BESS
+LITTLEBROOK GREEN ENERGY CENTRE LTD,1,0,0,1,2,2,0.0,,2026-11-17,Littlebrook GEC (Ethos Green)
+GREEN HYDROGEN SOLAR FARM LIMITED,1,0,0,1,2,2,0.0,,2025-12-22,Green Hydrogen Solar Farm
+Harmony CTF 2 Limited,1,0,0,0,2,2,0.0,,2025-12-02,Clay Tye Farm Phase 2
+CRAIG WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Craig II Wind Farm
+BAILLIE WINDFARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Baillie Wind Farm
+DIAMOND WIND LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Keith Hill Wind Farm
+24 POWER LTD,1,0,0,0,2,2,0.0,,2025-12-02,Bradford West 100MW
+Bute Hydrogen Project 2 Limited,1,0,0,0,1,2,0.0,,2025-12-02,Bute Hydrogen Project 2
+Ruith Cnoc Wind Farm Limited,1,0,0,1,2,1,0.0,,2026-04-14,Ruith Cnoc
+WHITESIDE HILL WINDFARM (SCOTLAND) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Whiteside Hill Wind Farm
+LOW CARBON SOLAR PARK 34 LIMITED,1,0,0,0,1,2,0.0,,2025-12-02,Shropshire Energy Park
+PINES BURN WIND FARM LLP,1,0,0,0,2,2,0.0,,2025-12-02,Pines Burn Wind Farm
+TRALORG WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Tralorg Wind Farm
+NOVENTUM POWER SOLAR 3 LIMITED,1,0,0,1,2,2,0.0,,2026-07-14,Noventum Yaxley
+BLACKCRAIG WIND FARM (SCOTLAND) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Blackcraig Wind Farm
+GALILEO 12 LIMITED,1,0,0,1,2,1,0.0,,2026-11-10,GALILEO 12 LIMITED
+O&G Group Limited,1,0,0,0,2,2,0.0,,2025-12-02,Hall Ings Farm Substation
+ENDERBY BATTERY STORAGE LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Enderby (Akira)
+JBM SOLAR PROJECTS LIMITED,1,0,0,0,1,1,0.0,,2025-12-02,South Brook
+DEESIDE POWER (UK) LIMITED,1,0,0,1,2,2,0.0,,2026-09-22,Deeside Power Station
+SE PORTWIND LTD,1,0,0,1,2,1,0.0,,2025-12-18,Portwind
+SOLWAYBANK ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Solwaybank
+Harmony BD Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Broadditch BESS
+Carn Fearna Wind Farm Limited,1,0,0,1,2,1,0.0,,2026-04-28,Carn Fearna Wind Farm
+TBC 001 LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Didcot Road
+MOWBRAY ENERGY PARK LIMITED,1,0,0,1,2,1,0.0,,2026-04-14,Natpower Thimbleby Green Energy Park
+Vox Charlie Ltd,1,0,0,1,2,2,0.0,,2026-06-16,Vox Charlie
+KINMUCK ENERGY STORAGE LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Kinmuck PV and BESS Station
+GPC 1210 Ltd,1,0,0,0,2,2,0.0,,2025-12-02,WHITEHILL BESS
+ORMONDE ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Ormonde Offshore Wind Farm
+ENRAY POWER LTD,1,0,0,1,2,2,0.0,,2026-03-03,Middle Farm Chollerton
+Renewable Connections Developments Limited,1,0,0,0,1,2,0.0,,2025-12-02,Locharber
+O&G Solar (SPV 20) Limited,1,0,0,0,2,2,0.0,,2025-12-02,Spennymoor PV & BESS Sub
+Walsoken Limited,1,0,0,0,2,2,0.0,,2025-12-02,Walsoken Battery
+LAKESIDE ENERGY STORAGE LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Lakeside Energy Drax
+HB333MIL LTD,1,0,0,0,2,2,0.0,,2025-12-02,Mill Hill Tertiary Connection
+ESSO PETROLEUM COMPANY LIMITED,1,0,0,0,1,2,0.0,,2025-12-02,Fawley CHP
+COALBURN ENERGY LIMITED,1,0,0,1,2,1,0.0,,2025-12-30,NatPower CoalBurn Green Energy Park
+ZENOBE STALYBRIDGE LIMITED,1,0,0,0,3,2,0.0,,2026-08-11,Zenobe Stalybridge Project
+NET ZERO MARINE SERVICES LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Low Carbon Energy Centre BESS Joyce Green Lane
+UK RENFREWSHIRE 1 LTD,1,0,0,1,2,2,0.0,,2026-10-27,Langbank Solar and BESS
+BROKEN CROSS WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Broken Cross Windfarm
+BOULTBEE BROOKS ENERGY STORAGE LIMITED,1,0,0,0,2,2,0.0,,2026-06-23,Mansfield Road BESS
+EPL NEWCO7 LIMITED,1,0,0,1,2,2,0.0,,2026-03-24,EPL Hampshire
+NAVENBY ENERGY LIMITED,1,0,0,1,2,1,0.0,,2026-03-31,NatPower Navenby Energy Park
+Waltham Cross 2 Renewables Limited,1,0,0,1,2,2,0.0,,2026-03-31,Waltham Cross Farm
+SSE Newchurch Solar Limited,1,0,0,0,2,1,0.0,,2025-12-02,Newchurch
+Field Keith Ltd,1,0,0,0,4,3,0.0,,2026-07-28,Keith Battery Storage
+MILLENNIUM WIND ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Millennium Wind
+Stromar Offshore Wind Farm Limited,1,0,0,0,2,0,0.0,,2025-08-12,Stromar Offshore Windfarm
+ELEMENTS GREEN TRENT LTD,1,0,0,0,2,2,0.0,,2025-12-02,Flash Solar Farm
+Learielaw Energy Storage Limited,1,0,0,0,2,1,0.0,,2025-12-02,Learielaw Energy Storage
+CARRINGTON POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Carrington Power Station
+DRAX POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Drax Power Station
+NET ZERO TEESSIDE POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Net Zero Teesside Power Project
+Darlington Solar 1 Limited,1,0,0,1,2,2,0.0,,2026-10-20,Norton PV and BESS
+CHICKERELL SOLAR LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Chickerell Solar PV & BESS
+CARE POWER (NEWTONWOOD) LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Newtonwood BESS
+ABERDEEN OFFSHORE WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Aberdeen Offshore Wind Farm
+NOVENTUM POWER SOLAR 16 LIMITED,1,0,0,1,2,1,0.0,,2026-03-24,Woodbridge - Noventum
+HOCKLIFFE GREEN ENERGY CENTRE LTD,1,0,0,1,2,2,0.0,,2026-10-27,Hockliffe GEC (Ethos Green)
+CSE38 LIMITED,1,0,0,1,2,2,0.0,,2026-05-05,Biggleswade PV
+WP GRID SERVICES 13 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Bolney Grid Stability Services
+ORSTED ESS MERSEY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Lister Drive
+Ancleggan Limited,1,0,0,0,2,2,0.0,,2025-12-02,Hookers Farm BESS
+CONRAD (WINCHESTER) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Conrad (Winchester) Limited
+Wind 2 Project 2 Limited,1,0,0,0,3,3,0.0,,2025-12-02,Banc y Celyn Energy Park
+Templemurry Limited,1,0,0,0,2,2,0.0,,2025-12-02,Overhill BESS
+GALILEO 15 LIMITED,1,0,0,1,2,1,0.0,,2026-11-03,Galileo 15
+ZENOBE CAPENHURST LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Capenhurst 275KV Substation
+Irena BESS LIMITED,1,0,0,1,2,2,0.0,,2026-11-10,Braybrooke Solar and Battery Connection
+NANT MITHIL ENERGY PARK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Fron Goch
+STRONELAIRG WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Stronelairg
+Carnegie (BES) Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Lister Drive Shaw
+STRATHY WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Strathy North Wind
+ARVEN OFFSHORE WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,ARVEN OFFSHORE WIND FARM
+DOGGERBANK OFFSHORE WIND FARM PROJECT 3 PROJCO LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Dogger Bank Project C
+ENERGYFARM UK ACHEILIDH LTD,1,0,0,0,2,1,0.0,,2025-12-02,Acheilidh Wind Farm
+CROSSDYKES WF LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Crossdykes
+GF THORNTON ENERGY LTD,1,0,0,0,2,2,0.0,,2025-12-02,GF Thornton Energy BESS
+IGP SOLAR 16 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Ironbridge
+HILL OF TOWIE LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Hill of Towie/Drummuir
+BARROW OFFSHORE WIND LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Barrow Offshore Wind Farm
+ADV 004 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Norrington Gate
+VICARAGE DROVE BESS LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Vicarage Drove BESS Limited
+LIME DOWN SOLAR PARK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Melksham
+POWERSITE LTD,1,0,0,0,2,2,0.0,,2025-12-02,Powersite @ Drakelow
+Eccles Grid Stability Limited,1,0,0,0,2,2,0.0,,2025-12-02,AMP Eccles BESS
+AGR RENEWABLES LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Wymondley BESS Limited
+GALILEO 16 LIMITED,1,0,0,1,2,1,0.0,,2026-04-21,GALILEO 16
+Field Devco Ltd,1,0,0,0,2,1,0.0,,2025-12-02,GIFFORDLAND 200MW FIELD BESS
+O&G Solar (SPV 57) Limited,1,0,0,0,2,2,0.0,,2025-12-02,Thornton PV & BESS Sub
+BUCHAN OFFSHORE WIND LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Buchan 01 Offshore Wind Farm
+IPC GRID CONNECTION LIMITED,1,0,0,1,2,2,0.0,,2026-06-23,IPC Grid Tremorfa
+MORECAMBE WIND LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,West of Duddon Sands Offshore Wind Farm
+STATKRAFT HYDROGEN UK HOLDING LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Hunterston Hydrogen
+COTTOM TO RYHALL ENERGY LIMITED,1,0,0,1,2,1,0.0,,2026-05-05,NatPower Allington Green Energy Park
+SPECTRUMRESERVE LTD,1,0,0,0,2,2,0.0,,2025-12-02,Kincardine Battery Storage Facility
+BUTLERS WOOD NG LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Butlers Wood Green Energy Centre
+ASSEL VALLEY WIND ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Assel Valley Wind Farm
+COILLE BEITH WIND FARM LIMITED,1,0,0,1,2,1,0.0,,2026-06-09,Coille Beith Wind Farm
+GLENCHAMBER WIND ENERGY LIMITED,1,0,0,0,3,3,0.0,,2025-12-02,Glenchamber Wind Farm
+MGT TEESSIDE LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Tees Renewable Energy Plant
+BEAW FIELD SHETLAND LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Beaw Field Wind Farm
+RUFUSIA LTD,1,0,0,0,2,2,0.0,,2025-12-02,Mossmorran Storage BESS
+BUTE HYDROGEN PROJECT 5 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Bute Hydrogen Project 5
+Statkraft Windco 1 Limited,1,0,0,1,2,2,0.0,,2026-04-28,Achrugan Wind Farm
+BLARGHOUR WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Blarghour Wind
+PETERHEAD FLEXPOWER LTD,1,0,0,1,2,2,0.0,,2026-08-04,Peterhead Battery
+FOEL FACH WIND FARM LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Foel Fach Wind Farm
+CONRAD (CHATTERLEY) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Chatterley
+Q-Energy Sustainable Investments Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Kingsnorth Power Station
+SSE SOUTHERY SOLAR LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Southery
+ONE EARTH SOLAR FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,One Earth Solar Farm
+SALAMANDER WIND PROJECT COMPANY LIMITED,1,0,0,0,3,3,0.0,,2025-12-02,Salamander Offshore Wind Farm
+BROCKLOCH RIG WINDFARM LIMITED,1,0,0,0,2,3,0.0,,2025-12-02,Windy Standard II (Brockloch Rig) Wind Farm
+FLEXIBLEGRIDPOWER2 LTD,1,0,0,0,2,2,0.0,,2025-12-02,Hunterston Battery Storage Facility
+IGP SOLAR 17 LIMITED,1,0,0,1,2,2,0.0,,2026-06-23,Rugeley
+GLENS OF FOUDLAND WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Glens of Foudland Wind (SRO)
+BEINNEUN 2 LIMITED,1,0,0,1,2,1,0.0,,2026-05-05,Beinneun 2 Windfarm
+SHREWSBURY ENERGY LTD,1,0,0,1,2,1,0.0,,2026-06-16,Shrewsbury Energy
+NECTON GREEN ENERGY CENTRE LTD,1,0,0,1,2,2,0.0,,2026-06-30,Bradenham - Thetford (Necton) GEC (Ethos Green)
+RWE COGEN UK (HYTHE) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Lynes Common
+Cwmni Egino,1,0,0,1,2,2,0.0,,2026-05-05,Trawsfynydd B Cwmni Egino
+Bute Hydrogen Project 6 Limited,1,0,0,0,2,2,0.0,,2025-12-02,Bute Hydrogen Project 6
+GPC 678 LTD,1,0,0,0,2,1,0.0,,2025-12-02,Gilbertfield Farm BESS
+Broadshore Offshore Wind Farm Limited,1,0,0,0,2,1,0.0,,2025-12-02,Broadshore Offshore Wind Farm
+Shotwick Land Limited,1,0,0,1,2,2,0.0,,2026-06-16,Shotwick BESS
+NP SPV 27 Limited,1,0,0,0,2,1,0.0,,2025-12-02,NatPower Teesside Green Energy Park
+BLOXWICH ENERGY STORAGE LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Bloxwich
+MOEL CHWA ENERGY PARK LIMITED,1,0,0,0,3,3,0.0,,2025-12-02,Mwdwl Eithin Energy Park
+ENSO GREEN HOLDINGS B LIMITED,1,0,0,1,2,2,0.0,,2025-12-13,Axminster - New Connection
+DRAKELOW GREEN ENERGY LIMITED,1,0,0,0,1,1,0.0,,2025-12-02,Drakelow Green Energy Centre
+GPC 1169 Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Bankhead 25MW BESS
+Broadclyst Energy Storage Limited,1,0,0,0,2,1,0.0,,2025-12-02,Exeter BESS and PV (Post-Interactivity Revised Offer)
+MORAY OFFSHORE WINDFARM (WEST) LIMITED,1,0,0,0,2,3,0.0,,2025-12-02,Moray West Offshore Windfarm
+Isenau Energy Storage Resources Eight Limited,1,0,0,1,2,2,0.0,,2026-11-17,Isenau Eight
+Light Valley Solar Limited,1,0,0,0,2,1,0.0,,2025-12-02,Monk Fryston
+SLATE ISLAND DEVELOPMENTS LIMITED,1,0,0,1,2,1,0.0,,2026-08-11,AGS Inverclyde BESS
+Little Harrowden 10 Renewables Limited,1,0,0,1,2,2,0.0,,2026-11-17,Little Harrowden
+SOUTH GRANTHAM ENERGY CENTRE LIMITED,1,0,0,1,2,1,0.0,,2026-09-01,Grantham Solar Farm - RSL
+STATKRAFT ENERGY LTD.,1,0,0,0,2,2,0.0,,2025-12-02,Cwm Rheidol
+ENERGYFARM UK CORNHARROW LLP,1,0,0,0,2,2,0.0,,2025-12-02,Cornharrow Wind Farm
+NOVENTUM POWER SOLAR 1 LIMITED,1,0,0,1,2,2,0.0,,2026-05-05,Noventum Market Harborough
+CUMBERHEAD WIND ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Cumberhead
+BERKSWELL ENERGY PARK LIMITED,1,0,0,1,2,2,0.0,,2026-11-03,Berkswell BESS
+Corio Generation Limited,1,0,0,1,2,2,0.0,,2026-11-17,Gallos
+SPV GPC 3 Ltd,1,0,0,0,2,1,0.0,,2025-12-02,Motherwell 400MW BESS (Formerly Castlehill BESS)
+PRIESTGILL WIND FARM LIMITED,1,0,0,1,2,2,0.0,,2026-06-23,Priestgill Wind Farm
+EPR THETFORD LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Thetford
+BOLNEY GREEN LIMITED,1,0,0,1,2,3,0.0,,2025-12-13,Bolney (tertiary)
+LOW CARBON SOLAR PARK 35 LIMITED,1,0,0,0,1,2,0.0,,2025-12-02,Somerset Energy Park
+RPC ELMYA CARNATION TOWCASTER LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Elmya Towcester BESS
+Beacon Solar Limited,1,0,0,1,2,1,0.0,,2026-04-14,The Beacon
+FORSA ENERGY GAS HOLDINGS LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Forsa Energy Denny BESS
+CONNECTID 2 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Yaxley
+OSSPV001 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Hutton Battery Storage
+REWE 11 Limited,1,0,0,1,2,2,0.0,,2026-04-21,Rhigos BESS
+REG Power Developments Limited,1,0,0,0,2,1,0.0,,2025-12-02,Mosspark Energy Park
+Apatura Project 29 Ltd,1,0,0,0,2,1,0.0,,2025-12-02,Auldhouse 200MW BESS
+SAMBAR POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,St Dennis Hendra
+TEINDLAND WIND FARM LIMITED,1,0,0,1,2,2,0.0,,2026-11-10,Teindland Wind Farm
+ENERGYFARM ALLT DOMHAIN LTD,1,0,0,1,2,1,0.0,,2026-06-30,Allt Domhain Wind Farm
+ALCEMI STORAGE DEVELOPMENTS LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Alcemi Score Battery Energy Storage Facility
+WHITETOWER ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Fort Dunlop
+ECOTRICITY GENERATION LIMITED,1,0,0,0,1,2,0.0,,2025-12-02,Heckington Fen Solar Park
+ABEREDW ENERGY PARK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Builth Wells
+EEB68 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Chapelcross Solar PV and Storage
+COUPAR LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Coupar Angus Battery
+ELMYA RPC UK REDNAL LIMITED,1,0,0,1,2,2,0.0,,2026-03-24,ELMYA REDNAL
+FECKENHAM GREEN NG LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Feckenham Green Energy Centre
+OnPath Energy Limited (MIDDLE MUIR WIND FARM) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Middle Muir Wind Farm
+South Plean Storage Facility Limited,1,0,0,1,2,1,0.0,,2025-12-13,Gartclash Farm BESS
+Trent BESS III LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Greta III
+EPR GLANFORD LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Glanford
+Forsinain Forest Wind Farm Limited,1,0,0,1,2,1,0.0,,2026-04-14,Forsinain Wind Farm
+BEACON FEN ENERGY PARK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Bicker Fenn Energy Park
+Bodelwyddan Solar & Energy Storage Limited,1,0,0,0,2,1,0.0,,2025-12-02,Bodelwyddan BESS and PV
+FIVE ESTUARIES OFFSHORE WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Five Estuaries Offshore Wind Farm
+Trent BESS I Limited,1,0,0,1,2,2,0.0,,2025-12-13,Project Number 8
+DOUGLAS WEST WIND FARM LTD,1,0,0,0,2,2,0.0,,2025-12-02,Douglas West
+CBB SPV LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Creyke Beck Battery 2
+Harmony MS Limited,1,0,0,0,2,1,0.0,,2025-12-02,Middleshaw BESS
+SSE STAYTHORPE POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Staythorpe (BESS and PV)
+Eclipse Power Networks Limited,1,0,0,0,2,1,0.0,,2025-12-02,Lapwing Fen II
+ELMYA RPC UK BRAYBROOKE LIMITED,1,0,0,1,2,2,0.0,,2026-06-23,Elmya Braybrooke BESS
+HEIT PW LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Pillswood BESS Phase 1
+Waun Hesgog Energy Park Limited,1,0,0,0,2,2,0.0,,2025-12-02,Moel y Llyn
+TINZ PROGRAMME 1 PROJECTCO 3 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Beatrice Sync Comp
+SEABANK POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Seabank
+RIVER NENE POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Peterborough
+SUNDON GREEN LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Sundon
+Y BRYN WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Y Bryn Wind Farm
+Flemyland Battery Storage Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Flemyland Battery Storage
+KENNOXHEAD WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Kennoxhead Wind Farm Extension
+BRAIDFIELD BATTERY STORAGE LIMITED,1,0,0,1,2,2,0.0,,2026-04-21,Braidfield Battery Storage
+GPC 700 Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Auchentiber Farm
+Braston New Energy Limited,1,0,0,0,2,1,0.0,,2025-12-02,Ayr Farm
+NOVENTUM POWER SOLAR 13 LIMITED,1,0,0,1,2,2,0.0,,2026-04-28,Noventum- Bridgwater
+PENWORTHAM GREEN ENERGY LIMITED,1,0,0,1,3,4,0.0,,2025-12-18,Penwortham Green Energy Centre
+PEAK GEN POWER 6 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Peak Gen Barry
+Banks Renewables (Lethans East Wind Farm) Limited,1,0,0,0,2,2,0.0,,2025-12-02,Lethans Wind Farm Extension
+CRYSTAL RIG IV LIMITED,1,0,0,2,2,2,0.0,,2026-07-14,Crystal Rig IV Wind Farm
+SolarSeven Ltd,1,0,0,0,2,1,0.0,,2025-12-02,PVDP Woodbridge
+ORSTED BURBO (UK) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Burbo Bank Offshore Wind Farm
+HARESHAW RIG WF LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Hareshaw Rig Wind Farm
+EPL NEWCO6 LIMITED,1,0,0,1,2,2,0.0,,2026-09-22,Wakeleys BESS
+FIDDES BATTERY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Fiddes Battery Storage
+M2 Energy Storage Limited,1,0,0,1,2,2,0.0,,2026-06-23,Riccarton
+Tarland Limited,1,0,0,1,2,2,0.0,,2026-11-10,Tarland Battery Storage System
+MARKET HARBOROUGH GREEN ENERGY CENTRE LTD,1,0,0,1,2,2,0.0,,2026-08-25,Market Harborough GEC (Ethos Green)
+Black Knowe Energy Limited,1,0,0,1,2,1,0.0,,2026-11-10,Sundhope Wind Farm
+West Haddon 10 Renewables Limited,1,0,0,1,2,2,0.0,,2026-05-12,West Haddon
+O&G Solar (SPV 38) Limited,1,0,0,0,2,2,0.0,,2025-12-02,Burwell BESS
+LONDON ARRAY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,London Array Offshore Wind Farm
+BORELAND ENERGY LTD,1,0,0,1,2,1,0.0,,2026-11-26,Boreland BESS
+ELMYA ENERGY UK 1 LIMITED,1,0,0,1,3,4,0.0,,2026-11-17,Elmya Dunbar BESS
+NANT CEIMENT ENERGY PARK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Nant Ceiment Energy Park
+NP SPV34 LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,NatPower Hartlepool Green Energy Park
+Energi Generation 6 Ltd,1,0,0,1,2,2,0.0,,2026-05-05,Eskrigg End BESS
+REG KNOCKODHAR LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Knockodhar Wind Farm
+VIRIDISIA LTD,1,0,0,1,2,2,0.0,,2026-07-07,Dalmarnock Storage BESS
+Don Cossack Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Don Cossack
+KISTOS ENERGY STORAGE LTD,1,0,0,0,2,2,0.0,,2025-12-02,StrataStore - Cheshire Energy Storage Facility
+TBC 003 LIMITED,1,0,0,1,2,2,0.0,,2026-03-24,Kelloe Mains
+NEART NA GAOITHE OFFSHORE WIND LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Neart Na Gaoithe Offshore Wind Farm
+HYWIND (SCOTLAND) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Hywind Wind Farm
+ENERGYFARM UK FELL LLP,1,0,0,0,2,2,0.0,,2025-12-02,Fell Wind Farm
+Harmony FM Limited,1,0,0,0,2,2,0.0,,2025-12-02,Farnham BESS
+AEUK WIND PROJECT II LTD,1,0,0,1,2,1,0.0,,2026-11-17,Glenmore
+AIKENGALL II COMMUNITY WIND COMPANY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Aikengall II Windfarm
+Drax Cruachan Expansion Limited,1,0,0,0,2,2,0.0,,2025-12-02,Cruachan Expansion
+VIKING ENERGY WIND FARM LLP,1,0,0,0,2,2,0.0,,2025-12-02,Viking Wind Farm
+CONRAD (TORQUAY) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Conrad (Torquay) Limited
+HARMONY HB LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Holes Bay
+ENERGYFARM UK CRAIGINMODDIE LLP,1,0,0,1,2,2,0.0,,2026-04-14,Craiginmoddie Wind Farm
+BUTE HYDROGEN PROJECT 4 LIMITED,1,0,0,0,1,2,0.0,,2025-12-02,Bute Hydrogen Project 4
+A'CHRUACH WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,A'Chruach Wind Farm
+GLENMUCKLOCH RENEWABLE ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Glenmuckloch Wind Farm
+CSE45 LIMITED,1,0,0,1,2,2,0.0,,2026-06-23,Bolney BESS
+ENERGYFARM UK GLENSHIMMEROCH LLP,1,0,0,0,2,2,0.0,,2025-12-02,Glenshimmeroch Windfarm
+ANGLO ENERGY STORAGE LTD,1,0,0,1,2,2,0.0,,2026-10-13,Penn Battery Storage
+Drummarnock Wind Farm Limited,1,0,0,0,2,2,0.0,,2025-12-02,Drummarnock Wind Farm
+SANQUHAR COMMUNITY WIND COMPANY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Sanquhar Wind Farm
+MUIR MHÒR OFFSHORE WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Muir Mhor Offshore Wind Farm
+S4N SPITTAL LTD,1,0,0,0,2,1,0.0,,2025-12-02,Balvedavist 162 Battery Storage
+Bushbury 10 Renewables Limited,1,0,0,1,2,2,0.0,,2026-05-12,Bushbury
+KILBRAUR WIND ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Kilbraur Wind Farm
+DOWNIEBRAE BESS LTD,1,0,0,1,2,2,0.0,,2026-06-23,Downiebrae BESS
+LOCH LIATH WIND FARM LIMITED,1,0,0,1,2,2,0.0,,2026-10-27,Loch Liath Wind Farm
+CONNECTID 3 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Scarning
+COGLE MOSS RENEWABLES LLP,1,0,0,1,2,2,0.0,,2026-07-07,Cogle Moss Wind Farm
+GPC Project 11 Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Clonmacate Farm BESS
+CONRAD (MIDDLEWICH) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Middlewich BEGA
+ABERARDER WIND FARM LLP,1,0,0,0,2,2,0.0,,2025-12-02,Aberarder Wind Farm
+EDP RENEWABLES UK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Harrington Franklin Limited
+ESB (HARKER) LTD,1,0,0,0,2,1,0.0,,2025-12-02,ESB Harker BESS
+NATIVE RIVER LTD,1,0,0,0,2,2,0.0,,2025-12-02,Native River (Capenhurst)
+EPL NEWCO8 LIMITED,1,0,0,1,2,2,0.0,,2026-03-31,EPL Somerset
+EPL NEWCO5 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Moreton Estate
+Morgan Offshore Wind Limited,1,0,0,0,2,2,0.0,,2025-12-02,Morgan Offshore Wind Farm
+NP SPV 43 Limited,1,0,0,0,2,1,0.0,,2025-12-02,NatPower Oswestry Green Energy Park
+SAVE OUR PLANET ENERGY LIMITED,1,0,0,1,2,1,0.0,,2026-04-14,SAVE OUR PLANET
+NAVENBY GREEN ENERGY CENTRE LTD,1,0,0,1,2,2,0.0,,2026-06-23,Navenby GEC (Ethos Green)
+HD888CAP LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Capenhurst Tertiary Connection
+WINDY RIG WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Windy Rig Wind Farm
+Orddu Energy Park Limited,1,0,0,0,2,2,0.0,,2025-12-02,Orddu Energy Park
+NOVENTUM POWER SOLAR 7 LIMITED,1,0,0,1,2,2,0.0,,2026-03-31,Noventum - Biggleswade
+Tolkien Solar Farm Limited,1,0,0,1,2,2,0.0,,2025-12-13,Tolkien Solar Farm
+BUNTINGTON GREEN ENERGY CENTRE LTD,1,0,0,0,2,2,0.0,,2025-12-02,Buntington GEC (Ethos Green)
+SOUTH KYLE WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,South Kyle Wind Farm
+Vale of Leven Wind Farm Limited,1,0,0,1,2,1,0.0,,2026-04-28,Vale of Leven Wind Farm
+DOGGERBANK OFFSHORE WIND FARM PROJECT 1 PROJCO LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Dogger Bank Project A
+Ouse Energy Limited,1,0,0,0,2,2,0.0,,2025-12-02,Ouse Energy Storage
+ENERGYFARM UK MEALL DEARG LTD,1,0,0,0,2,1,0.0,,2025-12-02,Meall Dearg
+Apatura Project 23 Ltd,1,0,0,0,2,1,0.0,,2025-12-02,Craigneuk 250MW BESS
+Akku Tealing Limited,1,0,0,1,2,2,0.0,,2026-10-13,Akku Tealing Battery Storage
+TRITON KNOLL OFFSHORE WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Triton Knoll Offshore Wind Farm
+NOVENTUM POWER SOLAR 4 LIMITED,1,0,0,1,2,2,0.0,,2026-10-27,Noventum Navenby
+CARLTON POWER DEVELOPMENTS NO. 8 LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Trafford 2 BESS
+HARE CRAIG WINDFARM LLP,1,0,0,0,2,1,0.0,,2025-12-02,Hare Craig Wind Farm
+HARMONY CF LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Chapel Farm Battery Storage Project
+CITIGEN (LONDON) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Beech Street/City Road
+GALILEO 08 LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,GALILEO 08 LIMITED
+Llyn Lort Energy Park Limited,1,0,0,0,2,2,0.0,,2025-12-02,Dolyfardyn
+GLENMUCKLOCH PUMPED STORAGE HYDRO LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Glenmuckloch Pumped Storage
+KXP IMMINGHAM LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,KXP Immingham
+Ardonald Renewables Limited,1,0,0,0,2,2,0.0,,2025-12-02,Ardonald Wind Farm
+Banks Renewables (Bodinglee Wind Farm) Limited,1,0,0,0,2,2,0.0,,2025-12-02,Bodinglee Wind Farm
+ENERGYCOG LTD,1,0,0,1,2,1,0.0,,2026-10-27,Feckenham 100MW BESS
+ENERGYFARM DIVOT HILL LTD,1,0,0,0,2,2,0.0,,2025-12-02,Divot Hill Wind Farm
+HAGSHAW REPOWERING 2 LTD,1,0,0,0,2,2,0.0,,2025-12-02,Hagshaw Wind Farm Repowering 2
+West Weybridge 10 Renewables Limited,1,0,0,1,2,2,0.0,,2026-04-28,West Weybridge
+Leighton Buzzard 10 Renewables Limited,1,0,0,1,2,2,0.0,,2026-04-21,Leighton Buzzard
+GRANGEMOUTH CHP LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Grangemouth CHP
+REWE 4 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,BESS Harker
+CORBY POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Corby
+AFTON WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Afton Wind Farm
+LIGHTSOURCE SPV 192 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Plas Power Estate North Tertiary
+GPC 1137 Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Glasgow Road 40MW BESS
+CSE34 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Little Horsted
+Weaver Island BESS Ltd,1,0,0,1,2,1,0.0,,2026-06-16,Weaver Island 150MW BESS
+FLEET GREEN LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Fleet EGH (Tertiary)
+TEVIOT WF LIMITED,1,0,0,1,2,2,0.0,,2026-08-11,Teviot Wind Farm
+BRAMFORD 2 GREEN ENERGY CENTRE LTD,1,0,0,0,2,2,0.0,,2025-12-02,Bramford 2 GEC (Ethos Green)
+HAWKERS HILL ENERGY PARK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Hawkers Hill Energy Park
+LUMINOUS ENERGY GROUP LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Hurst BESS
+The Farm Energy Company Limited,1,0,0,0,1,1,0.0,,2025-12-02,Project Invicta
+ONE PLANET DEVELOPMENTS LIMITED,1,0,0,1,2,2,0.0,,2026-06-16,Keadby
+ENSO GREEN HOLDINGS I LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Thorpe Marsh 1 (Tertiary)
+Conrad (Blackpool) Limited,1,0,0,0,2,2,0.0,,2025-12-02,Blackpool BESS
+ADTEK LIMITED,1,0,0,1,2,1,0.0,,2026-07-07,Achanalt Battery Storage
+REWE 5 LIMITED,1,0,0,1,2,2,0.0,,2026-06-02,BESS North Farm
+LDV HARBURNHEAD LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Harburnhead Wind Farm
+BLAENCOTHI ENERGY PARK LIMITED,1,0,0,1,2,2,0.0,,2026-09-22,BlaenCothi Energy Park
+BLUEFIELD RENEWABLE DEVELOPMENTS LIMITED,1,0,0,1,2,2,0.0,,2026-10-27,BF88 Oakley
+PEN Y CYMOEDD WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Pen Y Cymoedd Wind Farm
+North Lanrigg Battery Storage Ltd,1,0,0,0,2,2,0.0,,2025-12-02,North Lanrigg Battery Storage
+BUTE HYDROGEN PROJECT 3 LIMITED,1,0,0,0,1,2,0.0,,2025-12-02,Bute Hydrogen Project 3
+GRIDMOVE LTD,1,0,0,1,2,2,0.0,,2026-04-28,Indian Queens
+TBC 004 LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Sutton Courtenay
+GRAYSIDE WF LTD,1,0,0,1,2,1,0.0,,2026-05-05,Grayside Wind Farm
+DUNMAGLASS WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Dunmaglass Wind Farm
+FLAVUSIA LTD,1,0,0,0,2,2,0.0,,2025-12-02,Gresham House Kincardine BESS
+Biggleswade 10 Renewables Limited,1,0,0,1,2,2,0.0,,2026-06-30,Biggleswade
+ELMYA RPC UK HUNTERSTON LIMITED,1,0,0,1,3,4,0.0,,2026-11-17,Elmya Hunterston
+Twyn Hywel Energy Park Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Twyn Hywel Cillfynydd
+FRV Tyler Hill BESS 1 Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Tyler Hill Ansty
+ACKRON WIND FARM LTD,1,0,0,0,2,3,0.0,,2026-08-04,Ackron Wind Farm
+KEGWORTH 10 RENEWABLES LTD,1,0,0,0,2,2,0.0,,2025-12-02,Ratcliffe on Soar Farm
+RWE MARKINCH LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Markinch (Rothes) Biomass CHP Plant
+ELMYA ENERGY UK 13 LIMITED,1,0,0,1,3,3,0.0,,2026-11-17,Elmya Ryston BESS & PV
+Rosefield Energyfarm Limited,1,0,0,0,2,2,0.0,,2025-12-02,Rosefield
+HARMONY BW LTD,1,0,0,0,2,1,0.0,,2025-12-02,Biggleswade BESS
+CORRIEGARTH 2 WIND FARM LIMITED,1,0,0,1,2,2,0.0,,2026-11-10,Corriegarth  2 Wind Farm
+SEVERN POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Severn Power
+REWE 6 LIMITED,1,0,0,3,2,2,0.0,,2026-07-21,Kingfisher Farm
+RYE HOUSE 10 RENEWABLES LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Rye House
+BURWELL GREEN ENERGY CENTRE LTD,1,0,0,1,2,2,0.0,,2025-12-18,Burwell GEC (Ethos Green)
+SSE BATTERY MONK FRYSTON LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Monk Fryston SSE
+Galileo 21 Limited,1,0,0,1,2,1,0.0,,2026-11-03,Colmealie Wind - Solar - BESS Farm
+WHITELAW BRAE WINDFARM LIMITED,1,0,0,1,2,2,0.0,,2026-06-23,Whitelaw Brae Windfarm
+Wind 2 Project 3 Limited,1,0,0,0,2,1,0.0,,2025-12-02,Calon y Gwynt
+SINCLAIR OFFSHORE WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Sinclair Offshore Wind Farm
+APPLEFORD 2 RENEWABLES LTD,1,0,0,1,2,2,0.0,,2026-11-17,Didcot Farm
+DENGIE MARSHES WIND FARM LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Middlewick Wind
+MARCHWOOD POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Marchwood
+Alcemi Storage Developments 23 Ltd,1,0,0,1,2,2,0.0,,2025-12-22,Alcemi  Ridham Docks BESF
+BLUE PLANET SOLAR LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,BLUE PLANET SOLAR
+ISLAND GREEN POWER UK LIMITED,1,0,0,1,2,2,0.0,,2025-12-13,Branxton PV & BESS Station
+Harmony HM Ltd,1,0,0,0,1,1,0.0,,2025-12-02,High Mathernock Battery Storage
+GORDONSTOWN HILL WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Gordonstown Hill Wind Farm
+SIMEC USKMOUTH POWER LIMITED,1,0,0,0,1,2,0.0,,2025-12-02,SAE Usk 1
+S & C ENERGY LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Cellarhead Green Energy Centre
+Braintree 10 Renewables Limited,1,0,0,1,2,2,0.0,,2026-09-22,Braintree
+GALILEO 13 LIMITED,1,0,0,1,2,2,0.0,,2025-12-13,Sleat Hybrid
+O&G Solar (SPV 39) Limited,1,0,0,0,2,2,0.0,,2025-12-02,Elland BESS
+Seagreen Wind Energy Limited,1,0,0,0,2,4,0.0,,2025-12-02,Seagreen 1 Offshore Wind Farm
+GLEN EARRACH ENERGY LIMITED,1,0,0,1,2,1,0.0,,2026-11-17,Glen Earrach PSH
+ENECO MOY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Moy Wind Farm
+SolarTen Ltd,1,0,0,1,2,1,0.0,,2026-11-26,Welbeck-Newark Solar Farm - PVDP
+STORY FUTURE ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,NEL Story
+SOLAR 2 LIMITED,1,0,0,1,2,2,0.0,,2026-06-16,Acton Reynald
+Carrog Storage Facility Limited,1,0,0,0,2,2,0.0,,2025-12-02,BOOM Power Llanbabo Generation
+GPC Project 13 Ltd,1,0,0,0,2,1,0.0,,2025-12-02,West Caulder 250MW BESS
+Doggerbank Offshore Wind Farm Project 4 Projco Limited,1,0,0,0,2,1,0.0,,2025-12-02,Dogger Bank D Offshore Wind Farm
+BANC DU ENERGY PARK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Blaen y Glyn
+EARL SHILTON ENERGY PARK LIMITED,1,0,0,1,2,2,0.0,,2026-03-31,Enderby BESS
+IG RENEWABLES SPV 1 LTD,1,0,0,1,2,2,0.0,,2026-04-14,Butlers Energy Project
+Noventum Power Solar 9 Limited,1,0,0,1,2,2,0.0,,2026-04-14,Blanket’s Farm
+ELAWAN ENERGY UK LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Chirton Grange
+THURSO GRID SERVICES LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Thurso South Synchronous Compensation
+BUSHBURY GREEN NG LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Bushbury Green Energy Centre
+INDIAN QUEENS POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Indian Queens
+Tollgate Energy Storage Limited,1,0,0,0,2,2,0.0,,2025-12-02,Tollgate 49.5MW BESS
+DAINES ENERGY PARK LIMITED,1,0,0,1,2,2,0.0,,2026-03-24,Daines BESS
+RPC ELMYA CARNATION FOXDALE LIMITED,1,0,0,1,3,3,0.0,,2026-11-17,Elmya Foxdale BESS
+GLOUCESTER ENERGY PARK LIMITED,1,0,0,1,2,2,0.0,,2026-04-14,Walham PV & BESS Sub
+ENERGYFARM ROWAN LLP,1,0,0,0,2,2,0.0,,2025-12-02,Rowan Wind Energyfarm
+UISENIS POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Muaitheabhal Wind Farm
+FLINTON ROAD SOLAR LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Flinton Road
+HIRWAUN POWER LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Hirwaun Power Station
+ENSO GREEN HOLDINGS P  LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Berkswell (Tertiary)
+WP Grid Storage 3 Limited,1,0,0,1,2,2,0.0,,2026-06-02,Thurso South BESS
+ELMYA RPC UK MELBOURNE LIMITED,1,0,0,2,3,2,0.0,,2026-10-20,Elmya Melbourne BESS
+SSE COTTERED SOLAR LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Cottered
+BEINNEUN WIND FARM LTD,1,0,0,0,2,2,0.0,,2025-12-02,Beinneun Wind Farm
+LAN FAWR ENERGY PARK LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Lan Fawr Energy Park
+TWINSHIELS WIND FARM LTD,1,0,0,0,2,2,0.0,,2025-12-02,Twinshiels (Tullo 2) Wind Farm
+ARL O09 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Clayhill Farm
+Dragon Green 2 Renewables Ltd,1,0,0,1,2,2,0.0,,2026-04-28,Bolney Farm
+ARBROATH LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Arbroath Battery Substation
+SPITTAL BATTERY STORAGE LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,SPITTAL
+Ninfield BESS Ltd,1,0,0,0,2,1,0.0,,2025-12-02,Henley Downs Farm BESS
+CRAKAIG WIND ENERGY HUB LIMITED,1,0,0,1,2,1,0.0,,2026-07-07,Crakaig Wind Energy Hub
+SolarNine Ltd,1,0,0,1,2,1,0.0,,2026-11-17,Cottered - PVDP
+CLEAN AIR RENEWABLES LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,CREYKE BECK
+NURSLING ENERGY TWO LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Nursling Tertiary
+IGP SOLAR 22 LIMITED,1,0,0,1,2,2,0.0,,2026-05-19,Learney BESS
+MORAY OFFSHORE WINDFARM (EAST) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Moray East Offshore Wind Farm
+Swansea Grid Solutions Limited,1,0,0,0,2,2,0.0,,2025-12-02,Swansea Greener Grid Park - Connection 2
+CARE POWER (BARNSLEY) LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Hunningley Stairfoot BESS
+Sandbrook Capital BES Ltd,1,0,0,1,2,2,0.0,,2026-06-09,Amersham Substation
+WYSEBYHILL ENERGY FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Wyseby Hill Energy Farm
+ENERGYFARM UK GLENVERNOCH LTD,1,0,0,0,2,1,0.0,,2025-12-02,Glenvernoch
+BOWDUN OFFSHORE WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Bowdun (ex Cluaran Deas Ear) Offshore Wind Farm
+EP LANGAGE LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Langage
+GLENROTHES BESS LTD,1,0,0,1,2,2,0.0,,2026-06-30,Glenrothes BESS
+CHIRMORIE WIND FARM LIMITED,1,0,0,0,4,4,0.0,,2026-08-04,Chirmorie Wind Farm
+BRAES OF DOUNE WIND FARM (SCOTLAND) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Braes of Doune
+BNRG LANGMEAD LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Lime Tree Energy Park
+NOVENTUM POWER SOLAR 14 LIMITED,1,0,0,1,2,2,0.0,,2026-03-31,Noventum - Stocksbridge
+ELMYA RPC UK MORNINGSIDE LIMITED,1,0,0,1,3,4,0.0,,2026-11-17,Elmya Morningside BESS & PV
+AUCHROBERT WIND ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Auchrobert Wind Farm
+DORENELL WINDFARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Dorenell Windfarm
+SWEET BRIAR 2 ENERGY PARK LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Sweet Briar Energy Park
+GF Sellindge Energy Ltd,1,0,0,1,2,1,0.0,,2026-05-05,GF SELLINDGE BESS
+BRAMLEY 7 RENEWABLES LTD,1,0,0,1,2,2,0.0,,2026-04-14,Bramley Farm 2
+BEATRICE OFFSHORE WINDFARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Beatrice Wind Farm
+MINNYGAP ENERGY LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Minnygap
+NP SPV31 Limited,1,0,0,0,2,1,0.0,,2025-12-02,NatPower Gwyddelwern Green Energy Park
+Harmony SH Limited,1,0,0,1,2,1,0.0,,2026-05-05,Saltholme BESS
+GREENGAIRS EAST WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Greengairs East Wind Farm
+ABBEY PROPERTIES CAMBRIDGESHIRE LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Warley Battery Energy Storage
+HILL STREET SHELFCO 1 LIMITED,1,0,0,1,2,2,0.0,,2026-10-27,Hill Street Solar PV/BESS Station
+NP SPV30 LIMITED,1,0,0,1,2,1,0.0,,2026-03-03,NatPower Llanteg Green Energy Park
+WYLFA GREEN LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Wylfa Substation
+SIRIUSECODEV (GASTARD) LTD,1,0,0,1,3,4,0.0,,2026-11-17,Gastard BESS
+Oliver Forest Wind Farm Limited,1,0,0,1,2,2,0.0,,2026-06-09,Olivers Forest Wind Farm
+Isenau Energy Storage Resources Five Limited,1,0,0,0,2,3,0.0,,2025-12-13,Isenau Five
+Harmony CS Ltd,1,0,0,0,2,2,0.0,,2025-12-02,CONTEGO  Battery Storage Project
+CONRAD (BASINGSTOKE) LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Conrad (Basingstoke) Limited
+EastCoastGridServices Ltd,1,0,0,0,2,2,0.0,,2025-12-02,Branxton Energy Storage Facility
+FALLAGO RIG WINDFARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Fallago Rig Wind Farm
+ENSO GREEN HOLDINGS SS LIMITED,1,0,0,1,2,1,0.0,,2026-06-23,Willington East 2 (Tertiary)
+Scot Stability Limited,1,0,0,0,1,1,0.0,,2025-12-02,Ayr Flexpower
+Cerulisia Ltd,1,0,0,1,2,1,0.0,,2026-06-23,50MW BESS Connagill
+HD777FRY LTD,1,0,0,0,2,2,0.0,,2025-12-02,Monk Fryston Tertiary Connection
+PEAK GEN POWER 18 LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Peak Gen Havant
+ROTHIENORMAN GRID SERVICES LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Rothienorman Sync Comp
+HAZEL SOLAR LTD,1,0,0,0,2,1,0.0,,2025-12-02,Hazel Solar
+OVERTON NG LIMITED,1,0,0,0,2,1,0.0,,2025-12-02,Overton Green Energy Centre
+IGP ENERGY STORAGE 4 LIMITED,1,0,0,1,2,2,0.0,,2025-12-13,Coldstream BESS
+GRIFFIN WIND FARM LIMITED,1,0,0,0,2,2,0.0,,2025-12-02,Griffin Wind Farm
+IRON ACTON GREEN LIMITED,1,0,0,1,0,1,0.0,,2026-10-06,Iron Acton
+ENSO Green Holdings V Limited,1,0,0,0,0,1,0.0,,2025-08-12,Drakelow
+,1,0,0,0,0,1,0.0,,2025-08-12,Hunterston Energy Storage Facility
+C.GEN KILLINGHOLME LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,North Killingholme Power Project
+ELSTREE GREEN LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Elstree (tertiary)
+IGP SOLAR 20 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Exeter BESS and PV (Post-Interactivity Revised Offer)
+Zenobe Eccles Limited,1,0,0,0,0,1,0.0,,2025-08-12,Zenobe Eccles Battery Storage
+C A Ramsay Partnership,1,0,0,0,0,1,0.0,,2025-08-12,Pittlesheugh Farm
+NP SPV 21 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Natpower Upsall Green Energy Park
+TBC PARTNERS LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Sutton Courtenay
+Grupotec Renewables Limited,1,0,0,0,0,1,0.0,,2025-08-12,Outh Muir Energy Park
+PD503HAN LTD,1,0,0,0,0,1,0.0,,2025-08-12,Southfields
+SOFIA OFFSHORE WIND FARM LIMITED,1,0,0,0,1,2,0.0,,2025-12-02,Sofia Offshore Wind Farm
+O&G Solar (SPV 49) Limited,1,0,0,0,0,1,0.0,,2025-08-12,Ratcliffe-On-Soar PV & BESS
+HD381GRE Limited,1,0,0,0,0,1,0.0,,2025-08-12,Dog Trap Lane
+UK MAINSTREAM RENEWABLE POWER LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Torridge Offshore Wind Farm
+Brook Farm Energy Storage Limited,1,0,0,0,0,1,0.0,,2025-08-12,Brook Farm BESS
+CSE30 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Sundon BESS
+SOURCE ENERGIE LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Portwind
+TINZ PROGRAMME 3 PROJECTCO 1 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,TINZ Project Nene 1 (Landulph)
+Gresham House Asset Management Limited,1,0,0,0,0,1,0.0,,2025-08-12,Gresham House Rayleigh BESS
+CELTIC SEA OFFSHORE WIND FARM LIMITED,1,0,0,0,0,2,0.0,,2025-08-12,Celtic Sea Offshore Wind Farm
+Renesola Hercules Energy 1 Ltd,1,0,0,0,0,1,0.0,,2025-08-12,Pembroke BESS and Solar Station
+CSE26 LIMITED,1,0,0,0,0,2,0.0,,2025-08-12,Warley 2
+Zenobe Kilmarnock South Limited,1,0,0,0,0,1,0.0,,2025-08-12,Zenobe Energy Kilmarnock South
+ENSO GREEN HOLDINGS F LIMITED,1,0,0,0,0,3,0.0,,2025-08-12,Ironbridge - New Connection
+Sundhope Energy Limited,1,0,0,0,0,1,0.0,,2025-08-12,Sundhope Wind Farm
+ECODEV PROJECTS LTD,1,0,0,0,0,1,0.0,,2025-08-12,Weaver BESS
+CANUSIA LTD,1,0,0,0,0,1,0.0,,2025-08-12,Cockenzie BESS
+Grain South Power Limited,1,0,0,0,0,1,0.0,,2025-08-12,Grain South Power Station
+ENERGYFARM UK GARBET LLP,1,0,0,0,0,1,0.0,,2025-08-12,Garbet Wind Farm
+JBM SOLAR PROJECTS 29 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Norton Solar Farm
+TRANQUILITY ENERGY LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,HIGH MARNHAM
+CESA (KIRKCALDY) LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Gallatown Battery Energy Storage Facility
+MUIRHALL ENERGY LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Hareshaw Rig Wind Farm
+TI PROJECTCO 1 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Tamar-Landulph
+Hillfield Energy Limited,1,0,0,0,0,1,0.0,,2025-08-12,Elstree 400MW BESS
+Harmony (PW) Limited,1,0,0,0,0,1,0.0,,2025-08-12,Pillswood BESS Phase 1
+IGP SOLAR 25 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,New Deer BESS Station
+ADD RENEWABLES NO.3 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Hunningley Stairfoot BESS
+IGP SOLAR 21 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Bodelwyddan BESS and PV
+Sun4net Ltd,1,0,0,0,0,1,0.0,,2025-08-12,Balvedavist 162 Battery Storage
+LG-B-50a,1,0,0,0,0,1,0.0,,2025-08-12,Lovat Estate BESS
+NP SPV35 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,NatPower Allington Green Energy Park
+Npower Renewables Ltd,1,0,0,0,0,1,0.0,,2025-08-12,Carnedd Wen Wind Farm
+NORWICH GREEN ENERGY LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Norwich Green Energy Centre
+PD300RON Ltd,1,0,0,0,0,1,0.0,,2025-08-12,Southfields Farm
+SECTION 31 SOLUTIONS LTD,1,0,0,0,0,1,0.0,,2025-08-12,Grain Energy
+JBM SOLAR PROJECTS 12 LTD,1,0,0,0,0,1,0.0,,2025-08-12,JBM Solar 12 - Shrewsbury Solar
+Fleet Green Limited,1,0,0,0,0,1,0.0,,2025-08-12,Fleet EGH (Tertiary)
+Forestry Finance Ltd,1,0,0,0,1,1,0.0,,2025-12-02,High Mathernock Battery Storage
+KEITH RENEWABLE LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Keith Battery Storage
+Harmony (PW) 2 Limited,1,0,0,0,0,1,0.0,,2025-08-12,Pillswood BESS Phase 2
+EVOLUTION POWER LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Norfolk001
+Greta V Limited,1,0,0,0,0,1,0.0,,2025-08-12,Project Number 6
+AMPYR ENERGY UK DEVELOPMENT LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Highland Wind Farm
+BP ALTERNATIVE ENERGY INVESTMENTS LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Phoenix 1B Offshore Wind Farm
+NP SPV 40 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,NatPower Yaxley Green Energy Park
+RWE STALLINGBOROUGH LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,STALLINGBOROUGH CARBON CAPTURE CCGT
+WARLEY BATTERY STORAGE,1,0,0,0,0,1,0.0,,2025-08-12,Warley
+NEWTONWOOD ENERGY STORAGE LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Newtonwood BESS
+GREENFIELDS (T) LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Llanwern Phase 1
+CORYTON ENERGY COMPANY LTD,1,0,0,0,0,1,0.0,,2025-08-12,Coryton
+IGP SOLAR 24 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Kinmuck PV and BESS Station
+Battery Asset Management Limited,1,0,0,0,0,1,0.0,,2025-08-12,Catsfield
+Learielaw Energy Storage Ltd,1,0,0,0,0,1,0.0,,2025-08-12,Learielaw Energy Storage
+ENERGYFARM UK STRATHRORY LLP,1,0,0,0,0,1,0.0,,2025-08-12,Strathrory Wind Farm
+IGP SOLAR 18 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Monk Fryston
+TYLER HILL RENEWABLES LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Swansea North-Rhigos Solar& BESS & Wind
+Northland Power UK Limited,1,0,0,0,0,1,0.0,,2025-08-12,Havbredey
+WIND 2 PROJECT 4 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Lairdmannoch Energy Park
+HVS GRIDCO LTD,1,0,0,0,0,1,0.0,,2025-08-12,Highview Hunterston East Cryobattery
+GRAIN NORTH POWER LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Grain North Power Station
+PD813ETY LTD,1,0,0,0,0,1,0.0,,2025-08-12,Somerford
+SSE EWERBY SOLAR LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Ewerby
+DALIA HOLDINGS LTD,1,0,0,0,0,1,0.0,,2025-08-12,South Brook
+NP SPV 22 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Natpower Thimbleby Green Energy Park
+NP SPV 39 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,NatPower Penrith Green Energy Park
+Northfleet Devco Limited,1,0,0,0,0,1,0.0,,2025-08-12,Hazells Farm
+Saltend Cogeneration Company Limited,1,0,0,0,0,1,0.0,,2025-08-12,Saltend
+ENERGYFARM UK HARE CRAIG LLP,1,0,0,0,0,1,0.0,,2025-08-12,Hare Craig Wind Farm
+TI PROJECTCO 3 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Tamar-Hartmoor
+ROCKSAVAGE POWER COMPANY LTD,1,0,0,0,0,1,0.0,,2025-08-12,Rocksavage
+Penwortham (BES) Ltd,1,0,0,0,0,1,0.0,,2025-08-12,Penwortham BESS
+GATROBEN OFFSHORE DEVELOPMENTS 2 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Gatroben Offshore Wind Farm
+TBC 001 Limited,1,0,0,0,0,1,0.0,,2025-08-12,Didcot Road
+DAISY NO 2 LIMITED,1,0,0,0,0,1,0.0,,2025-08-12,Little Raith BES
+SIRIUS ECODEV (BROXBURN) LTD,1,0,0,0,0,1,0.0,,2025-08-12,Almondell Lodge BESS & Solar Development
+LEGACY GREEN ENERGY LIMITED,1,0,0,2,0,1,0.0,,2026-10-06,Legacy Green Energy Centre
+BEARSDEN BESS LTD,1,0,0,2,2,4,0.0,,2026-11-17,Bearsden BESS
+Field Fyrish Ltd,1,0,0,1,1,0,0.0,,2026-04-21,Fyrish Battery Storage
+MAGNORA OFFSHORE WIND N3 LIMITED,1,0,0,0,1,0,0.0,,2025-12-02,Magwind
+CARE POWER (KINKHALL) LIMITED,1,0,0,0,1,0,0.0,,2025-12-02,KINKHALL266MW BESS BEGA
+INDAVER RIVENHALL LIMITED,1,0,0,0,1,0,0.0,,2025-12-02,Indaver Rivenhall IWMF
+Rashley New Energy Limited,1,0,0,0,1,0,0.0,,2025-12-02,Saltcoats NEP BESS Facility
+Seatonhill Storage Facility Limited,1,0,0,1,1,0,0.0,,2025-12-13,Boom Power Seaton Hill Generation HUB
+Derwent Solar 2 Limited,1,0,0,1,1,0,0.0,,2026-06-16,Derwent Solar 2
+CampionWind Limited,1,0,0,0,1,1,0.0,,2025-12-13,Campion Wind (Previously EOLFI Offshore)
+PROJECT INVICTA LIMITED,1,0,0,1,1,0,0.0,,2026-04-28,Project Invicta
+Field Spittal Ltd,1,0,0,1,1,0,0.0,,2026-09-01,Spittal BESS
+Field Long Stratton Ltd,1,0,0,1,1,0,0.0,,2026-04-28,Long Stratton BESS
+PARC YNNI BANC Y CELYN CYF,1,0,0,0,1,0,0.0,,2025-12-02,Banc y Celyn Energy Park
+Kincardine Storage Limited,1,0,0,0,1,0,0.0,,2025-12-02,GH DEVCO Kincardine BESS
+DAINES GREEN NG LIMITED,1,0,0,0,1,0,0.0,,2025-12-02,Daines Green Energy Centre
+Redshaw Energy Park Developments LLP,1,0,0,1,1,0,0.0,,2026-06-02,Redshaw Energy Park
+Field Bicker Fen Ltd,1,0,0,1,1,0,0.0,,2026-04-21,BTGBBIK01 - BICKER FEN 400MW BESS
+CARE POWER (MUCKRAW) LIMITED,1,0,0,0,1,0,0.0,,2025-12-02,MCKRAW99MW BESS BEGA
+JBM Solar Limited,1,0,0,0,1,0,0.0,,2025-12-02,South Brook
+Wheaten Hill BESS Limited,1,0,0,1,1,0,0.0,,2026-06-23,Boom Power Feckenham Generation Hub
+WOODSIDE BESS LTD,1,0,0,0,2,2,0.0,,2026-11-17,Blairgowrie BESS
+AFON WYSG ENERGY LIMITED,1,0,0,0,1,0,0.0,,2025-12-02,SAE Usk 1
+IBV COACHFORD ENERGY PARK LTD,1,0,0,1,1,0,0.0,,2026-04-14,Keith BESS Station
+CARE POWER (OVERTON) LIMITED,1,0,0,0,1,0,0.0,,2025-12-02,OVERTON440MW BESS
+Field Woodhead Ltd,1,0,0,1,1,0,0.0,,2026-04-28,Coachford 400MW BESS
+FVS DEAN MOOR LIMITED,1,0,0,0,1,0,0.0,,2025-12-02,RIGG HOUSE PV FARM
+ESSO PETROLEUM COMPANYLIMITED,1,0,0,0,1,0,0.0,,2025-12-02,Fawley CHP
+Field Shurton Ltd,1,0,0,1,1,0,0.0,,2026-04-28,Shurton BESS
+Lochaber Energy Centre Limited,1,0,0,0,1,0,0.0,,2025-12-02,Locharber
+CEDARTECH ENERGY LTD,1,0,0,0,1,0,0.0,,2025-12-02,Lebanon Farm 2 BESS
+Field Yaxley  Ltd,1,0,0,0,1,0,0.0,,2025-12-02,Yaxley BESS
+East Claydon Energy Limited,1,0,0,1,1,0,0.0,,2026-05-12,East Claydon Greener Grid Park
+GRETNA ENERGY STORAGE LIMITED,1,0,0,0,1,0,0.0,,2025-12-02,GH DEVCO Gretna Green BESS
+Ecotricity (Heck Fen Solar) Limited,1,0,0,0,1,0,0.0,,2025-12-02,Heckington Fen Solar Park
+National Grid Interconnector Holdings Limited,1,0,0,1,1,0,0.0,,2025-12-13,North-East Offshore Hybrid Asset
+GREENHILLS 1 LIMITED,1,0,0,1,1,0,0.0,,2026-11-03,Hill of Towie 2 Wind Farm
+CARE POWER (KELLINGLEY) LIMITED,1,0,0,0,1,0,0.0,,2025-12-02,KELL440MW BESS
+MOSSMORRAN ENERGY STORAGE LIMITED,1,0,0,0,1,0,0.0,,2025-12-02,Gresham House Mossmoran BESS
+GALILEO 14 LIMITED,1,0,0,1,1,0,0.0,,2026-10-06,Galileo 14 Ltd
+Field New Deer Ltd,1,0,0,1,1,0,0.0,,2026-05-05,New Deer 2 BESS
+IBV BRINKBURN ENERGY PARK LIMITED,1,0,0,1,1,0,0.0,,2026-04-14,Hope Battery Storage
+Lovat Estates Limited,1,0,0,0,2,1,0.0,,2026-07-14,Lovat Estate BESS
+OPDENERGY UK 8 LIMITED,1,0,0,0,1,0,0.0,,2025-12-02,Stracathro BESS
+Galileo 20 Limited,1,0,0,1,1,0,0.0,,2026-10-27,Glenmoy Wind Solar & BESS
+East Yorkshire Solar Farm Limited,1,0,0,0,1,0,0.0,,2025-12-02,Drax Solar
+Field High Marnham Ltd,1,0,0,1,1,0,0.0,,2026-09-01,High Marnham 400MW Field BESS
+USKMOUTH ENERGY STORAGE LIMITED,1,0,0,0,1,2,0.0,,2025-12-02,Uskmouth
+CELLARHEAD BESS LTD,1,0,0,0,1,0,0.0,,2025-12-02,Cellarhead Home Farm
+OAKLANDS FARM SOLAR LIMITED.,1,0,0,1,1,0,0.0,,2026-10-20,Oaklands Farm Solar PV
+GEOCORE (HALBEATH SOLAR) LTD,1,0,0,0,1,0,0.0,,2025-12-02,Halbeath
+ELSTREE FLEXPOWER LTD,1,0,0,1,1,0,0.0,,2026-05-05,Elstree BESS NP
+THORPE MARSH GREEN ENERGY HUB LIMITED,1,0,0,0,1,0,0.0,,2025-12-02,Thorpe Marsh Energy Park
+Low Carbon Solar Park 35 Limited,1,0,0,0,1,0,0.0,,2025-12-02,Somerset Energy Park
+Ayr Flexpower Limited,1,0,0,1,1,0,0.0,,2026-06-23,Ayr Flexpower
+Field Kinardochy Ltd,1,0,0,1,1,0,0.0,,2026-04-21,Field Kinardochy BESS
+GWYDDELWERN ENERGY LIMITED,1,0,0,1,0,0,0.0,,2026-03-17,NatPower Gwyddelwern Green Energy Park
+NP SPV 43 LIMITED,1,0,0,1,0,0,0.0,,2026-03-17,NatPower Oswestry Green Energy Park
+NP SPV 34 LIMITED,1,0,0,1,0,0,0.0,,2026-03-24,NatPower Hartlepool Green Energy Park
+FLEET HAMPSHIRE ENERGY LIMITED,1,0,0,1,0,0,0.0,,2026-11-17,Natpower Basingstoke Green Energy Park
+Harmony HM Limited,1,0,0,1,0,0,0.0,,2026-03-31,High Mathernock Battery Storage
+Greentech Invest UK (17) Limited,1,0,0,1,0,0,0.0,,2026-03-31,Long Buckby Solar/BESS
+GREENTECH INVEST UK (16) LIMITED,1,0,0,1,0,0,0.0,,2026-03-31,Kinoulton Solar & BESS
+QE KINGSNORTH SPV LIMITED,1,0,0,1,0,0,0.0,,2026-05-05,Kingsnorth Power Station
+HALDANE ENERGY PROJECT 6 LIMITED,1,0,0,1,0,0,0.0,,2026-04-14,Bute Hydrogen Project 6
+IBV Torness Energy Park Limited,1,0,0,1,0,0,0.0,,2026-04-14,Torness BESS Station
+ELVANFOOT ENERGY STORAGE 2 LIMITED,1,0,0,1,0,0,0.0,,2026-04-14,Elvanfoot (50MW) Energy Storage
+West Common BESS Limited,1,0,0,1,0,0,0.0,,2026-06-16,West Common Ipers Lane
+GGE Scotland Ltd,1,0,0,1,0,0,0.0,,2026-04-21,Lynemore Wind Farm
+IBV Burdiehouse Energy Park Limited,1,0,0,1,0,0,0.0,,2026-04-28,Burdiehouse BESS
+STORY ENERGY LIMITED,1,0,0,1,0,0,0.0,,2026-04-28,NEL Story
+KILNSIDE ENERGY PARK LIMITED,1,0,0,1,0,0,0.0,,2026-05-05,Ryhall PV & BESS
+Opdenergy UK 8 Limited,1,0,0,1,0,0,0.0,,2026-05-12,Stracathro BESS
+Greentech Invest UK (15) Limited,1,0,0,1,0,0,0.0,,2026-06-02,Nethercourt Solar & BESS Farm
+Statera Energy Limited,1,0,0,1,0,0,0.0,,2026-06-02,Sundon Storage
+RPC ELMYA CARNATION BATHGATE LIMITED,1,0,0,1,1,2,0.0,,2026-11-17,Elmya Bathgate BESS
+Sedgeby Solar Limited,1,0,0,1,0,0,0.0,,2026-06-16,Sedgeby Solar Farm
+JJS 3 Limited,1,0,0,1,0,0,0.0,,2026-06-16,NEL Conway2
+BUK23 LIMITED,1,0,0,1,0,0,0.0,,2026-06-23,Whitelaw Brae BESS
+NINFIELD BESS LTD,1,0,0,1,0,0,0.0,,2026-06-16,Henley Downs Farm BESS
+POTENCIA ENERGY (MYBSTER) LTD,1,0,0,1,0,0,0.0,,2026-10-27,Mybster 2 Battery Storage
+Old Rides Energy Storage Limited,1,0,0,1,0,0,0.0,,2026-06-23,NatPower-Medway Energy Park
+WARLEY GREEN LIMITED,1,0,0,0,1,2,0.0,,2026-06-30,Warley (tertiary)
+BALWEN LIMITED,1,0,0,2,0,0,0.0,,2026-07-14,Thornton Facility
+Tasway Energy Park Limited,1,0,0,1,0,0,0.0,,2026-06-30,Norwich Main BESS
+Opdenergy UK 16 Limited,1,0,0,1,0,0,0.0,,2026-07-07,Newton of Park BESS 2
+BENTHEAD SOLAR LIMITED,1,0,0,1,0,0,0.0,,2026-09-29,Benthead Solar
+OCKER HILL BESS LIMITED,1,0,0,0,1,0,0.0,,2026-07-21,Danks Way BESS
+CARE POWER (ERSKINE) LIMITED,1,0,0,0,1,0,0.0,,2026-07-21,Care Erskine BEGA
+MERSEY REACTIVE POWER LIMITED,1,0,0,0,1,0,0.0,,2026-07-28,Mersey Reactive 1
+CONRAD (BISPHAM) LIMITED,1,0,0,0,1,0,0.0,,2026-07-28,Bispham BEGA
+TASWAY ENERGY PARK LIMITED,1,0,0,1,0,0,0.0,,2026-08-04,Norwich Main BESS
+AWEL Y MOR OFFSHORE WIND FARM LIMITED,1,0,0,0,1,2,0.0,,2026-08-18,Awel Y Mor
+RPC ELMYA CARNATION TOWCESTER LIMITED,1,0,0,0,1,2,0.0,,2026-11-17,Elmya Towcester BESS
+WILLINGTON NG LIMITED,1,0,0,0,1,1,0.0,,2026-09-22,Willington Green Energy Centre
+FORSA ENERGY HOLDINGS LIMITED,1,0,0,1,0,0,0.0,,2026-09-08,Forsa Energy Denny BESS
+Greyland Energy Park Limited,1,0,0,1,0,0,0.0,,2026-10-27,D&G 2
+CARE POWER (BRENTWOOD) LIMITED,1,0,0,0,1,0,0.0,,2026-09-22,Care Brentwood BEGA
+Care Power (Berkeley) Limited,1,0,0,0,1,0,0.0,,2026-09-22,Care Power Berkeley BEGA
+RWE Offshore Wind,1,0,0,0,1,1,0.0,,2026-10-13,Celtic 2 Offshore Wind Farm
+Community Windpower Limited,1,0,0,1,0,0,0.0,,2026-11-03,Scoop Hill Wind Farm
+STRANOCH WINDFARM LIMITED,1,0,0,0,2,1,0.0,,2026-11-03,Stranoch Wind Farm
+CARE POWER (WOLVERHAMPTON) LIMITED,1,0,0,0,1,0,0.0,,2026-09-29,Care Wolverhampton BEGA
+CARE POWER (NORTH TAWTON) LIMITED,1,0,0,0,1,0,0.0,,2026-09-29,Care North Tawton BEGA
+Opdenergy UK 14 Limited,1,0,0,1,0,0,0.0,,2026-10-06,Nether Pitforthie BESS
+HALBEATH SOLAR LTD,1,0,0,1,0,0,0.0,,2026-10-06,Halbeath
+NUCLEAR RESTORATION SERVICES LIMITED,1,0,0,0,0,1,0.0,,2026-10-13,Hinkley Point B
+CARRINGTON STORAGE LIMITED,1,0,0,1,0,0,0.0,,2026-10-20,Carrington
+EAST ANGLIA THREE LIMITED,1,0,0,0,1,2,0.0,,2026-11-03,East Anglia Three
+EEW RENEWABLES LTD,1,0,0,2,0,0,0.0,,2026-10-27,Merthyr Solar and Battery
+WELBAR ENERGY STORAGE LIMITED,1,0,0,1,0,0,0.0,,2026-10-27,WELBAR ENERGY STORAGE
+SANDY KNOWE WIND FARM LIMITED,1,0,0,1,0,0,0.0,,2026-10-27,Sandy Knowe Wind Farm
+Windyhill Grid 2 Ltd,1,0,0,1,0,0,0.0,,2026-10-27,WindyHill BESS2 Facility
+EP UK Power Development II Ltd,1,0,0,1,2,1,0.0,,2026-11-26,South Humber Bank
+CREAG RIABHACH WIND FARM LTD,1,0,0,1,0,0,0.0,,2026-10-27,Creag Riabhach Wind Farm
+Luminous Energy Group Limited,1,0,0,1,0,0,0.0,,2026-11-03,Hurst BESS
+THE DROVES SOLAR FARM LIMITED,1,0,0,1,0,0,0.0,,2026-11-03,The Droves (formerly Swaffham PV & BESS)
+KINCARDINE GRID 3 LTD,1,0,0,1,0,0,0.0,,2026-11-03,Fife Grid Services
+MERIDIAN SOLAR FARM LIMITED,1,0,0,1,0,0,0.0,,2026-11-03,Meridian Solar Farm
+Glensalloch Wind Farm Limited,1,0,0,1,0,0,0.0,,2026-11-10,North Lowther Energy Initiative
+SUPERNOVA POWER BESS HOLDINGS LIMITED,1,0,0,1,0,0,0.0,,2026-11-17,Bendle Farm
+UE 1 LTD,1,0,0,1,0,0,0.0,,2026-11-17,NEL Tiger
+Cubico UK Development Limited,1,0,0,1,0,0,0.0,,2026-11-17,Old Stoke Rd BESS
+Templeton Battery Storage Limited,1,0,0,0,1,2,0.0,,2026-11-26,Templeton BESS
+Berwick Bank B Limited,0,0,0,0,0,0,0.0,,,
+SIZING JOHN LIMITED,0,0,0,0,0,0,0.0,,,
+NNB GENERATION COMPANY (HPC) LIMITED,0,0,0,0,0,0,0.0,,,
+Menter Môn Morlais Limited,0,0,0,0,0,0,0.0,,,
+CARE POWER (BURWELL 1) LIMITED,0,0,0,0,0,0,0.0,,,
+Ninfield Grid Solutions Limited,0,0,0,0,0,0,0.0,,,
+EARBA LIMITED,0,0,0,0,0,0,0.0,,,
+Sizewell C Limited,0,0,0,0,0,0,0.0,,,
+Necton Grid Solutions Limited,0,0,0,0,0,0,0.0,,,
+E.E.W. ECO ENERGY WORLD DEVELOPMENT HOLDING LIMITED,0,0,0,0,0,0,0.0,,,
+Green Volt Offshore Windfarm Ltd,0,0,0,0,0,0,0.0,,,
+Greentech Services Limited,0,0,0,0,0,0,0.0,,,
+Bluestone Energy Limited,0,0,0,0,0,0,0.0,,,
+Marramwind Limited,0,0,0,0,0,0,0.0,,,
+Dalzell (Newarthill) Ltd,0,0,0,0,0,0,0.0,,,
+BERKSWELL BATTERY STORAGE LIMITED,0,0,0,0,0,0,0.0,,,
+Kilmarnock Flexpower Ltd,0,0,0,0,0,0,0.0,,,
+BSSL EAST LOTHIAN 1 LTD,0,0,0,0,0,0,0.0,,,
+BRYN RHUDD ENERGY PARK LIMITED,0,0,0,0,0,0,0.0,,,
+SFEL Two Limited,0,0,0,0,0,0,0.0,,,

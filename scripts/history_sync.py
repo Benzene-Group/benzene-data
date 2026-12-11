@@ -18,6 +18,8 @@ for f in glob.glob(os.path.join(ROOT, 'inputs/tec-register-*.csv')):
     if not os.path.exists(dst):
         shutil.copyfile(f, dst); added.append(os.path.basename(dst))
 subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'scripts/history.py'), ARC, os.path.join(ROOT, 'history')], check=True, stdout=subprocess.DEVNULL)
+# Full history from every copy we hold (Dec 2024 on), used by the deal check. history/ above keeps the weekly window the public pages use.
+subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'scripts/history.py'), ARC, os.path.join(ROOT, 'history/full'), '2000-01-01'], check=True, stdout=subprocess.DEVNULL)
 
 def pdate(s):
     s = (s or '').strip()
