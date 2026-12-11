@@ -181,10 +181,15 @@ for r in csv.DictReader(open(LIST, encoding='utf-8-sig')):
     mv = hist.get((p['site'], p['project'])) or hist_nc.get((p['project'].lower(), p['customer'].lower()), [])
     mv = sorted({(e['week'], e['old'], e['new']): e for e in mv}.values(), key=lambda e: e['week'])
     o['date_moves'] = '; '.join(f'{e["week"]}: {e["old"]} to {e["new"]} ({float(e["months"]):+.0f} months)' for e in mv)
+    # A move undone in the very next copy may be a register correction rather than a real change.
+    undone = [b for a, b in zip(mv, mv[1:]) if a['old'] == b['new'] and a['new'] == b['old']
+              and (dt.date.fromisoformat(b['week']) - dt.date.fromisoformat(a['week'])).days <= 10]
+    o['moves_undone_next_copy'] = len(undone)
     if mv:
         gap = any(WEEKLY_FROM and dt.date.fromisoformat(e['week']) <= WEEKLY_FROM for e in mv)
         flags.append(('amber', f'Date moved {len(mv)} time{"s" if len(mv) > 1 else ""} in our register copies since {fd(FIRST_COPY)}: ' + o['date_moves'] + '.'
-                      + (f' Copies before {fd(WEEKLY_FROM)} are months apart, so an earlier move may combine several.' if gap else '')))
+                      + (f' Copies before {fd(WEEKLY_FROM)} are months apart, so an earlier move may combine several.' if gap else '')
+                      + (f' {len(undone)} of these {"was" if len(undone) == 1 else "were"} reversed in the next weekly copy, which may be a register correction rather than a real move.' if undone else '')))
     dr = p.get('date_risk')
     if dr:
         o.update(date_risk=dr['risk'], likely_date=dr['likely'], risk_basis=f'{round(dr["later_share"] * 100)}% of {dr["basis"]} moved a month or more later, typically by {dr["median_later_months"]:.0f} months; {round(dr["left_share"] * 100)}% left the register ({dr["sample"]} projects, our register copies {fd(FIRST_COPY)} to {REG})')
